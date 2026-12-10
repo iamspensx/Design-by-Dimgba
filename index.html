@@ -1,0 +1,377 @@
+<title>Design by Dimgba</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wdth,wght@75..112,300..600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, quiet studio: a link a designer sends a client
+   IDEA the reference lander: a giant mono wordmark, a ticker, then a wall of work
+   PICTURE the work grid itself, 3 across, endless; floating dock opens pricing
+   COLOUR white sheet on light grey, near-black ink, logo grey; colour comes from the work
+   TYPE Martian Mono condensed for the wordmark and labels, Montserrat (logo face) for text
+   LAYOUT wordmark full width, ticker, grid 3 cols laptop / 2 at 720 / 1 phone; dock fixed bottom centre */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0d0d);--ink:light-dark(#141414,#f2f2f2);--grey:light-dark(#707070,#9b9b9b);--line:light-dark(#e7e7e7,#262626);--soft:light-dark(#f3f3f3,#1a1a1a);--card:light-dark(#ffffff,#151515)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;margin:0;overflow-x:clip}
+.mono{font-family:"Martian Mono",ui-monospace,monospace;font-stretch:75%}
+.page{transition:filter .35s ease}
+body.modal .page{filter:blur(14px)}
+.band{padding-left:max(3vw,16px,env(safe-area-inset-left,0px));padding-right:max(3vw,16px,env(safe-area-inset-right,0px))}
+.word{padding-top:clamp(20px,3vw,40px)}
+.dimrow{overflow:hidden}
+.dim{display:inline-block;font-family:"Martian Mono",ui-monospace,monospace;font-stretch:75%;font-weight:500;line-height:.84;letter-spacing:-.01em;white-space:nowrap;font-size:clamp(60px,18vw,300px);padding-bottom:.05em}
+.dim span{display:block}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,18px);max-width:1100px;margin:clamp(28px,4vw,56px) auto 0}
+.stat{display:grid;justify-items:center;text-align:center;gap:8px;padding:clamp(18px,2vw,26px) 12px;border-radius:20px;background:var(--soft)}
+.stat i{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--c);color:#fff;box-shadow:0 8px 22px color-mix(in srgb,var(--c) 40%,transparent);rotate:-6deg}
+.stat i svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.stat b{font:600 clamp(40px,5.4vw,68px)/1 "Martian Mono",monospace;font-stretch:75%;letter-spacing:-.02em}
+.stat b sup{font-size:.45em;vertical-align:.9em;margin-left:2px;color:var(--c)}
+.stat span{font-size:13px;color:var(--grey);line-height:1.35}
+.ticker{overflow:hidden;border-block:1px solid var(--line);margin-top:clamp(10px,1.6vw,20px);white-space:nowrap;font-size:12px;color:var(--grey)}
+.ticker div{display:inline-flex;gap:40px;padding-block:9px;animation:tick 40s linear infinite}
+.ticker span::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--ink);margin-right:14px;vertical-align:middle}
+@keyframes tick{to{transform:translateX(-50%)}}
+.grid{display:grid;grid-template-columns:repeat(var(--cols,3),minmax(0,1fr));gap:clamp(8px,1vw,14px);align-items:start;padding-block:clamp(14px,1.6vw,22px) 0}
+.col{display:grid;gap:clamp(8px,1vw,14px)}
+.foot{padding-block:20px 140px;text-align:center;color:var(--grey);font-size:13px}
+.tile{aspect-ratio:var(--ar,4/3);border:0;padding:0;border-radius:6px;overflow:hidden;cursor:zoom-in;background:var(--soft);position:relative;display:block;width:100%}
+.tile img,.tile video{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .5s ease}
+.tile:hover img,.tile:hover svg{transform:scale(1.03)}
+.tile svg{width:100%;height:100%;display:block;transition:transform .5s ease}
+.tile:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.tile .tag{position:absolute;left:10px;bottom:10px;font:500 11px "Martian Mono",monospace;font-stretch:75%;background:rgb(255 255 255/.85);color:#141414;padding:3px 8px;border-radius:99px}
+.end{grid-column:1/-1;text-align:center;color:var(--grey);font-size:13px;padding-top:20px}
+.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;display:flex;gap:6px;padding:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 30px rgb(0 0 0/.08)}
+.dock::before{content:"";position:absolute;inset:auto 10% -26px;height:40px;background:linear-gradient(90deg,#8b5cf6,#3b82f6,#f97316,#ec4899);filter:blur(22px);opacity:.55;z-index:-1;border-radius:50%}
+.dock a,.dock button{height:44px;min-width:44px;display:grid;place-items:center;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;cursor:pointer;padding:0 14px;font:500 13px "Martian Mono",monospace;font-stretch:75%;text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
+.dock a.ic{padding:0}
+.dock svg{width:20px;height:20px;fill:var(--grey)}
+.dock .soft{background:var(--soft);border-color:transparent}
+.dock .solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dock a:hover,.dock button:hover{border-color:var(--ink)}
+.help{position:fixed;right:max(3vw,16px);bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:30;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--grey);font:600 16px Montserrat,sans-serif;cursor:pointer}
+.help::after{content:"";position:absolute;inset:-6px;border-radius:50%;background:radial-gradient(#f97316,transparent 70%);opacity:.35;z-index:-1;filter:blur(6px)}
+.veil{position:fixed;inset:0;z-index:20;background:rgb(255 255 255/.25);display:grid;place-items:center;padding:20px 16px 100px}
+:root[data-theme=dark] .veil{background:rgb(0 0 0/.35)}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:28px;width:min(780px,100%);max-height:calc(100svh - 130px);overflow:auto;padding:28px 24px 24px;position:relative;box-shadow:0 30px 80px rgb(0 0 0/.12);animation:pop .35s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes pop{from{transform:translateY(16px) scale(.97);opacity:0}}
+.x{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.sheet .lab{text-align:center;font-size:12px;letter-spacing:.06em;margin:0}
+.sheet h2{text-align:center;font-size:clamp(20px,2.6vw,25px);font-weight:700;letter-spacing:-.01em;margin:6px 44px 22px;line-height:1.2}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#pricing .sheet{width:min(1040px,100%)}
+.card{border:1px solid var(--line);border-radius:18px;padding:22px 24px;min-height:340px;position:relative;overflow:hidden}
+.pills{padding:0}
+.pill{position:absolute;white-space:nowrap;font-size:14px;padding:7px 16px;border:1.5px dashed var(--line);border-radius:99px;background:var(--card);animation:drop .7s cubic-bezier(.3,1.4,.5,1) both}
+@keyframes drop{from{translate:0 -260px;opacity:0}}
+.plan{display:flex;flex-direction:column}
+.plan .k{color:var(--grey);font-size:14px;font-weight:500}
+.price{font-size:clamp(38px,4vw,46px);font-weight:700;letter-spacing:-.03em;line-height:1.1;margin-top:4px}
+.price small{font-size:15px;font-weight:500;letter-spacing:0;margin-left:4px}
+.plan p{color:var(--grey);font-size:14px;margin:10px 0 0}
+.plan ul{list-style:none;padding:0;margin:16px 0 22px;display:grid;gap:9px;font-size:14px}
+.plan li{display:flex;gap:10px;align-items:baseline}
+.plan li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--ink);translate:0 -1px}
+.plan.vip{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.plan.vip p,.plan.vip .k{color:color-mix(in srgb,var(--bg) 70%,var(--ink))}
+.plan.vip li::before{background:#ff5a1f}
+.plan.vip .go{background:var(--bg);color:var(--ink)}
+.plan .k em{font:500 11px "Martian Mono",monospace;font-stretch:75%;font-style:normal;text-transform:uppercase;background:#ff5a1f;color:#fff;padding:3px 8px;border-radius:99px;margin-left:6px;vertical-align:2px}
+.plan .go{margin-top:auto;height:48px;border-radius:12px;background:var(--ink);color:var(--bg);border:0;font:500 14px "Martian Mono",monospace;font-stretch:75%;text-transform:uppercase;cursor:pointer}
+.about p{max-width:52ch;margin:0 auto 14px;text-align:center}
+.about img{height:40px;display:block;margin:0 auto 18px}
+.contacts{display:grid;gap:8px;max-width:420px;margin:18px auto 0}
+.contacts a{display:flex;justify-content:space-between;gap:12px;border:1px solid var(--line);border-radius:12px;padding:12px 16px;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.contacts a span:first-child{color:var(--grey)}
+.muted{color:var(--grey);text-align:center;font-size:14px}
+.lb .sheet{width:min(1200px,100%);padding:0;border-radius:16px;background:var(--soft)}
+.lb .big{max-height:calc(100svh - 190px);overflow:auto}
+.lb img,.lb video,.lb .big svg{display:block;width:100%;height:auto;max-height:calc(100svh - 190px);object-fit:contain}
+.lb img.tall{max-height:none;width:min(100%,900px);margin:0 auto}
+.lb .bar{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;background:var(--card);font-size:14px}
+.lb .bar button{min-width:44px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:16px}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .about img{filter:invert(1)}:root:not([data-theme=light]) .veil{background:rgb(0 0 0/.35)}}
+:root[data-theme=dark] .about img{filter:invert(1)}
+@media(max-width:860px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.cols .pills{grid-column:1/-1;min-height:240px}}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cols{grid-template-columns:minmax(0,1fr)}.card{min-height:290px}.dock a,.dock button{padding:0 10px;font-size:12px}.dock a.ic{min-width:40px}.help{display:none}}
+@media(prefers-reduced-motion:reduce){.ticker div,.pill,.sheet{animation:none}.page{transition:none}}
+</style>
+
+<div class="page" id="page">
+  <header class="band word">
+    <h1 class="sr" style="position:absolute;left:-9999px">Design by Dimgba</h1>
+    <div class="dimrow"><div class="dim" id="big" aria-hidden="true"><span>DESIGN BY</span><span>DIMGBA</span></div></div>
+    <div class="stats">
+      <div class="stat" style="--c:#ff5a1f"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><b>10<sup>+</sup></b><span>years designing<br>for brands</span></div>
+      <div class="stat" style="--c:#2f5bff"><i><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg></i><b>500<sup>+</sup></b><span>projects<br>delivered</span></div>
+      <div class="stat" style="--c:#7b5cff"><i><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></i><b>15<sup>+</sup></b><span>services, from 3D<br>renders to motion</span></div>
+      <div class="stat" style="--c:#16a34a"><i><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></i><b>12<sup>h</sup></b><span>fastest delivery<br>on the VIP plan</span></div>
+    </div>
+  </header>
+  <div class="ticker mono" aria-hidden="true"><div id="tick"></div></div>
+  <main class="band"><div class="grid" id="grid"></div></main>
+</div>
+
+<nav class="dock" id="dock" aria-label="Contact and pricing">
+  <span id="icons" style="display:contents"></span>
+  <button class="soft" id="openPricing">Pricing</button>
+  <button class="solid" id="openCall">Book a call</button>
+</nav>
+<button class="help" id="openAbout" aria-label="About Dimgba">?</button>
+
+<div class="veil" id="pricing" hidden><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="pt">
+  <button class="x" data-close aria-label="Close">×</button>
+  <p class="lab mono">PRICING</p>
+  <h2 id="pt">One subscription, endless possibilities</h2>
+  <div class="cols">
+    <div class="card pills" id="pills" aria-label="What's included"></div>
+    <div id="plans" style="display:contents"></div>
+  </div>
+</div></div>
+
+<div class="veil" id="call" hidden><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="ct">
+  <button class="x" data-close aria-label="Close">×</button>
+  <p class="lab mono">LET'S TALK</p>
+  <h2 id="ct">Book a call with Dimgba</h2>
+  <div class="contacts" id="contacts"></div>
+</div></div>
+
+<div class="veil" id="about" hidden><div class="sheet about" role="dialog" aria-modal="true" aria-labelledby="at">
+  <button class="x" data-close aria-label="Close">×</button>
+  <p class="lab mono">ABOUT</p>
+  <h2 id="at">Design by Dimgba</h2>
+  <img src="logo.svg" alt="">
+  <div id="bio"></div>
+</div></div>
+
+<div class="veil lb" id="lb" hidden><div class="sheet" role="dialog" aria-modal="true" aria-label="Work viewer">
+  <div class="big" id="lbBig"></div>
+  <div class="bar"><span id="lbCap"></span><span><button id="prev" aria-label="Previous">←</button> <button id="next" aria-label="Next">→</button> <button data-close aria-label="Close">×</button></span></div>
+</div></div>
+
+<script>
+{
+/* =====================  EDIT EVERYTHING HERE  ===================== */
+const SITE = {
+  ticker: ["10+ years of design", "500+ projects delivered", "Branding and logos", "Product packaging", "3D product renders", "Motion graphics", "Flyers, posters and print", "Web and app design"],
+  bio: ["I'm Victor Dimgba, the designer behind Design by Dimgba. For more than ten years I've designed brands, visuals and digital products for businesses that want to look as good as they are.",
+        "Scroll the page to see the work, tap any piece to see it larger, and book a call when you're ready to start."],
+  plans: [
+    { name: "Base", price: "$1,500", note: "Monthly access to me for your design work.",
+      perks: ["Direct access to me all month", "Any service, from branding to motion", "Delivery in 48 to 72 hours"] },
+    { name: "VIP", price: "$3,000", note: "You own my time and availability for the month.", vip: true,
+      perks: ["Call me almost any time", "Your work comes before everyone else's", "Any service, from branding to motion", "Delivery from as fast as 12 hours"] },
+  ],
+  services: ["Branding","Logos","Brand guides","Pitch decks","Web design","UI/UX design","Mobile apps","Icons","Display ads","Print design","Graphic design","Event design","Packaging","3D renders","Motion graphics","+more"],
+  // Fill in what clients should use. Empty ones stay hidden.
+  // Empty ones stay hidden.
+  contact: {
+    whatsapp: "+234 813 079 2641",
+    whatsappLink: "https://wa.me/message/S73JAETLWKFDH1",
+    instagram: "https://www.instagram.com/dimgba.design/",
+    x: "https://x.com/design_by_dim",
+    xPersonal: "https://x.com/Victor_spensx",
+    linkedin: "https://www.linkedin.com/in/victordimgba/",
+    email: "",
+  },
+};
+/* Work images, newest first: { src: "work/01.jpg", title: "Brand name" }  (empty = sample tiles) */
+const WORKS = [
+  // To add a piece: put the file in work/ and add a line. Newest or best first.
+  // w and h are the image's pixel size (only the shape matters).
+  { src: "work/napa-logo-anim.mp4", title: "Napa Onwusah logo animation", w: 1280, h: 720 },
+  { src: "work/xeno-5.jpg", title: "Xeno website", w: 2000, h: 1333 },
+  { src: "work/orah-call-s.jpg", title: "Orah Fest call for sponsors", w: 1600, h: 2000 },
+  { src: "work/ngwa.jpg", title: "Ngwa Day", w: 1410, h: 2000 },
+  { src: "work/tonimas-3.jpg", title: "Tonimas signage", w: 2000, h: 1400 },
+  { src: "work/adaeze-1.jpg", title: "Adaeze Kingsley Anyanwu logo", w: 2000, h: 2000 },
+  { src: "work/lev-logo-1.jpg", title: "Leviticut Barbing Saloon logo", w: 1024, h: 1024 },
+  { src: "work/ed-main.jpg", title: "EdTech Xperience speakers", w: 1479, h: 2000 },
+  { src: "work/poster.jpg",                title: "Campaign poster",              w: 1500, h: 2000 },
+  { src: "work/frame-4.jpg", title: "Orah Fest logo", w: 2000, h: 2000 },
+  { src: "work/teens2.jpg",                title: "Teens Evolve 2.0",             w: 1414, h: 2000 },
+  { src: "work/edt-banner.jpg", title: "EdTech Xperience banner, 25 x 8 ft", w: 2000, h: 640 },
+  { src: "work/white.jpg",                 title: "BagPlanet grand opening",      w: 1410, h: 2000 },
+  { src: "work/casting.jpg", title: "Model casting call", w: 1600, h: 2000 },
+  { src: "work/lev-open.jpg", title: "Leviticut official launch", w: 1280, h: 2000 },
+  { src: "work/napa-clarity.jpg", title: "Clarity Circle logo", w: 1024, h: 1024 },
+  { src: "work/angel-convocation.jpg",     title: "Convocation poster",           w: 1414, h: 2000 },
+  { src: "work/flyer-b1.jpg", title: "EdTech Xperience", w: 1080, h: 1350 },
+  { src: "work/flyer-01.jpg",              title: "Jofez Agro",                   w: 914,  h: 2000 },
+  { src: "work/adaeze-pdf-4.jpg", title: "Adaeze logo variations", w: 2000, h: 1500 },
+  { src: "work/lev-hl-client.jpg", title: "Leviticut highlight icon", w: 1024, h: 1024 },
+  { src: "work/ember-26.jpg",              title: "Ember Sales",                  w: 1080, h: 1550 },
+  { src: "work/proposal-afw.jpg", title: "AFW proposal", w: 2000, h: 1200 },
+  { src: "work/logo-07.jpg", title: "Uyo Fashion Week logo", w: 2000, h: 2000 },
+  { src: "work/noraxluxe-logo-2.jpg",      title: "NoraxLuxe logo",               w: 2000, h: 1999 },
+  { src: "work/orah-call-v.jpg", title: "Orah Fest call for volunteers", w: 1600, h: 2000 },
+  { src: "work/divine-4x6ft.jpg",          title: "31 Days Divine",               w: 1200, h: 1800 },
+  { src: "work/macbook.jpg", title: "Website design", w: 1728, h: 1117 },
+  { src: "work/xeno-desktop.jpg", title: "Xeno brand visuals", w: 1440, h: 1024 },
+  { src: "work/xmas.jpg",                  title: "72 Hours Christmas Sales",     w: 1600, h: 2000 },
+  { src: "work/adaeze-5.jpg", title: "Adaeze Kingsley Anyanwu logo", w: 2000, h: 2000 },
+  { src: "work/lev-hl-experience.jpg", title: "Leviticut highlight icon", w: 1024, h: 1024 },
+  { src: "work/smith-induction.jpg",       title: "Induction ceremony poster",    w: 1080, h: 1450 },
+  { src: "work/flyer-13.jpg", title: "EdTech Xperience", w: 1080, h: 1350 },
+  { src: "work/tonimas-2.jpg", title: "Tonimas brand mockup", w: 2000, h: 1375 },
+  { src: "work/flyer-02.jpg",              title: "Jofez Agro",                   w: 914,  h: 2000 },
+  { src: "work/ora-fest-logo.jpg", title: "Orah Fest logo", w: 2000, h: 2000 },
+  { src: "work/tonimas-4.jpg", title: "Tonimas billboard", w: 2000, h: 1385 },
+  { src: "work/lev-logo-2.jpg", title: "Leviticut Barbing Saloon logo", w: 1024, h: 1024 },
+  { src: "work/teens2-banner-4x8ft-b.jpg", title: "Teens Evolve 2.0 banner",      w: 1000, h: 2000 },
+  { src: "work/adaeze-8.jpg", title: "Adaeze logo sheet", w: 2000, h: 2000 },
+  { src: "work/logo-1.jpg",                title: "The Mojekwu Kids logo",        w: 1000, h: 1000 },
+  { src: "work/flyer-b2.jpg", title: "EdTech Xperience", w: 1080, h: 1350 },
+  { src: "work/ngwa-day-2.jpg", title: "Ngwa Day", w: 1088, h: 1439 },
+  { src: "work/lev-open-sponsor.jpg", title: "Leviticut launch, sponsor flyer", w: 1280, h: 2000 },
+  { src: "work/theochehs2026-1.jpg",       title: "Wedding stationery",           w: 2000, h: 611  },
+  { src: "work/adaeze-pdf-6.jpg", title: "Adaeze logo variations", w: 2000, h: 1500 },
+  { src: "work/tinyopening.jpg",           title: "Tiny Fits store opening",      w: 1080, h: 1550 },
+  { src: "work/tonimas-1.jpg", title: "Tonimas filling station", w: 1456, h: 816 },
+  { src: "work/flyer-03.jpg",              title: "Jofez Agro",                   w: 914,  h: 2000 },
+  { src: "work/nclovestory.jpg",           title: "Love story wedding stationery", w: 1000, h: 3095 },
+  { src: "work/logo-09.jpg", title: "Uyo Fashion Week logo", w: 2000, h: 2000 },
+  { src: "work/lev-hl-feedback.jpg", title: "Leviticut highlight icon", w: 1024, h: 1024 },
+  { src: "work/bagplanet-logo-black.jpg",  title: "BagPlanet logo",               w: 2000, h: 2000 },
+  { src: "work/flyer-04.jpg",              title: "Jofez Agro",                   w: 914,  h: 2000 },
+  { src: "work/ngwa-day-attending.jpg", title: "Ngwa Day", w: 1080, h: 1431 },
+  { src: "work/flyer-05.jpg",              title: "Jofez Agro",                   w: 914,  h: 2000 },
+  { src: "work/lev-hl-hair.jpg", title: "Leviticut highlight icon", w: 1024, h: 1024 },
+  { src: "work/flyer-06.jpg",              title: "Jofez Agro",                   w: 914,  h: 2000 },
+];
+/* ================================================================== */
+
+const $ = (id) => document.getElementById(id);
+const esc = (v) => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+const t = SITE.ticker.map(s => `<span>${esc(s)}</span>`).join("");
+$("tick").innerHTML = t + t + t + t;
+$("bio").innerHTML = SITE.bio.map(p => `<p>${esc(p)}</p>`).join("");
+$("plans").innerHTML = SITE.plans.map(p => `<div class="card plan${p.vip ? " vip" : ""}">
+  <span class="k">${esc(p.name)}${p.vip ? ' <em>Priority</em>' : ""}</span>
+  <div class="price">${esc(p.price)}<small>/month</small></div>
+  <p>${esc(p.note)}</p>
+  <ul>${p.perks.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+  <button class="go" data-call>Book a call</button></div>`).join("");
+
+const C = SITE.contact, links = [];
+const handle = (u) => "@" + u.replace(/\/+$/, "").split("/").pop();
+if (C.whatsapp || C.whatsappLink) links.push(["WhatsApp", C.whatsapp || "Message", C.whatsappLink || "https://wa.me/" + C.whatsapp.replace(/\D/g, "")]);
+if (C.instagram) links.push(["Instagram", handle(C.instagram), C.instagram]);
+if (C.x) links.push(["X", handle(C.x), C.x]);
+if (C.xPersonal) links.push(["X (Victor)", handle(C.xPersonal), C.xPersonal]);
+if (C.linkedin) links.push(["LinkedIn", "Victor Dimgba", C.linkedin]);
+if (C.email) links.push(["Email", C.email, "mailto:" + C.email]);
+$("contacts").innerHTML = links.length
+  ? links.map(([k, v, h]) => `<a href="${esc(h)}" target="_blank" rel="noopener"><span>${esc(k)}</span><span>${esc(v)}</span></a>`).join("")
+  : `<p class="muted">Contact details are being added. Check back shortly.</p>`;
+
+const ICON = {
+  linkedin: "M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm2.5 7v8h2.6v-8H6.5Zm1.3-4a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3ZM11 10v8h2.6v-4.2c0-1.2.5-1.9 1.5-1.9s1.3.7 1.3 1.9V18H19v-4.9C19 11 18 9.8 16.1 9.8c-1.2 0-2 .6-2.5 1.3V10H11Z",
+  x: "M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.8 3Zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5Z",
+  whatsapp: "M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 1.8a8.2 8.2 0 1 1-4.2 15.3l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.8Zm-3.3 4.4c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5 0 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4l-2-.9c-.3-.1-.5-.2-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.5-.5.3-.5v-.5l-.9-2.2c-.2-.5-.5-.5-.7-.5h-.5Z",
+  email: "M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.3L20 7H4l8 5.3Z",
+  instagram: "M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6Zm5.5-3.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4Z",
+  behance: "M2 6h6.2c2 0 3.3 1 3.3 2.7 0 1.1-.6 1.9-1.5 2.3 1.3.3 2 1.3 2 2.6 0 2-1.5 3.4-3.8 3.4H2V6Zm2.4 2v2.8h3.3c.9 0 1.4-.5 1.4-1.4S8.6 8 7.7 8H4.4Zm0 4.6V15h3.6c1 0 1.6-.5 1.6-1.2s-.6-1.2-1.6-1.2H4.4ZM15 7h5v1.3h-5V7Zm2.6 2.6c2.4 0 3.9 1.7 3.8 4.4h-5.5c.1 1.2.8 1.9 1.9 1.9.8 0 1.3-.3 1.6-.9h1.9c-.4 1.6-1.8 2.6-3.6 2.6-2.4 0-3.9-1.6-3.9-4s1.5-4 3.8-4Zm-1.7 3.1h3.4c-.1-1-.7-1.6-1.7-1.6s-1.6.6-1.7 1.6Z"
+};
+const icon = (k, href) => `<a class="ic" href="${esc(href)}" target="_blank" rel="noopener" aria-label="${k}"><svg viewBox="0 0 24 24"><path d="${ICON[k]}"/></svg></a>`;
+$("icons").innerHTML = [
+  (C.whatsappLink || C.whatsapp) && icon("whatsapp", links[0][2]),
+  C.instagram && icon("instagram", C.instagram),
+  C.x && icon("x", C.x),
+  C.linkedin && icon("linkedin", C.linkedin),
+  C.email && icon("email", "mailto:" + C.email)
+].filter(Boolean).join("");
+
+/* sample tiles echo the split-D mark */
+const PAL = [["#141414","#f2f2f2"],["#ff5a1f","#ffffff"],["#2f5bff","#ffffff"],["#efefef","#141414"],["#7b5cff","#ffffff"],["#f5a524","#141414"],["#0f3d2e","#d8f3e4"],["#e9e4dc","#ff5a1f"]];
+const sample = (i) => {
+  const [bg, fg] = PAL[(i * 5) % PAL.length], v = i % 3, s = 120 + (i * 37) % 60;
+  const mark = `<g transform="translate(${200 - s * .45} ${150 - s * .5}) scale(${s / 60})"><path d="M0 4a4 4 0 0 1 4-4h20a30 30 0 0 1 0 60H4a4 4 0 0 1-4-4Z" fill="${fg}"/><path d="M20-2 6 62M-2 30l58-8" stroke="${bg}" stroke-width="3"/></g>`;
+  const extra = v === 0 ? `<text x="200" y="${150 + s * .5 + 28}" text-anchor="middle" fill="${fg}" font-family="Montserrat" font-weight="700" font-size="18">Your project</text>` : "";
+  return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="${bg}"/>${mark}${extra}</svg>`;
+};
+
+const SAMPLE = !WORKS.length;
+const items = SAMPLE ? Array.from({ length: 24 }, (_, i) => ({ i, title: "Sample tile" })) : WORKS;
+const ar = (it) => SAMPLE ? 4 / 3 : it.w / it.h;   /* every card is the design's true shape: nothing is cropped */
+const vid = (it, cls) => `<video src="${esc(it.src)}" poster="${esc(it.src.replace(/\.mp4$/, "-t.jpg"))}" autoplay muted loop playsinline preload="metadata"${cls || ""}></video>`;
+const media = (it, k) => SAMPLE ? sample(k) : /\.mp4$/.test(it.src) ? vid(it) : `<img src="${esc(it.src.replace(/\.jpg$/, "-t.jpg"))}" alt="${esc(it.title || "Work by Dimgba")}" loading="lazy" decoding="async">`;
+const grid = $("grid"), STEP = 15;
+let shown = 0, cols = [], heights = [];
+const nCols = () => innerWidth < 600 ? 1 : innerWidth < 900 ? 2 : 3;
+const tile = (it, i) => `<button class="tile" style="--ar:${ar(it).toFixed(4)}" data-i="${i}" aria-label="${esc(it.title || "View work")}">${media(it, i)}${SAMPLE ? '<span class="tag">Sample</span>' : ""}</button>`;
+const place = (from, to) => {
+  for (let i = from; i < to; i++) {
+    let c = heights.indexOf(Math.min(...heights));
+    cols[c].insertAdjacentHTML("beforeend", tile(items[i], i));
+    heights[c] += 1 / ar(items[i]);
+  }
+};
+const layout = () => {
+  const n = nCols();
+  grid.style.setProperty("--cols", n);
+  grid.innerHTML = Array(n).fill('<div class="col"></div>').join("");
+  cols = [...grid.children]; heights = Array(n).fill(0);
+  place(0, shown);
+};
+const foot = document.createElement("p"); foot.className = "foot"; grid.after(foot);
+const more = () => {
+  const to = Math.min(items.length, shown + STEP);
+  place(shown, to); shown = to;
+  if (shown >= items.length) { foot.textContent = SAMPLE ? "Sample tiles. The real work goes here." : "More work is on the way. Thanks for scrolling."; io.disconnect(); }
+};
+const io = new IntersectionObserver((e) => { if (e[0].isIntersecting) more(); }, { rootMargin: "1400px" });
+layout(); more(); io.observe(foot);
+let lastN = nCols();
+addEventListener("resize", () => { if (nCols() !== lastN) { lastN = nCols(); layout(); } });
+
+/* DIMGBA fills the width exactly, never cut */
+const big = $("big");
+const fit = () => { big.style.fontSize = "100px"; const w = Math.max(...[...big.children].map(c => { c.style.display = "inline-block"; const w = c.getBoundingClientRect().width; c.style.display = ""; return w; })), avail = big.parentElement.clientWidth; big.style.fontSize = (100 * avail / w * 0.995).toFixed(1) + "px"; };
+fit(); document.fonts?.ready.then(fit); new ResizeObserver(fit).observe(big.parentElement);
+
+/* modals */
+let openId = null;
+const open = (id) => { if (openId) $(openId).hidden = true; $(id).hidden = false; openId = id; document.body.classList.add("modal"); document.body.style.overflow = "hidden"; };
+const close = () => { if (!openId) return; $(openId).hidden = true; openId = null; document.body.classList.remove("modal"); document.body.style.overflow = ""; };
+document.querySelectorAll(".veil").forEach(v => v.addEventListener("click", e => { if (e.target === v || e.target.closest("[data-close]")) close(); }));
+document.addEventListener("keydown", e => { if (e.key === "Escape") close(); if (openId === "lb" && e.key === "ArrowRight") show(cur + 1); if (openId === "lb" && e.key === "ArrowLeft") show(cur - 1); });
+$("openAbout").onclick = () => open("about");
+const call = () => C.bookCall && !links.length ? (location.href = C.bookCall) : open("call");
+$("openCall").onclick = call; document.querySelectorAll("[data-call]").forEach(b => b.onclick = call);
+
+/* pricing pills tumble into a pile */
+const pills = $("pills");
+const pile = () => {
+  const W = pills.clientWidth, H = pills.clientHeight;
+  let s = 11; const r = () => (s = s * 16807 % 2147483647) / 2147483647;
+  for (const fs of [14, 13, 12, 11]) {
+    s = 11;
+    pills.innerHTML = SITE.services.map(n => `<span class="pill" style="visibility:hidden;font-size:${fs}px">${esc(n)}</span>`).join("");
+    let x = 10, y = H - 50, i = 0;
+    [...pills.children].forEach(el => {
+      const w = el.offsetWidth, h = el.offsetHeight;
+      if (x + w > W - 10) { x = 10 + r() * 14; y -= h + 8; }
+      const rot = (r() - .5) * (w < 100 ? 40 : 22);
+      el.style.cssText = `font-size:${fs}px;left:${x.toFixed(0)}px;top:${(y - r() * 5).toFixed(0)}px;rotate:${rot.toFixed(0)}deg;animation-delay:${(i++ * 45)}ms`;
+      x += w + 4 + r() * 8;
+    });
+    if (y > 16) break;
+  }
+};
+$("openPricing").onclick = () => { open("pricing"); pile(); };
+
+/* viewer */
+let cur = 0;
+const show = (i) => { cur = (i + items.length) % items.length; const it = items[cur]; $("lbBig").innerHTML = SAMPLE ? sample(cur) : /\.mp4$/.test(it.src) ? vid(it) : `<img src="${esc(it.src)}" alt="${esc(it.title || "")}"${it.h / it.w > 1.9 ? ' class="tall"' : ""}>`; $("lbBig").scrollTop = 0; $("lbCap").textContent = it.title || ""; };
+grid.addEventListener("click", e => { const b = e.target.closest(".tile"); if (b) { show(+b.dataset.i); open("lb"); } });
+$("prev").onclick = () => show(cur - 1); $("next").onclick = () => show(cur + 1);
+if (location.hash === "#pricing") $("openPricing").click();
+}
+</script>
