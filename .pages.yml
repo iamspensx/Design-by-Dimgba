@@ -114,7 +114,7 @@ content:
           - { name: name, type: string }
           - { name: logo, label: Logo (PNG or JPG; a white or clear background works best), type: image }
       - name: steps_title
-        label: How it works heading (pricing version only)
+        label: "How it works heading (pricing version only). Put *stars* around words to show them in italic"
         type: string
       - name: steps
         label: How it works cards
@@ -127,7 +127,7 @@ content:
         label: Benefits small label
         type: string
       - name: benefits_title
-        label: Benefits heading
+        label: "Benefits heading. Put *stars* around words to show them in italic"
         type: string
       - name: benefits
         label: Benefits slider

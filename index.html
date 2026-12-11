@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wdth,wght@75..112,300..600&family=Montserrat:wght@400;500;600;700&family=Inter+Tight:wght@700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wdth,wght@75..112,300..600&family=Montserrat:wght@400;500;600;700&family=Inter+Tight:wght@700;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion, quiet studio: a link a designer sends a client
    IDEA the reference lander: a giant mono wordmark, a ticker, then a wall of work
@@ -39,6 +39,7 @@ body.modal .page{filter:blur(14px)}
 .testi{padding-block:clamp(40px,6vw,80px) clamp(16px,2vw,28px)}
 .tnav{display:flex;gap:8px;margin-top:22px}
 .h2c{font:700 clamp(30px,4.4vw,56px)/1.02 "Inter Tight","Helvetica Neue",Arial,sans-serif;letter-spacing:-.03em;text-align:center;margin:0 auto 28px;max-width:20ch;text-wrap:balance}
+.h2c em{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500;letter-spacing:-.01em}
 .lab2{text-align:center;font:500 12px "Martian Mono",monospace;font-stretch:75%;letter-spacing:.08em;text-transform:uppercase;color:var(--grey);margin:0 0 12px}
 .tools{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:0;margin:clamp(18px,2.4vw,30px) auto 0;max-width:980px}
 .tools li{display:flex;align-items:center;gap:8px;height:44px;padding:0 16px 0 8px;border:1px solid var(--line);border-radius:99px;background:var(--card);font-size:14px;font-weight:500;white-space:nowrap}
@@ -53,15 +54,19 @@ body.modal .page{filter:blur(14px)}
 .steps{padding-block:clamp(56px,8vw,110px) 0}
 .scards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);max-width:1300px;margin:0 auto}
 .scard{border-radius:26px;overflow:hidden;display:grid;grid-template-rows:minmax(230px,1fr) auto;min-height:460px;color:#fff;position:relative;isolation:isolate}
-.scard::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--g)}
+.scard::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--g);background-size:220% 220%;animation:drift 16s ease-in-out infinite alternate}
+.scard:nth-child(2)::before{animation-duration:19s;animation-delay:-6s}.scard:nth-child(3)::before{animation-duration:22s;animation-delay:-11s}
+@keyframes drift{0%{background-position:0% 0%}50%{background-position:100% 60%}100%{background-position:40% 100%}}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -10px}}
+.scard .art>*{animation:bob 6s ease-in-out infinite}.scard:nth-child(2) .art>*{animation-delay:-2s}.scard:nth-child(3) .art>*{animation-delay:-4s}
 .scard .art{position:relative;display:grid;place-items:center;padding:28px 22px 0}
 .scard .txt{padding:22px 26px 28px}
 .scard h3{font:700 clamp(24px,2.4vw,32px)/1.1 "Inter Tight",Arial,sans-serif;letter-spacing:-.02em;margin:0 0 8px}
 .scard p{margin:0;font-size:16px;opacity:.85;max-width:30ch}
 .g1 p{opacity:1}
-.g2{--g:radial-gradient(80% 70% at 20% 20%,#3a3a3a 0,transparent 60%),radial-gradient(90% 80% at 100% 100%,#00c828 0,#005c16 35%,transparent 65%),#0b0b0b}
-.g3{--g:radial-gradient(100% 80% at 50% 0%,#c2ffcc 0,#00c828 25%,#004a12 60%,#0b0b0b 100%)}
-.g1{--g:linear-gradient(160deg,#e0ffe5 0%,#00c828 38%,#00a020 70%,#00330d 100%);color:#101010}
+.g2{--g:radial-gradient(60% 55% at 25% 25%,#4a4a4a 0,transparent 60%),radial-gradient(70% 60% at 80% 85%,#333 0,transparent 65%),#0e0e0e}
+.g3{--g:radial-gradient(70% 55% at 50% 10%,#5a5a5a 0,#2c2c2c 40%,transparent 75%),radial-gradient(60% 50% at 15% 90%,#262626 0,transparent 70%),#101010}
+.g1{--g:radial-gradient(65% 55% at 80% 15%,#555 0,transparent 62%),linear-gradient(160deg,#2e2e2e 0%,#1c1c1c 45%,#0b0b0b 100%)}
 .mini{background:#0d0d0d;color:#f2f2f2;border-radius:18px;padding:18px 20px;width:min(300px,100%);box-shadow:0 24px 50px rgb(0 0 0/.35);rotate:-3deg}
 .mini small{display:block;color:#9b9b9b;font-size:13px}
 .mini b{display:block;font:700 34px/1.1 "Inter Tight",Arial,sans-serif;letter-spacing:-.02em;margin:6px 0 12px}
@@ -69,7 +74,7 @@ body.modal .page{filter:blur(14px)}
 .mini i{display:inline-block;font-style:normal;font-size:12px;border:1px dashed #3a3a3a;border-radius:99px;padding:4px 10px;margin:0 4px 6px 0}
 .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:340px}
 .chips span{padding:8px 14px;border-radius:99px;background:rgb(255 255 255/.12);backdrop-filter:blur(6px);border:1px solid rgb(255 255 255/.18);font-size:14px}
-.chips span:nth-child(3n){background:#00c828;color:#101010;border-color:#00c828}
+.chips span:nth-child(3n){background:#e9e9e9;color:#101010;border-color:#e9e9e9}
 .stack{position:relative;width:210px;height:220px}
 .stack img{position:absolute;width:150px;height:200px;object-fit:cover;object-position:top;border-radius:14px;border:4px solid #fff;box-shadow:0 18px 40px rgb(0 0 0/.35)}
 .stack img:nth-child(1){left:0;top:16px;rotate:-12deg}
@@ -79,9 +84,9 @@ body.modal .page{filter:blur(14px)}
 .btrack{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 4*18px)/5);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .btrack::-webkit-scrollbar{display:none}
 .ben{scroll-snap-align:start}
-.ben .tile2{aspect-ratio:1;border-radius:24px;display:grid;place-items:center;background:var(--g);margin-bottom:16px}
-.ben .tile2 svg{width:30%;height:30%;fill:none;stroke:#101010;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 6px 10px rgb(0 0 0/.25))}
-.ben:nth-child(3n+2) .tile2 svg{stroke:#00c828}
+.ben .tile2{aspect-ratio:1;border-radius:24px;display:grid;place-items:center;background:var(--g);background-size:220% 220%;animation:drift 15s ease-in-out infinite alternate;margin-bottom:16px}
+.ben:nth-child(2n) .tile2{animation-duration:18s;animation-delay:-5s}.ben:nth-child(3n) .tile2{animation-delay:-9s}
+.ben .tile2 svg{width:30%;height:30%;fill:none;stroke:#f2f2f2;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 6px 10px rgb(0 0 0/.25))}
 .ben h3{font:700 20px/1.2 "Inter Tight",Arial,sans-serif;letter-spacing:-.01em;margin:0 0 6px}
 .ben p{margin:0;color:var(--grey);font-size:15px}
 .proms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:clamp(36px,5vw,64px)}
@@ -94,7 +99,7 @@ body.modal .page{filter:blur(14px)}
 @media(max-width:1100px){.btrack{grid-auto-columns:calc((100% - 2*18px)/3)}}
 @media(max-width:860px){.scards{grid-template-columns:minmax(0,1fr)}.scard{min-height:400px}.btrack{grid-auto-columns:calc((100% - 18px)/2)}.proms{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.btrack{grid-auto-columns:78%}.tools li{height:40px;font-size:13px;padding-right:12px}.tools svg{width:24px;height:24px}}
-@media(prefers-reduced-motion:reduce){.mtrack{animation:none;flex-wrap:wrap;justify-content:center;width:auto}}
+@media(prefers-reduced-motion:reduce){.scard::before,.scard .art>*,.ben .tile2{animation:none}.mtrack{animation:none;flex-wrap:wrap;justify-content:center;width:auto}}
 .thead{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:18px}
 .thead h2{font:700 clamp(26px,3.2vw,40px)/1.05 "Inter Tight","Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;margin:0}
 .tnav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
@@ -335,12 +340,13 @@ if (BR.length) {
   $("brands").hidden = false;
 }
 
-/* how it works */
+/* how it works; *words* in a heading show in Playfair italic */
+const rich = (t) => esc(t || "").replace(/\*([^*]+)\*/g, "<em>$1</em>");
 const BI = { chat: '<path d="M4 5h16v11H9l-5 4V5Z"/>', tag: '<path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/>', bolt: '<path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/>', star: '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/>', cube: '<path d="m12 2 9 5v10l-9 5-9-5V7l9-5Z"/><path d="m3 7 9 5 9-5M12 12v10"/>', layers: '<path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/>', check: '<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>', pause: '<circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/>', clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', heart: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/>' };
-const GR = ["linear-gradient(150deg,#dcffe3,#00c828 45%,#008a1b)", "radial-gradient(90% 90% at 80% 90%,#00c828 0,#004d12 40%,#0b0b0b 80%)", "linear-gradient(200deg,#d9d9d9,#8a8a8a 50%,#2a2a2a)", "radial-gradient(100% 100% at 20% 10%,#ffffff 0,#00c828 35%,#00731a 75%)", "linear-gradient(160deg,#1c1c1c,#3d3d3d 50%,#00c828 140%)", "radial-gradient(120% 100% at 100% 0,#b3ffc0 0,#00b324 35%,#00300c 90%)"];
+const GR = ["radial-gradient(60% 55% at 30% 25%,#555 0,transparent 65%),#151515", "linear-gradient(150deg,#3a3a3a,#1a1a1a 55%,#0b0b0b)", "radial-gradient(70% 60% at 75% 80%,#4a4a4a 0,transparent 65%),#121212", "linear-gradient(200deg,#2f2f2f,#141414 60%,#262626)", "radial-gradient(60% 60% at 50% 0,#5a5a5a 0,#222 55%,#0d0d0d)", "radial-gradient(65% 55% at 20% 85%,#444 0,transparent 65%),linear-gradient(160deg,#1c1c1c,#2a2a2a)"];
 const ST = SITE.steps || [];
 if (ST.length && !PORT) {
-  $("stepsTitle").textContent = SITE.steps_title || "";
+  $("stepsTitle").innerHTML = rich(SITE.steps_title);
   const plan = (SITE.plans || [])[0] || {};
   const pics = WORKS.filter(w => w.thumb && /\.jpg$/.test(w.src)).slice(0, 3);
   const art = [
@@ -353,7 +359,7 @@ if (ST.length && !PORT) {
 const BE = SITE.benefits || [];
 if (BE.length && !PORT) {
   $("bensLabel").textContent = SITE.benefits_label || "";
-  $("bensTitle").textContent = SITE.benefits_title || "";
+  $("bensTitle").innerHTML = rich(SITE.benefits_title);
   $("btrack").innerHTML = BE.map((x, i) => `<div class="ben"><div class="tile2" style="--g:${GR[i % GR.length]}"><svg viewBox="0 0 24 24">${BI[x.icon] || BI.star}</svg></div><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></div>`).join("");
   $("proms").innerHTML = (SITE.promises || []).map(x => `<div class="prom"><h3><svg viewBox="0 0 24 24">${BI[x.icon] || BI.check}</svg>${esc(x.title)}</h3><p>${esc(x.text)}</p></div>`).join("");
   const bt = $("btrack"), bstep = () => (bt.firstElementChild?.getBoundingClientRect().width || 200) + 18;

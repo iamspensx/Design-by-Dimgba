@@ -132,7 +132,7 @@
       "logo": "work/brand-figma.png"
     }
   ],
-  "steps_title": "Design the way it should work",
+  "steps_title": "Design the way it *should work.*",
   "steps": [
     {
       "title": "Subscribe",
@@ -148,7 +148,7 @@
     }
   ],
   "benefits_label": "Why work with me",
-  "benefits_title": "One designer, every format, one monthly price",
+  "benefits_title": "One designer, every format, *one monthly price.*",
   "benefits": [
     {
       "icon": "chat",
