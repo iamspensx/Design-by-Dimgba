@@ -16,9 +16,10 @@
    COLOUR white sheet on light grey, near-black ink, logo grey; colour comes from the work
    TYPE Montserrat for everything, Playfair Display italic for accent words
    LAYOUT wordmark full width, ticker, grid 3 cols laptop / 2 at 720 / 1 phone; dock fixed bottom centre */
-:root{color-scheme:light dark;--lime:#00c828;--bg:light-dark(#ffffff,#0d0d0d);--ink:light-dark(#141414,#f2f2f2);--grey:light-dark(#707070,#9b9b9b);--line:light-dark(#e7e7e7,#262626);--soft:light-dark(#f3f3f3,#1a1a1a);--card:light-dark(#ffffff,#151515)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+/* light by default; the .dk class on <html> (set by the switch, the host page or the device) turns on dark. Plain colour values, so older phones get dark mode too */
+:root{color-scheme:light;--lime:#00c828;--bg:#ffffff;--ink:#141414;--grey:#707070;--line:#e7e7e7;--soft:#f3f3f3;--card:#ffffff;--frame:#f1f1f1;--fstroke:#d6d6d6;--cnt:var(--lime)}
+:root.dk{color-scheme:dark;--bg:#0d0d0d;--ink:#f2f2f2;--grey:#9b9b9b;--line:#262626;--soft:#1a1a1a;--card:#151515;--frame:#161616;--fstroke:rgb(255 255 255/.08);--cnt:#008a1b}
+body{background:var(--bg);color:var(--ink)}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;margin:0;overflow-x:clip}
@@ -35,7 +36,7 @@ body.modal .page{filter:blur(14px)}
 .stats{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:clamp(10px,1.4vw,18px);max-width:calc(var(--n,4)*275px);margin:clamp(28px,4vw,56px) auto 0}
 .stat{display:grid;align-content:start;justify-items:center;text-align:center;gap:8px;padding:clamp(18px,2vw,26px) 12px;border-radius:20px;background:var(--soft)}
 .stat i{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:#141414;color:var(--lime);rotate:-6deg}
-:root[data-theme=dark] .stat i{background:#050505;box-shadow:0 0 0 1px #2c2c2c,0 0 18px rgb(0 200 40/.18)}
+:root.dk .stat i{background:#050505;box-shadow:0 0 0 1px #2c2c2c,0 0 18px rgb(0 200 40/.18)}
 .testi{padding-block:clamp(40px,6vw,80px) clamp(16px,2vw,28px)}
 .tnav{display:flex;gap:8px;margin-top:22px}
 .h2c{font:700 clamp(30px,4.4vw,56px)/1.02 Montserrat,system-ui,sans-serif;letter-spacing:-.03em;text-align:center;margin:0 auto 28px;max-width:24ch;text-wrap:balance}
@@ -127,14 +128,12 @@ body.modal .page{filter:blur(14px)}
 .quote.proj b{font:600 17px Montserrat,system-ui,sans-serif;letter-spacing:-.02em}
 .quote.proj span{font-size:14px;color:var(--grey)}
 .quote .tag{position:absolute;top:18px;right:18px;font:500 11px Montserrat,system-ui,sans-serif;background:var(--lime);color:#141414;padding:3px 8px;border-radius:99px}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .stat i{background:#050505;box-shadow:0 0 0 1px #2c2c2c,0 0 18px rgb(0 200 40/.18)}}
-:root[data-theme=dark] .quote:not(.proj):first-child{box-shadow:inset 0 0 0 1px rgb(0 200 40/.35)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .quote:not(.proj):first-child{box-shadow:inset 0 0 0 1px rgb(0 200 40/.35)}}
+:root.dk .quote:not(.proj):first-child{box-shadow:inset 0 0 0 1px rgb(0 200 40/.35)}
 .stat i svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .stat b{font:600 clamp(40px,5.4vw,68px)/1 Montserrat,system-ui,sans-serif;letter-spacing:-.02em}
 .stat b sup{font-size:.45em;vertical-align:.9em;margin-left:2px;color:var(--grey)}
 .stat span{font-size:13px;color:var(--grey);line-height:1.35}
-.ticker{overflow:hidden;border-block:1px solid var(--line);margin-top:clamp(10px,1.6vw,20px);white-space:nowrap;font-size:12px;color:var(--grey)}
+.ticker{overflow:hidden;border-block:1px solid var(--line);margin-top:clamp(28px,4vw,56px);white-space:nowrap;font-size:12px;color:var(--grey)}
 .ticker div{display:inline-flex;gap:40px;padding-block:9px;animation:tick 40s linear infinite}
 .ticker span::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--ink);margin-right:14px;vertical-align:middle}
 @keyframes tick{to{transform:translateX(-50%)}}
@@ -147,16 +146,16 @@ body.modal .page{filter:blur(14px)}
 .filt button small{font:500 11px Montserrat,system-ui,sans-serif;color:var(--grey)}
 .filt button:hover{border-color:var(--ink)}
 .filt button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.filt button[aria-pressed=true] small{color:light-dark(var(--lime),#008a1b)}
+.filt button[aria-pressed=true] small{color:var(--cnt)}
 @media(max-width:700px){.filt{justify-content:flex-start;margin-inline:calc(-1*max(3vw,16px));padding-inline:max(3vw,16px)}}
 .foot{padding-block:8px;text-align:center;color:var(--grey);font-size:13px;min-height:1px}
 .sitefoot{padding-bottom:150px}
-.bye{margin:clamp(48px,8vw,120px) 0 0;font-family:Montserrat,system-ui,sans-serif;font-weight:800;letter-spacing:-.045em;line-height:.95;text-align:center;white-space:nowrap}
+.bye{margin:clamp(48px,8vw,120px) 0 0;font:800 clamp(30px,5vw,64px)/1.05 Montserrat,system-ui,sans-serif;letter-spacing:-.03em;text-transform:uppercase;text-align:center;text-wrap:balance}
 .bye span{display:block}
 .bye span+span{color:var(--grey)}
 .toolsec{padding-top:clamp(40px,6vw,80px)}
 .toolsec .tools{margin-top:0}
-.wk{position:relative;padding:clamp(7px,.9vw,12px);border-radius:clamp(18px,1.8vw,26px);background:light-dark(#f1f1f1,#161616);box-shadow:inset 0 0 0 1px light-dark(#d6d6d6,rgb(255 255 255/.08))}
+.wk{position:relative;padding:clamp(7px,.9vw,12px);border-radius:clamp(18px,1.8vw,26px);background:var(--frame);box-shadow:inset 0 0 0 1px var(--fstroke)}
 .wk .ptag{position:absolute;left:calc(clamp(7px,.9vw,12px) + 12px);top:calc(clamp(7px,.9vw,12px) + 12px);font:500 13px/1 Montserrat,system-ui,sans-serif;color:#fff;background:rgb(95 95 95/.72);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding:8px 14px;border-radius:99px;pointer-events:none;box-shadow:inset 0 0 0 1px rgb(255 255 255/.12)}
 .wk .snd{position:absolute;right:calc(clamp(7px,.9vw,12px) + 12px);bottom:calc(clamp(7px,.9vw,12px) + 12px);width:44px;height:44px;border-radius:50%;border:0;display:grid;place-items:center;cursor:pointer;color:#fff;background:rgb(95 95 95/.72);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1px rgb(255 255 255/.12);transition:background .2s,color .2s}
 .wk .snd svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -181,13 +180,12 @@ body.modal .page{filter:blur(14px)}
 .mode svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .mode:hover,.help:hover{border-color:var(--ink)}
 .mode .sun{display:none}
-:root[data-theme=dark] .mode .sun{display:block}:root[data-theme=dark] .mode .moon{display:none}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .mode .sun{display:block}:root:not([data-theme=light]) .mode .moon{display:none}}
+:root.dk .mode .sun{display:block}:root.dk .mode .moon{display:none}
 @media(max-width:600px){.mode{left:auto;right:16px;bottom:calc(86px + env(safe-area-inset-bottom,0px));box-shadow:0 6px 20px rgb(0 0 0/.12)}}
 .help{position:fixed;right:max(3vw,16px);bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:30;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--grey);font:600 16px Montserrat,sans-serif;cursor:pointer}
 .help::after{content:"";position:absolute;inset:-6px;border-radius:50%;background:radial-gradient(var(--lime),transparent 70%);opacity:.35;z-index:-1;filter:blur(6px)}
 .veil{position:fixed;inset:0;z-index:20;background:rgb(255 255 255/.25);display:grid;place-items:center;padding:20px 16px 100px}
-:root[data-theme=dark] .veil{background:rgb(0 0 0/.35)}
+:root.dk .veil{background:rgb(0 0 0/.35)}
 .sheet{background:var(--card);border:1px solid var(--line);border-radius:28px;width:min(780px,100%);max-height:calc(100svh - 130px);overflow:auto;padding:28px 24px 24px;position:relative;box-shadow:0 30px 80px rgb(0 0 0/.12);animation:pop .35s cubic-bezier(.2,.9,.3,1.2)}
 @keyframes pop{from{transform:translateY(16px) scale(.97);opacity:0}}
 .x{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
@@ -225,8 +223,7 @@ body.modal .page{filter:blur(14px)}
 .lb img.tall{max-height:none;width:min(100%,900px);margin:0 auto}
 .lb .bar{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;background:var(--card);font-size:14px}
 .lb .bar button{min-width:44px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:16px}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .about img{filter:invert(1)}:root:not([data-theme=light]) .veil{background:rgb(0 0 0/.35)}}
-:root[data-theme=dark] .about img{filter:invert(1)}
+:root.dk .about img{filter:invert(1)}
 @media(max-width:860px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.cols .pills{grid-column:1/-1;min-height:240px}}
 @media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cols{grid-template-columns:minmax(0,1fr)}.card{min-height:290px}.dock a,.dock button{padding:0 10px;font-size:12px}.dock a.ic{min-width:40px}.help{display:none}}
@@ -235,6 +232,18 @@ body.modal .page{filter:blur(14px)}
 </head>
 <body>
 <!--BODY-START-->
+<script>
+/* dark or light: the visitor's own choice wins, then the host page's theme, then the device setting */
+(function () {
+  var r = document.documentElement, mq = matchMedia("(prefers-color-scheme: dark)"), saved = null;
+  try { saved = localStorage.getItem("dbd-theme"); } catch (e) {}
+  var apply = function () { var t = r.getAttribute("data-theme"); r.classList.toggle("dk", saved ? saved === "dark" : t ? t === "dark" : mq.matches); };
+  apply();
+  if (mq.addEventListener) mq.addEventListener("change", apply);
+  new MutationObserver(apply).observe(r, { attributes: true, attributeFilter: ["data-theme"] });
+  window.dbdTheme = function () { saved = r.classList.contains("dk") ? "light" : "dark"; try { localStorage.setItem("dbd-theme", saved); } catch (e) {} apply(); };
+})();
+</script>
 
 <div class="page" id="page">
   <header class="band word">
@@ -492,10 +501,7 @@ const fit = () => {
   big.style.fontSize = (100 * target / wb * 0.99).toFixed(1) + "px";
 };
 fit(); document.fonts?.ready.then(fit); new ResizeObserver(fit).observe(big.parentElement);
-/* the goodbye lines each run the full width of the feed */
-const bye = $("bye");
-const fitBye = () => { const cs = getComputedStyle(bye.parentElement), W = bye.parentElement.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight); [...bye.children].forEach(sp => { sp.style.fontSize = "100px"; sp.style.display = "inline-block"; const w = sp.getBoundingClientRect().width; sp.style.display = ""; sp.style.fontSize = (100 * W / w * 0.995).toFixed(1) + "px"; }); };
-fitBye(); document.fonts?.ready.then(fitBye); new ResizeObserver(fitBye).observe(bye.parentElement);
+
 
 /* modals */
 let openId = null;
@@ -552,15 +558,7 @@ if (!PORT && location.hash === "#pricing") $("openPricing").click();
 };
 const fail = () => { document.getElementById("grid").innerHTML = '<p class="foot">The work could not be loaded. Please refresh the page.</p>'; };
 /* light / dark switch, remembered on this device */
-(() => {
-  const root = document.documentElement, mq = matchMedia("(prefers-color-scheme: dark)");
-  try { const t = localStorage.getItem("dbd-theme"); if (t === "light" || t === "dark") root.dataset.theme = t; } catch (e) {}
-  document.getElementById("mode").addEventListener("click", () => {
-    const dark = root.dataset.theme ? root.dataset.theme === "dark" : mq.matches, next = dark ? "light" : "dark";
-    root.dataset.theme = next;
-    try { localStorage.setItem("dbd-theme", next); } catch (e) {}
-  });
-})();
+document.getElementById("mode").addEventListener("click", () => window.dbdTheme());
 Promise.all(["site", "works", "testimonials"].map(n => fetch(`content/${n}.json`, { cache: "no-cache" }).then(r => r.ok ? r.json() : Promise.reject(r.status))))
   .then(([site, works, testimonials]) => boot({ site, works, testimonials }), fail);
 }
