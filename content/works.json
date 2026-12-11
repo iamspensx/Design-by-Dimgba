@@ -1,5 +1,131 @@
 [
   {
+    "src": "work/peechit-brand.jpg",
+    "title": "Peechit brand and website",
+    "type": "Branding",
+    "category": "UI/UX",
+    "thumb": "work/peechit-brand-t.jpg",
+    "w": 1400,
+    "h": 2567
+  },
+  {
+    "src": "work/ccs-poster-tv.jpg",
+    "title": "Creative Corner Summit 2.0 poster",
+    "type": "Post",
+    "category": "Print & Social",
+    "thumb": "work/ccs-poster-tv-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/nra-identity.jpg",
+    "title": "National Reform Ambassadors of Nigeria identity",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/nra-identity-t.jpg",
+    "w": 1400,
+    "h": 2567
+  },
+  {
+    "src": "work/ccs-logo.jpg",
+    "title": "Creative Corner Summit 2.0 logo",
+    "type": "Logo",
+    "category": "Logo & Branding",
+    "thumb": "work/ccs-logo-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/ccs-shoot-it.jpg",
+    "title": "Creative Corner Summit, Shoot It",
+    "type": "Post",
+    "category": "Print & Social",
+    "thumb": "work/ccs-shoot-it-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/aec-identity.jpg",
+    "title": "Aba Express Connect brand identity",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/aec-identity-t.jpg",
+    "w": 1400,
+    "h": 3368
+  },
+  {
+    "src": "work/ccs-currency.jpg",
+    "title": "Creative Corner Summit currency cards",
+    "type": "Post",
+    "category": "Print & Social",
+    "thumb": "work/ccs-currency-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/crunchies-identity.jpg",
+    "title": "Crunchies logo and stickers",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/crunchies-identity-t.jpg",
+    "w": 1400,
+    "h": 2567
+  },
+  {
+    "src": "work/ccs-poster-corner.jpg",
+    "title": "Creative Corner Summit 2.0 poster",
+    "type": "Post",
+    "category": "Print & Social",
+    "thumb": "work/ccs-poster-corner-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/ccs-type.jpg",
+    "title": "Creative Corner Summit type and colours",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/ccs-type-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/tonimas-identity.jpg",
+    "title": "Tonimas brand identity",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/tonimas-identity-t.jpg",
+    "w": 1400,
+    "h": 2567
+  },
+  {
+    "src": "work/ccs-screens.jpg",
+    "title": "Creative Corner Summit screens",
+    "type": "Post",
+    "category": "Print & Social",
+    "thumb": "work/ccs-screens-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/ccs-icons.jpg",
+    "title": "Creative Corner Summit icons",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/ccs-icons-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/ccs-halftone.jpg",
+    "title": "Creative Corner Summit strokes and halftone",
+    "type": "Post",
+    "category": "Print & Social",
+    "thumb": "work/ccs-halftone-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
     "src": "work/napa-logo-anim.mp4",
     "title": "Napa Onwusah logo animation",
     "type": "Logo animation",
