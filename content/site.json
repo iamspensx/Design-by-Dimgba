@@ -109,7 +109,7 @@
     "ChatGPT",
     "Blender"
   ],
-  "brands_title": "Brands I've worked with",
+  "brands_title": "Brands I've *worked with*",
   "brands": [
     {
       "name": "Oilserv",
@@ -147,38 +147,33 @@
       "text": "Get your designs in 48 to 72 hours, or from 12 hours on VIP."
     }
   ],
-  "benefits_label": "Why work with me",
-  "benefits_title": "One designer, every format, *one monthly price.*",
+  "benefits_label": "",
+  "benefits_title": "Why work with me",
   "benefits": [
     {
       "icon": "chat",
-      "title": "Direct line to me",
-      "text": "No account managers in between. Message or call me on WhatsApp."
+      "title": "Direct access to me",
+      "text": ""
     },
     {
       "icon": "tag",
       "title": "Fixed monthly price",
-      "text": "$1,500 or $3,000 a month. No quotes for every single job."
+      "text": ""
     },
     {
       "icon": "bolt",
       "title": "Fast delivery",
-      "text": "48 to 72 hours on Base, and from 12 hours on VIP."
+      "text": ""
     },
     {
       "icon": "star",
       "title": "10+ years of craft",
-      "text": "800+ projects for brands, events, NGOs and businesses."
+      "text": ""
     },
     {
       "icon": "cube",
       "title": "Every format",
-      "text": "Branding, packaging, 3D renders, motion, print and web in one place."
-    },
-    {
-      "icon": "layers",
-      "title": "The right tools",
-      "text": "Adobe, Figma, Blender and AI tools, used where they help your project."
+      "text": ""
     }
   ],
   "promises": [

@@ -48,6 +48,9 @@ body.modal .page{filter:blur(14px)}
 .mtrack{display:flex;gap:16px;width:max-content;animation:tick var(--dur,40s) linear infinite}
 .marq:hover .mtrack{animation-play-state:paused}
 .brands{padding-block:clamp(36px,5vw,64px) 0}
+.bframe{max-width:1440px;margin:0 auto;border:1px solid var(--line);border-radius:clamp(22px,2.4vw,32px);background:var(--soft);padding:clamp(22px,3vw,36px) 0 clamp(24px,3vw,38px)}
+.btitle{text-align:center;font:700 clamp(24px,2.8vw,36px)/1.1 "Inter Tight",Arial,sans-serif;letter-spacing:-.03em;margin:0 16px clamp(18px,2.4vw,28px)}
+.btitle em{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500;letter-spacing:-.01em}
 .brands .mtrack{gap:clamp(28px,4vw,56px);align-items:center}
 .brands img{height:clamp(44px,5vw,64px);width:auto;filter:grayscale(1) contrast(1.1);opacity:.75;transition:filter .3s,opacity .3s;border-radius:10px;background:#fff;padding:6px 10px}
 .brands img:hover{filter:none;opacity:1}
@@ -81,14 +84,14 @@ body.modal .page{filter:blur(14px)}
 .stack img:nth-child(2){left:60px;top:0;rotate:8deg}
 .stack img:nth-child(3){left:30px;top:24px;rotate:-1deg}
 .bens{padding-block:clamp(56px,8vw,110px) 0;max-width:1440px;margin:0 auto}
-.btrack{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 4*18px)/5);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.btrack{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
 .btrack::-webkit-scrollbar{display:none}
-.ben{scroll-snap-align:start}
+.ben{flex:0 1 calc((100% - 4*18px)/5);min-width:150px;text-align:center}
 .ben .tile2{aspect-ratio:1;border-radius:24px;display:grid;place-items:center;background:var(--g);background-size:220% 220%;animation:drift 15s ease-in-out infinite alternate;margin-bottom:16px}
 .ben:nth-child(2n) .tile2{animation-duration:18s;animation-delay:-5s}.ben:nth-child(3n) .tile2{animation-delay:-9s}
 .ben .tile2 svg{width:30%;height:30%;fill:none;stroke:#f2f2f2;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 6px 10px rgb(0 0 0/.25))}
-.ben h3{font:700 20px/1.2 "Inter Tight",Arial,sans-serif;letter-spacing:-.01em;margin:0 0 6px}
-.ben p{margin:0;color:var(--grey);font-size:15px}
+.ben h3{font:600 clamp(16px,1.4vw,19px)/1.25 Montserrat,system-ui,sans-serif;letter-spacing:-.025em;margin:0 0 6px}
+.ben p{margin:0;color:var(--grey);font-size:15px;letter-spacing:-.01em}
 .proms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:clamp(36px,5vw,64px)}
 .prom{border:1.5px dashed color-mix(in srgb,var(--ink) 28%,transparent);border-radius:22px;padding:clamp(22px,3vw,36px)}
 .prom h3{display:flex;align-items:center;gap:12px;font:700 clamp(20px,2vw,26px)/1.2 "Inter Tight",Arial,sans-serif;margin:0 0 8px}
@@ -106,10 +109,10 @@ body.modal .page{filter:blur(14px)}
 .tnav button:hover{border-color:var(--ink)}
 .quote{margin:0;width:min(380px,82vw);flex:none;display:flex;flex-direction:column;gap:18px;padding:26px 24px 22px;border-radius:22px;background:var(--soft);position:relative;min-height:250px}
 .quote::before{content:"\201C";font:800 72px/.7 "Inter Tight",Arial,sans-serif;color:var(--ink);height:34px}
-.quote:first-child{background:#141414;color:#f2f2f2}
-.quote:first-child::before{color:var(--lime)}
-.quote:first-child .who span{color:#a3a3a3}
-.quote:first-child .av{background:var(--lime);color:#141414}
+.quote:not(.proj):first-child{background:#141414;color:#f2f2f2}
+.quote:not(.proj):first-child::before{color:var(--lime)}
+.quote:not(.proj):first-child .who span{color:#a3a3a3}
+.quote:not(.proj):first-child .av{background:var(--lime);color:#141414}
 .quote p{margin:0;font-size:16px;line-height:1.6;flex:1}
 .who{display:flex;align-items:center;gap:12px}
 .who img,.av{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none}
@@ -117,10 +120,16 @@ body.modal .page{filter:blur(14px)}
 .who div{display:grid;line-height:1.3}
 .who b{font-size:15px}
 .who span{font-size:13px;color:var(--grey)}
+.quote.proj{padding:10px 10px 18px;gap:14px;min-height:0;background:var(--soft);color:var(--ink);box-shadow:none}
+.quote.proj::before{content:none}
+.quote.proj img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;border-radius:14px;display:block}
+.quote.proj figcaption{display:grid;gap:4px;padding:0 10px;line-height:1.3}
+.quote.proj b{font:600 17px Montserrat,system-ui,sans-serif;letter-spacing:-.02em}
+.quote.proj span{font-size:14px;color:var(--grey)}
 .quote .tag{position:absolute;top:18px;right:18px;font:500 11px "Martian Mono",monospace;font-stretch:75%;background:var(--lime);color:#141414;padding:3px 8px;border-radius:99px}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .stat i{background:#050505;box-shadow:0 0 0 1px #2c2c2c,0 0 18px rgb(0 200 40/.18)}}
-:root[data-theme=dark] .quote:first-child{box-shadow:inset 0 0 0 1px rgb(0 200 40/.35)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .quote:first-child{box-shadow:inset 0 0 0 1px rgb(0 200 40/.35)}}
+:root[data-theme=dark] .quote:not(.proj):first-child{box-shadow:inset 0 0 0 1px rgb(0 200 40/.35)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .quote:not(.proj):first-child{box-shadow:inset 0 0 0 1px rgb(0 200 40/.35)}}
 .stat i svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .stat b{font:600 clamp(40px,5.4vw,68px)/1 "Martian Mono",monospace;font-stretch:75%;letter-spacing:-.02em}
 .stat b sup{font-size:.45em;vertical-align:.9em;margin-left:2px;color:var(--grey)}
@@ -229,12 +238,11 @@ body.modal .page{filter:blur(14px)}
     <div class="stats" id="stats"></div>
   </header>
   <div class="ticker mono" aria-hidden="true"><div id="tick"></div></div>
-  <section class="brands" id="brands" hidden><p class="lab2" id="brandsTitle"></p><div class="marq"><div class="mtrack" id="brandTrack"></div></div></section>
+  <section class="brands band" id="brands" hidden><div class="bframe"><h2 class="btitle" id="brandsTitle"></h2><div class="marq"><div class="mtrack" id="brandTrack"></div></div></div></section>
   <section class="band steps sales" id="steps" hidden><h2 class="h2c" id="stepsTitle"></h2><div class="scards" id="scards"></div></section>
   <section class="band bens sales" id="bens" hidden>
-    <p class="lab2" id="bensLabel"></p><h2 class="h2c" id="bensTitle"></h2>
+    <p class="lab2" id="bensLabel" hidden></p><h2 class="h2c" id="bensTitle"></h2>
     <div class="btrack" id="btrack"></div>
-    <div class="tnav"><button id="bPrev" aria-label="Previous">←</button><button id="bNext" aria-label="Next">→</button></div>
     <div class="proms" id="proms"></div>
   </section>
   <section class="testi" id="testi" aria-labelledby="tt" hidden>
@@ -310,9 +318,13 @@ $("stats").innerHTML = stats.map(x => `<div class="stat"><i><svg viewBox="0 0 24
 $("stats").style.setProperty("--n", stats.length);
 
 /* testimonials: sample cards until real ones are added */
+/* *words* in a heading show in Playfair italic */
+const rich = (t) => esc(t || "").replace(/\*([^*]+)\*/g, "<em>$1</em>");
 const TS = TESTI.length ? TESTI : [1, 2, 3].map(() => ({ sample: true, quote: "Your client's words go here. Two or three sentences about working with Dimgba read best.", name: "Client name", role: "Role, Company" }));
 const initials = (n) => String(n || "?").split(/\s+/).map(w => w[0]).slice(0, 2).join("").toUpperCase();
-$("trail").innerHTML = Array(TS.length < 5 ? 4 : 2).fill(TS).flat().map(q => `<figure class="quote">${q.sample ? '<span class="tag">Sample</span>' : ""}<p>${esc(q.quote)}</p>
+const said = TS.some(q => q.quote && !q.sample);
+$("tt").innerHTML = rich(said ? SITE.testimonials_title || "What clients *say*" : SITE.clients_title || "Recent *clients*");
+$("trail").innerHTML = Array(TS.length < 5 ? 4 : 2).fill(TS).flat().map(q => !q.quote ? `<figure class="quote proj">${q.photo ? `<img src="${esc(q.photo)}" alt="" loading="lazy">` : ""}<figcaption><b>${esc(q.name)}</b><span>${esc(q.role || "")}</span></figcaption></figure>` : `<figure class="quote">${q.sample ? '<span class="tag">Sample</span>' : ""}<p>${esc(q.quote)}</p>
   <figcaption class="who">${q.photo ? `<img src="${esc(q.photo)}" alt="" loading="lazy">` : `<span class="av">${esc(initials(q.name))}</span>`}<div><b>${esc(q.name)}</b><span>${esc(q.role || "")}</span></div></figcaption></figure>`).join("");
 $("testi").hidden = false;
 $("trail").style.setProperty("--dur", Math.max(30, TS.length * 9) + "s");
@@ -333,15 +345,14 @@ $("tools").innerHTML = (SITE.tools || []).map(n => `<li>${TI[n] || TI.app(esc(TA
 /* brands strip */
 const BR = SITE.brands || [];
 if (BR.length) {
-  $("brandsTitle").textContent = SITE.brands_title || "";
+  $("brandsTitle").innerHTML = rich(SITE.brands_title);
   const one = BR.map(b => `<img src="${esc(b.logo)}" alt="${esc(b.name)}" title="${esc(b.name)}" loading="lazy">`).join("");
   $("brandTrack").innerHTML = Array(BR.length < 6 ? 4 : 2).fill(one).join("");
   $("brandTrack").style.setProperty("--dur", Math.max(20, BR.length * 6) + "s");
   $("brands").hidden = false;
 }
 
-/* how it works; *words* in a heading show in Playfair italic */
-const rich = (t) => esc(t || "").replace(/\*([^*]+)\*/g, "<em>$1</em>");
+/* how it works */
 const BI = { chat: '<path d="M4 5h16v11H9l-5 4V5Z"/>', tag: '<path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/>', bolt: '<path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/>', star: '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/>', cube: '<path d="m12 2 9 5v10l-9 5-9-5V7l9-5Z"/><path d="m3 7 9 5 9-5M12 12v10"/>', layers: '<path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/>', check: '<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>', pause: '<circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/>', clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', heart: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/>' };
 const GR = ["radial-gradient(60% 55% at 30% 25%,#555 0,transparent 65%),#151515", "linear-gradient(150deg,#3a3a3a,#1a1a1a 55%,#0b0b0b)", "radial-gradient(70% 60% at 75% 80%,#4a4a4a 0,transparent 65%),#121212", "linear-gradient(200deg,#2f2f2f,#141414 60%,#262626)", "radial-gradient(60% 60% at 50% 0,#5a5a5a 0,#222 55%,#0d0d0d)", "radial-gradient(65% 55% at 20% 85%,#444 0,transparent 65%),linear-gradient(160deg,#1c1c1c,#2a2a2a)"];
 const ST = SITE.steps || [];
@@ -358,13 +369,10 @@ if (ST.length && !PORT) {
 }
 const BE = SITE.benefits || [];
 if (BE.length && !PORT) {
-  $("bensLabel").textContent = SITE.benefits_label || "";
+  $("bensLabel").textContent = SITE.benefits_label || ""; $("bensLabel").hidden = !SITE.benefits_label;
   $("bensTitle").innerHTML = rich(SITE.benefits_title);
-  $("btrack").innerHTML = BE.map((x, i) => `<div class="ben"><div class="tile2" style="--g:${GR[i % GR.length]}"><svg viewBox="0 0 24 24">${BI[x.icon] || BI.star}</svg></div><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></div>`).join("");
+  $("btrack").innerHTML = BE.map((x, i) => `<div class="ben"><div class="tile2" style="--g:${GR[i % GR.length]}"><svg viewBox="0 0 24 24">${BI[x.icon] || BI.star}</svg></div><h3>${esc(x.title)}</h3>${x.text ? `<p>${esc(x.text)}</p>` : ""}</div>`).join("");
   $("proms").innerHTML = (SITE.promises || []).map(x => `<div class="prom"><h3><svg viewBox="0 0 24 24">${BI[x.icon] || BI.check}</svg>${esc(x.title)}</h3><p>${esc(x.text)}</p></div>`).join("");
-  const bt = $("btrack"), bstep = () => (bt.firstElementChild?.getBoundingClientRect().width || 200) + 18;
-  $("bPrev").onclick = () => bt.scrollBy({ left: -bstep(), behavior: "smooth" });
-  $("bNext").onclick = () => bt.scrollBy({ left: bstep(), behavior: "smooth" });
   $("bens").hidden = false;
 }
 

@@ -98,7 +98,8 @@ def main():
     tchanged = False
     for q in tests:
         p = (q.get("photo") or "").lstrip("/")
-        if p and p.lower().endswith(IMG) and os.path.exists(path(p)) and os.path.getsize(path(p)) > 150_000:
+        # only real testimonial photos become small round faces; client cards keep their work image
+        if q.get("quote") and p and p.lower().endswith(IMG) and os.path.exists(path(p)) and os.path.getsize(path(p)) > 150_000:
             im = flatten(Image.open(path(p)))
             im = ImageOps.fit(im, (300, 300), Image.LANCZOS)
             out = os.path.splitext(p)[0] + "-face.jpg"
