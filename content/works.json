@@ -9,6 +9,114 @@
     "h": 2567
   },
   {
+    "src": "work/autohaus-logo.jpg",
+    "title": "AutoHaus by LSM logo",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/autohaus-logo-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/autohaus-post-coffee.jpg",
+    "title": "AutoHaus social post",
+    "type": "Post",
+    "category": "Print & Social",
+    "thumb": "work/autohaus-post-coffee-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/autohaus-grand-opening.jpg",
+    "title": "AutoHaus grand opening flyer",
+    "type": "Flyer",
+    "category": "Print & Social",
+    "thumb": "work/autohaus-grand-opening-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/autohaus-id.jpg",
+    "title": "AutoHaus staff ID badge",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/autohaus-id-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/autohaus-drift-thursday.jpg",
+    "title": "AutoHaus Drift Thursday post",
+    "type": "Post",
+    "category": "Print & Social",
+    "thumb": "work/autohaus-drift-thursday-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/autohaus-brand.jpg",
+    "title": "AutoHaus brand board",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/autohaus-brand-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/autohaus-soft-launch.jpg",
+    "title": "AutoHaus soft launch flyer",
+    "type": "Flyer",
+    "category": "Print & Social",
+    "thumb": "work/autohaus-soft-launch-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/autohaus-pump-da-gas.jpg",
+    "title": "AutoHaus Pump da Gas post",
+    "type": "Post",
+    "category": "Print & Social",
+    "thumb": "work/autohaus-pump-da-gas-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/autohaus-apron.jpg",
+    "title": "AutoHaus aprons",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/autohaus-apron-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/crunchies-menu.jpg",
+    "title": "Crunchies menu post",
+    "type": "Post",
+    "category": "Print & Social",
+    "thumb": "work/crunchies-menu-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/autohaus-stationery.jpg",
+    "title": "AutoHaus stationery and collateral",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/autohaus-stationery-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/autohaus-opening-dark.jpg",
+    "title": "AutoHaus grand opening flyer",
+    "type": "Flyer",
+    "category": "Print & Social",
+    "thumb": "work/autohaus-opening-dark-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
     "src": "work/ccs-poster-tv.jpg",
     "title": "Creative Corner Summit 2.0 poster",
     "type": "Post",
