@@ -140,17 +140,6 @@ content:
               values: [chat, tag, bolt, star, cube, layers, check, pause, clock, heart]
           - { name: title, type: string }
           - { name: text, type: text }
-      - name: promises
-        label: Dashed reassurance cards
-        type: object
-        list: true
-        fields:
-          - name: icon
-            type: select
-            options:
-              values: [chat, tag, bolt, star, cube, layers, check, pause, clock, heart]
-          - { name: title, type: string }
-          - { name: text, type: text }
       - name: pricing_title
         label: Pricing heading
         type: string

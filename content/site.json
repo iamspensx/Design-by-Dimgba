@@ -175,17 +175,5 @@
       "title": "Every format",
       "text": ""
     }
-  ],
-  "promises": [
-    {
-      "icon": "chat",
-      "title": "Talk to me first",
-      "text": "Book a call and tell me about your brand before you commit."
-    },
-    {
-      "icon": "check",
-      "title": "One clear price",
-      "text": "You know the monthly cost up front, with nothing hidden."
-    }
   ]
 }

@@ -27,7 +27,13 @@ body{background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,s
 .page{transition:filter .35s ease}
 body.modal .page{filter:blur(14px)}
 .band{padding-left:max(3vw,16px,env(safe-area-inset-left,0px));padding-right:max(3vw,16px,env(safe-area-inset-right,0px))}
-.word{padding-top:clamp(20px,3vw,40px)}
+.word{padding-top:clamp(22px,3.2vw,44px);padding-bottom:clamp(28px,4vw,56px);position:relative;isolation:isolate;overflow:hidden}
+.hlogo{display:block;height:clamp(34px,3.6vw,48px);width:auto;margin:0 auto clamp(26px,3.6vw,48px)}
+:root.dk .hlogo{filter:invert(1)}
+/* hero only: soft light that drifts slowly behind the name, plus a faint dot grid */
+.word::before{content:"";position:absolute;inset:-25% -10%;z-index:-2;background:radial-gradient(28% 34% at 18% 30%,rgb(0 200 40/.22),transparent 70%),radial-gradient(32% 38% at 82% 22%,rgb(130 130 130/.28),transparent 70%),radial-gradient(30% 34% at 62% 78%,rgb(0 200 40/.14),transparent 70%),radial-gradient(26% 30% at 30% 85%,rgb(90 90 90/.18),transparent 70%);filter:blur(30px);animation:hero 20s ease-in-out infinite alternate}
+.word::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle,color-mix(in srgb,var(--ink) 14%,transparent) 1px,transparent 1.5px) 0 0/22px 22px;-webkit-mask:radial-gradient(70% 60% at 50% 40%,#000,transparent);mask:radial-gradient(70% 60% at 50% 40%,#000,transparent)}
+@keyframes hero{0%{transform:translate3d(0,0,0) rotate(0) scale(1)}33%{transform:translate3d(6%,-4%,0) rotate(8deg) scale(1.08)}66%{transform:translate3d(-5%,5%,0) rotate(-6deg) scale(.96)}100%{transform:translate3d(3%,2%,0) rotate(4deg) scale(1.05)}}
 .dimrow{overflow:hidden;text-align:center}
 .dim{display:inline-block;font-family:Montserrat,system-ui,sans-serif;font-weight:800;letter-spacing:-.035em;white-space:nowrap;text-align:center;padding-block:.02em .06em}
 .dim span{display:block;line-height:.9}
@@ -103,7 +109,7 @@ body.modal .page{filter:blur(14px)}
 @media(max-width:1100px){.btrack{grid-auto-columns:calc((100% - 2*18px)/3)}}
 @media(max-width:860px){.scards{grid-template-columns:minmax(0,1fr)}.scard{min-height:400px}.btrack{grid-auto-columns:calc((100% - 18px)/2)}.proms{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.btrack{grid-auto-columns:78%}.tools li{height:40px;font-size:13px;padding-right:12px}.tools svg{width:24px;height:24px}}
-@media(prefers-reduced-motion:reduce){.scard::before,.scard .art>*,.ben .tile2{animation:none}.mtrack{animation:none;flex-wrap:wrap;justify-content:center;width:auto}}
+@media(prefers-reduced-motion:reduce){.word::before,.scard::before,.scard .art>*,.ben .tile2{animation:none}.mtrack{animation:none;flex-wrap:wrap;justify-content:center;width:auto}}
 .thead{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:18px}
 .thead h2{font:700 clamp(26px,3.2vw,40px)/1.05 Montserrat,system-ui,sans-serif;letter-spacing:-.02em;margin:0}
 .tnav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
@@ -133,7 +139,7 @@ body.modal .page{filter:blur(14px)}
 .stat b{font:600 clamp(40px,5.4vw,68px)/1 Montserrat,system-ui,sans-serif;letter-spacing:-.02em}
 .stat b sup{font-size:.45em;vertical-align:.9em;margin-left:2px;color:var(--grey)}
 .stat span{font-size:13px;color:var(--grey);line-height:1.35}
-.ticker{overflow:hidden;border-block:1px solid var(--line);margin-top:clamp(28px,4vw,56px);white-space:nowrap;font-size:12px;color:var(--grey)}
+.ticker{overflow:hidden;border-block:1px solid var(--line);margin-top:0;white-space:nowrap;font-size:12px;color:var(--grey)}
 .ticker div{display:inline-flex;gap:40px;padding-block:9px;animation:tick 40s linear infinite}
 .ticker span::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--ink);margin-right:14px;vertical-align:middle}
 @keyframes tick{to{transform:translateX(-50%)}}
@@ -247,6 +253,7 @@ body.modal .page{filter:blur(14px)}
 
 <div class="page" id="page">
   <header class="band word">
+    <img class="hlogo" src="logo.svg" alt="Design by Dimgba logo" width="172" height="60">
     <h1 class="sr" style="position:absolute;left:-9999px">Design by Dimgba</h1>
     <div class="dimrow"><div class="dim" id="big" aria-hidden="true"><span class="s1">DESIGN BY</span><span class="s2">DIMGBA</span></div></div>
     <div class="stats" id="stats"></div>
@@ -256,7 +263,6 @@ body.modal .page{filter:blur(14px)}
   <section class="band bens sales" id="bens" hidden>
     <p class="lab2" id="bensLabel" hidden></p><h2 class="h2c" id="bensTitle"></h2>
     <div class="btrack" id="btrack"></div>
-    <div class="proms" id="proms"></div>
   </section>
   <main class="band"><div class="filt" id="filt" role="toolbar" aria-label="Filter work"></div><div class="grid" id="grid"></div></main>
   <footer class="sitefoot" id="sitefoot">
@@ -390,7 +396,6 @@ if (BE.length && !PORT) {
   $("bensLabel").textContent = SITE.benefits_label || ""; $("bensLabel").hidden = !SITE.benefits_label;
   $("bensTitle").innerHTML = rich(SITE.benefits_title);
   $("btrack").innerHTML = BE.map((x, i) => `<div class="ben"><div class="tile2" style="--g:${GR[i % GR.length]}"><svg viewBox="0 0 24 24">${BI[x.icon] || BI.star}</svg></div><h3>${esc(x.title)}</h3>${x.text ? `<p>${esc(x.text)}</p>` : ""}</div>`).join("");
-  $("proms").innerHTML = (SITE.promises || []).map(x => `<div class="prom"><h3><svg viewBox="0 0 24 24">${BI[x.icon] || BI.check}</svg>${esc(x.title)}</h3><p>${esc(x.text)}</p></div>`).join("");
   $("bens").hidden = false;
 }
 
@@ -497,7 +502,7 @@ const fit = () => {
   a.style.fontSize = "1em";
   const wb = wOf(b), wa = wOf(a);
   a.style.fontSize = (0.8 * wb / wa).toFixed(3) + "em";
-  const target = Math.min(big.parentElement.clientWidth, 900, innerHeight * 1.3);
+  const target = Math.min(big.parentElement.clientWidth, 680, innerHeight * 0.95);
   big.style.fontSize = (100 * target / wb * 0.99).toFixed(1) + "px";
 };
 fit(); document.fonts?.ready.then(fit); new ResizeObserver(fit).observe(big.parentElement);
