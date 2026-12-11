@@ -9,12 +9,30 @@
     "h": 2567
   },
   {
+    "src": "work/riz-herbal-website.jpg",
+    "title": "Riz Herbal website",
+    "type": "Website",
+    "category": "UI/UX",
+    "thumb": "work/riz-herbal-website-t.jpg",
+    "w": 1200,
+    "h": 7241
+  },
+  {
     "src": "work/neomac-plantain-flour.jpg",
     "title": "Neomac Farms plantain flour packaging",
     "type": "Packaging",
     "category": "Packaging",
     "thumb": "work/neomac-plantain-flour-t.jpg",
     "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/bluekite-tee.jpg",
+    "title": "Bluekite Consult T-shirt",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/bluekite-tee-t.jpg",
+    "w": 2000,
     "h": 2000
   },
   {
@@ -27,6 +45,15 @@
     "h": 2000
   },
   {
+    "src": "work/riz-food-africa-2.jpg",
+    "title": "Riz Herbal, Food Africa stall poster",
+    "type": "Poster",
+    "category": "Print & Social",
+    "thumb": "work/riz-food-africa-2-t.jpg",
+    "w": 1080,
+    "h": 1920
+  },
+  {
     "src": "work/neomac-brand.jpg",
     "title": "Neomac Farms brand board",
     "type": "Branding",
@@ -34,6 +61,16 @@
     "thumb": "work/neomac-brand-t.jpg",
     "w": 1600,
     "h": 2000
+  },
+  {
+    "src": "work/bluekite-spotify.mp4",
+    "title": "Bluekite motion design",
+    "type": "Video",
+    "category": "Motion & Video",
+    "sound": true,
+    "thumb": "work/bluekite-spotify-t.jpg",
+    "w": 1080,
+    "h": 608
   },
   {
     "src": "work/autohaus-logo.jpg",
@@ -45,6 +82,15 @@
     "h": 2000
   },
   {
+    "src": "work/genius-14x10.jpg",
+    "title": "Nigerian Genius banner, 14 x 10 ft",
+    "type": "Banner",
+    "category": "Print & Social",
+    "thumb": "work/genius-14x10-t.jpg",
+    "w": 2000,
+    "h": 1250
+  },
+  {
     "src": "work/neomac-yam-poundo.jpg",
     "title": "Neomac Farms yam poundo packaging",
     "type": "Packaging",
@@ -52,6 +98,15 @@
     "thumb": "work/neomac-yam-poundo-t.jpg",
     "w": 1600,
     "h": 2000
+  },
+  {
+    "src": "work/ella-chuku-website.jpg",
+    "title": "Ella Chuku website",
+    "type": "Website",
+    "category": "UI/UX",
+    "thumb": "work/ella-chuku-website-t.jpg",
+    "w": 2000,
+    "h": 1295
   },
   {
     "src": "work/etf-welcome.jpg",
@@ -63,11 +118,29 @@
     "h": 2000
   },
   {
+    "src": "work/womens-day-2026.jpg",
+    "title": "International Women's Day 2026 flyer",
+    "type": "Flyer",
+    "category": "Print & Social",
+    "thumb": "work/womens-day-2026-t.jpg",
+    "w": 1541,
+    "h": 2000
+  },
+  {
     "src": "work/neomac-logo.jpg",
     "title": "Neomac Farms logo",
     "type": "Branding",
     "category": "Logo & Branding",
     "thumb": "work/neomac-logo-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/abacha-village.jpg",
+    "title": "Abacha Village logo post",
+    "type": "Logo",
+    "category": "Logo & Branding",
+    "thumb": "work/abacha-village-t.jpg",
     "w": 1600,
     "h": 2000
   },
@@ -81,12 +154,30 @@
     "h": 2000
   },
   {
+    "src": "work/genius-impact.jpg",
+    "title": "Nigerian Genius banner, 4 x 8 ft",
+    "type": "Banner",
+    "category": "Print & Social",
+    "thumb": "work/genius-impact-t.jpg",
+    "w": 1000,
+    "h": 2000
+  },
+  {
     "src": "work/neomac-pouches.jpg",
     "title": "Neomac Farms pouches",
     "type": "Packaging",
     "category": "Packaging",
     "thumb": "work/neomac-pouches-t.jpg",
     "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/bluekite-hl-project.jpg",
+    "title": "Bluekite Consult highlight icon",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/bluekite-hl-project-t.jpg",
+    "w": 2000,
     "h": 2000
   },
   {
@@ -99,6 +190,15 @@
     "h": 2000
   },
   {
+    "src": "work/amn-stay-tuned.jpg",
+    "title": "AMN Unity Cup, Stay Tuned",
+    "type": "Post",
+    "category": "Print & Social",
+    "thumb": "work/amn-stay-tuned-t.jpg",
+    "w": 1920,
+    "h": 1080
+  },
+  {
     "src": "work/neomac-bottle.jpg",
     "title": "Neomac Farms bottle",
     "type": "Branding",
@@ -108,12 +208,31 @@
     "h": 2000
   },
   {
+    "src": "work/etf-2026-video.mp4",
+    "title": "Enugu Tech Fest 2026 video",
+    "type": "Video",
+    "category": "Motion & Video",
+    "sound": true,
+    "thumb": "work/etf-2026-video-t.jpg",
+    "w": 720,
+    "h": 1280
+  },
+  {
     "src": "work/autohaus-grand-opening.jpg",
     "title": "AutoHaus grand opening flyer",
     "type": "Flyer",
     "category": "Print & Social",
     "thumb": "work/autohaus-grand-opening-t.jpg",
     "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/ella-chuku-ig.jpg",
+    "title": "Ella Chuku Instagram profile",
+    "type": "Social profile",
+    "category": "UI/UX",
+    "thumb": "work/ella-chuku-ig-t.jpg",
+    "w": 1033,
     "h": 2000
   },
   {
@@ -126,12 +245,30 @@
     "h": 2000
   },
   {
+    "src": "work/genius-talent.jpg",
+    "title": "Nigerian Genius poster, 3 x 4 ft",
+    "type": "Poster",
+    "category": "Print & Social",
+    "thumb": "work/genius-talent-t.jpg",
+    "w": 1500,
+    "h": 2000
+  },
+  {
     "src": "work/etf-connect.jpg",
     "title": "Enugu Tech Fest Connect illustration",
     "type": "Post",
     "category": "Print & Social",
     "thumb": "work/etf-connect-t.jpg",
     "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/womenpreneurs-talk.jpg",
+    "title": "Womenpreneurs Talk flyer",
+    "type": "Flyer",
+    "category": "Print & Social",
+    "thumb": "work/womenpreneurs-talk-t.jpg",
+    "w": 1541,
     "h": 2000
   },
   {
@@ -144,12 +281,30 @@
     "h": 2000
   },
   {
+    "src": "work/riz-food-africa-1.jpg",
+    "title": "Riz Herbal, Food Africa stall poster",
+    "type": "Poster",
+    "category": "Print & Social",
+    "thumb": "work/riz-food-africa-1-t.jpg",
+    "w": 1080,
+    "h": 1920
+  },
+  {
     "src": "work/autohaus-id.jpg",
     "title": "AutoHaus staff ID badge",
     "type": "Branding",
     "category": "Logo & Branding",
     "thumb": "work/autohaus-id-t.jpg",
     "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/bluekite-hl-feedback.jpg",
+    "title": "Bluekite Consult highlight icon",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/bluekite-hl-feedback-t.jpg",
+    "w": 2000,
     "h": 2000
   },
   {
@@ -162,12 +317,30 @@
     "h": 2000
   },
   {
+    "src": "work/genius-celebrating.jpg",
+    "title": "Nigerian Genius poster, 3 x 4 ft",
+    "type": "Poster",
+    "category": "Print & Social",
+    "thumb": "work/genius-celebrating-t.jpg",
+    "w": 1500,
+    "h": 2000
+  },
+  {
     "src": "work/etf-brand.jpg",
     "title": "Enugu Tech Fest brand board",
     "type": "Branding",
     "category": "Logo & Branding",
     "thumb": "work/etf-brand-t.jpg",
     "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/genius-rollup.jpg",
+    "title": "Nigerian Genius roll-up, 43 in x 7 ft",
+    "type": "Banner",
+    "category": "Print & Social",
+    "thumb": "work/genius-rollup-t.jpg",
+    "w": 1215,
     "h": 2000
   },
   {
@@ -180,12 +353,30 @@
     "h": 2000
   },
   {
+    "src": "work/amn-watch-live.jpg",
+    "title": "AMN Unity Cup, Watch Live",
+    "type": "Post",
+    "category": "Print & Social",
+    "thumb": "work/amn-watch-live-t.jpg",
+    "w": 1920,
+    "h": 1080
+  },
+  {
     "src": "work/autohaus-drift-thursday.jpg",
     "title": "AutoHaus Drift Thursday post",
     "type": "Post",
     "category": "Print & Social",
     "thumb": "work/autohaus-drift-thursday-t.jpg",
     "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/genius-engineering.jpg",
+    "title": "Nigerian Genius poster, 3 x 4 ft",
+    "type": "Poster",
+    "category": "Print & Social",
+    "thumb": "work/genius-engineering-t.jpg",
+    "w": 1500,
     "h": 2000
   },
   {
@@ -198,6 +389,15 @@
     "h": 2000
   },
   {
+    "src": "work/bluekite-hl-experience.jpg",
+    "title": "Bluekite Consult highlight icon",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/bluekite-hl-experience-t.jpg",
+    "w": 2000,
+    "h": 2000
+  },
+  {
     "src": "work/etf-speaker.jpg",
     "title": "Enugu Tech Fest speaker post",
     "type": "Post",
@@ -207,12 +407,30 @@
     "h": 2000
   },
   {
+    "src": "work/riz-food-africa-3.jpg",
+    "title": "Riz Herbal, Food Africa stall poster",
+    "type": "Poster",
+    "category": "Print & Social",
+    "thumb": "work/riz-food-africa-3-t.jpg",
+    "w": 1080,
+    "h": 1920
+  },
+  {
     "src": "work/neomac-social.jpg",
     "title": "Neomac Farms social posts",
     "type": "Post",
     "category": "Print & Social",
     "thumb": "work/neomac-social-t.jpg",
     "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/genius-flyer.jpg",
+    "title": "Nigerian Genius flyer",
+    "type": "Flyer",
+    "category": "Print & Social",
+    "thumb": "work/genius-flyer-t.jpg",
+    "w": 1451,
     "h": 2000
   },
   {
@@ -225,12 +443,30 @@
     "h": 2000
   },
   {
+    "src": "work/genius-7x2.jpg",
+    "title": "Nigerian Genius banner, 7 x 2 ft",
+    "type": "Banner",
+    "category": "Print & Social",
+    "thumb": "work/genius-7x2-t.jpg",
+    "w": 571,
+    "h": 2000
+  },
+  {
     "src": "work/neomac-stationery.jpg",
     "title": "Neomac Farms stationery",
     "type": "Branding",
     "category": "Logo & Branding",
     "thumb": "work/neomac-stationery-t.jpg",
     "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/genius-ingenuity.jpg",
+    "title": "Nigerian Genius banner, 4 x 8 ft",
+    "type": "Banner",
+    "category": "Print & Social",
+    "thumb": "work/genius-ingenuity-t.jpg",
+    "w": 1000,
     "h": 2000
   },
   {
@@ -243,6 +479,15 @@
     "h": 2000
   },
   {
+    "src": "work/bluekite-hl-client.jpg",
+    "title": "Bluekite Consult highlight icon",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/bluekite-hl-client-t.jpg",
+    "w": 2000,
+    "h": 2000
+  },
+  {
     "src": "work/neomac-app-icon.jpg",
     "title": "Neomac Farms app icon",
     "type": "Branding",
@@ -252,12 +497,30 @@
     "h": 2000
   },
   {
+    "src": "work/riz-food-africa-4.jpg",
+    "title": "Riz Herbal, Food Africa stall poster",
+    "type": "Poster",
+    "category": "Print & Social",
+    "thumb": "work/riz-food-africa-4-t.jpg",
+    "w": 1080,
+    "h": 1920
+  },
+  {
     "src": "work/autohaus-soft-launch.jpg",
     "title": "AutoHaus soft launch flyer",
     "type": "Flyer",
     "category": "Print & Social",
     "thumb": "work/autohaus-soft-launch-t.jpg",
     "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/genius-poster-6.jpg",
+    "title": "Nigerian Genius poster, 3 x 4 ft",
+    "type": "Poster",
+    "category": "Print & Social",
+    "thumb": "work/genius-poster-6-t.jpg",
+    "w": 1500,
     "h": 2000
   },
   {
@@ -270,12 +533,30 @@
     "h": 2000
   },
   {
+    "src": "work/genius-excellence.jpg",
+    "title": "Nigerian Genius banner, 4 x 8 ft",
+    "type": "Banner",
+    "category": "Print & Social",
+    "thumb": "work/genius-excellence-t.jpg",
+    "w": 1000,
+    "h": 2000
+  },
+  {
     "src": "work/etf-imagery.jpg",
     "title": "Enugu Tech Fest imagery",
     "type": "Branding",
     "category": "Logo & Branding",
     "thumb": "work/etf-imagery-t.jpg",
     "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/genius-poster-4.jpg",
+    "title": "Nigerian Genius poster, 3 x 4 ft",
+    "type": "Poster",
+    "category": "Print & Social",
+    "thumb": "work/genius-poster-4-t.jpg",
+    "w": 1500,
     "h": 2000
   },
   {
@@ -288,12 +569,30 @@
     "h": 2000
   },
   {
+    "src": "work/genius-innovating.jpg",
+    "title": "Nigerian Genius banner, 4 x 8 ft",
+    "type": "Banner",
+    "category": "Print & Social",
+    "thumb": "work/genius-innovating-t.jpg",
+    "w": 1000,
+    "h": 2000
+  },
+  {
     "src": "work/autohaus-pump-da-gas.jpg",
     "title": "AutoHaus Pump da Gas post",
     "type": "Post",
     "category": "Print & Social",
     "thumb": "work/autohaus-pump-da-gas-t.jpg",
     "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/genius-poster-3.jpg",
+    "title": "Nigerian Genius poster, 3 x 4 ft",
+    "type": "Poster",
+    "category": "Print & Social",
+    "thumb": "work/genius-poster-3-t.jpg",
+    "w": 1500,
     "h": 2000
   },
   {
@@ -304,6 +603,15 @@
     "thumb": "work/neomac-identity-t.jpg",
     "w": 2000,
     "h": 1125
+  },
+  {
+    "src": "work/genius-sketch.jpg",
+    "title": "Nigerian Genius banner, 4 x 8 ft",
+    "type": "Banner",
+    "category": "Print & Social",
+    "thumb": "work/genius-sketch-t.jpg",
+    "w": 1000,
+    "h": 2000
   },
   {
     "src": "work/etf-build.jpg",
