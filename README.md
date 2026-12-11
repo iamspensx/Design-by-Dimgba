@@ -1,13 +1,25 @@
 # Design by Dimgba
 
-One-page portfolio for Design by Dimgba. Plain HTML, hosted free on GitHub Pages.
-It asks search engines not to list it (`noindex` and `robots.txt`), so only people you send the link to will find it.
+One-page portfolio for Design by Dimgba, hosted free on GitHub Pages.
+It asks search engines not to list it (`noindex` and `robots.txt`), so only people you send the link to find it.
 
-## Add new work
-1. Put the image in `work/` as two files: `name.jpg` (up to 2000px) and `name-t.jpg` (900px wide thumbnail).
-   `tools/prepare-images.py` makes both from a folder of originals. Videos go in as `name.mp4` plus a `name-t.jpg` still.
-2. Add a line to the `WORKS` list near the top of the script in `index.html`:
-   `{ src: "work/name.jpg", title: "Client or project", w: 1080, h: 1350 },`
-   Lines higher in the list show earlier on the page.
+- Main site, with pricing: `https://iamspensx.github.io/Design-by-Dimgba/`
+- Portfolio version, no pricing (for job and freelance applications): `https://iamspensx.github.io/Design-by-Dimgba/portfolio/`
 
-Text, prices, services and contact links are in the `SITE` block just above `WORKS`.
+## Editing the site yourself (no code)
+
+1. Go to https://app.pagescms.org and sign in with GitHub.
+2. The first time, install the Pages CMS app on this repository when it asks, then open **Design-by-Dimgba**.
+3. You'll see three sections:
+   - **Work feed**: add, remove, reorder or replace pieces. Upload a JPG, PNG or MP4 and give it a caption. The top of the list shows first.
+   - **Testimonials**: quote, client name, role and an optional photo.
+   - **Site text, prices and contacts**: the numbers under the name, the scrolling line, pricing plans, services and contact links.
+4. Click **Save**. About a minute later the site updates.
+
+You don't need to resize anything. After each save, a GitHub Action (`.github/workflows/tidy-content.yml`) shrinks new uploads to web size, makes the small preview and fills in the width and height.
+
+## Where things live
+
+- `content/works.json`, `content/testimonials.json`, `content/site.json`: everything the page shows.
+- `work/`: the images and videos.
+- `index.html`: the page itself. `portfolio/index.html` loads the same page with pricing hidden.

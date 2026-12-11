@@ -1,0 +1,115 @@
+# Pages CMS (https://app.pagescms.org) reads this file to show simple forms for the site.
+media:
+  input: work
+  output: work
+  rename: safe
+  maxsize: 25MB
+
+content:
+  - name: works
+    label: Work feed
+    icon: Image01
+    type: file
+    path: content/works.json
+    list: true
+    fields:
+      - name: src
+        label: Image or video
+        type: file
+        required: true
+        description: "Upload a JPG, PNG or MP4. Items at the top of the list show first on the site."
+      - name: title
+        label: Caption
+        type: string
+      - name: thumb
+        label: Small preview (filled in automatically)
+        type: image
+        description: "Leave empty. The site makes this for you a minute after you save."
+      - name: w
+        label: Width (automatic)
+        type: number
+      - name: h
+        label: Height (automatic)
+        type: number
+
+  - name: testimonials
+    label: Testimonials
+    icon: Message01
+    type: file
+    path: content/testimonials.json
+    list: true
+    fields:
+      - name: quote
+        label: What they said
+        type: text
+        required: true
+      - name: name
+        label: Client name
+        type: string
+        required: true
+      - name: role
+        label: Role and company
+        type: string
+      - name: photo
+        label: Photo (optional)
+        type: image
+
+  - name: site
+    label: Site text, prices and contacts
+    icon: Settings01
+    type: file
+    path: content/site.json
+    fields:
+      - name: stats
+        label: Numbers under the name
+        type: object
+        list: true
+        fields:
+          - name: icon
+            type: select
+            options:
+              values: [clock, layers, sparkle, bolt, star, heart, globe, cube]
+          - { name: number, type: string }
+          - { name: suffix, label: "Small sign after the number, like + or h", type: string }
+          - { name: label, type: string }
+          - { name: pricing_only, label: Hide on the no-pricing version, type: boolean }
+      - name: ticker
+        label: Scrolling line
+        type: string
+        list: true
+      - name: about
+        label: About (the ? button)
+        type: text
+        list: true
+      - name: pricing_title
+        label: Pricing heading
+        type: string
+      - name: plans
+        label: Pricing plans
+        type: object
+        list: true
+        fields:
+          - { name: name, type: string }
+          - { name: price, label: "Price, like $1,500", type: string }
+          - { name: note, label: One-line summary, type: string }
+          - { name: perks, label: What's included, type: string, list: true }
+          - { name: highlight, label: Show as the dark priority card, type: boolean }
+      - name: services
+        label: Services in the pricing popup
+        type: string
+        list: true
+      - name: contact
+        label: Contact links (empty ones stay hidden)
+        type: object
+        fields:
+          - { name: whatsapp, label: WhatsApp number, type: string }
+          - { name: whatsappLink, label: WhatsApp link, type: string }
+          - { name: instagram, label: Instagram link, type: string }
+          - { name: x, label: X link (brand), type: string }
+          - { name: xPersonal, label: X link (personal), type: string }
+          - { name: linkedin, label: LinkedIn link, type: string }
+          - { name: email, label: Email, type: string }
+
+settings:
+  content:
+    merge: true

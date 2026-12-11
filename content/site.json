@@ -1,0 +1,96 @@
+{
+  "ticker": [
+    "10+ years of design",
+    "500+ projects delivered",
+    "Branding and logos",
+    "Product packaging",
+    "3D product renders",
+    "Motion graphics",
+    "Flyers, posters and print",
+    "Web and app design"
+  ],
+  "about": [
+    "I'm Victor Dimgba, the designer behind Design by Dimgba. For more than ten years I've designed brands, visuals and digital products for businesses that want to look as good as they are.",
+    "Scroll the page to see the work, tap any piece to see it larger, and book a call when you're ready to start."
+  ],
+  "stats": [
+    {
+      "icon": "clock",
+      "number": "10",
+      "suffix": "+",
+      "label": "years designing for brands"
+    },
+    {
+      "icon": "layers",
+      "number": "500",
+      "suffix": "+",
+      "label": "projects delivered"
+    },
+    {
+      "icon": "sparkle",
+      "number": "15",
+      "suffix": "+",
+      "label": "services, from 3D renders to motion"
+    },
+    {
+      "icon": "bolt",
+      "number": "12",
+      "suffix": "h",
+      "label": "fastest delivery on the VIP plan",
+      "pricing_only": true
+    }
+  ],
+  "pricing_title": "One subscription, endless possibilities",
+  "plans": [
+    {
+      "name": "Base",
+      "price": "$1,500",
+      "note": "Monthly access to me for your design work.",
+      "perks": [
+        "Direct access to me all month",
+        "Any service, from branding to motion",
+        "Delivery in 48 to 72 hours"
+      ],
+      "highlight": false
+    },
+    {
+      "name": "VIP",
+      "price": "$3,000",
+      "note": "You own my time and availability for the month.",
+      "perks": [
+        "Call me almost any time",
+        "Your work comes before everyone else's",
+        "Any service, from branding to motion",
+        "Delivery from as fast as 12 hours"
+      ],
+      "highlight": true
+    }
+  ],
+  "services": [
+    "Branding",
+    "Logos",
+    "Brand guides",
+    "Pitch decks",
+    "Web design",
+    "UI/UX design",
+    "Mobile apps",
+    "Icons",
+    "Display ads",
+    "Print design",
+    "Graphic design",
+    "Event design",
+    "Packaging",
+    "3D renders",
+    "Motion graphics",
+    "+more"
+  ],
+  "contact": {
+    "whatsapp": "+234 813 079 2641",
+    "whatsappLink": "https://wa.me/message/S73JAETLWKFDH1",
+    "instagram": "https://www.instagram.com/dimgba.design/",
+    "x": "https://x.com/design_by_dim",
+    "xPersonal": "https://x.com/Victor_spensx",
+    "linkedin": "https://www.linkedin.com/in/victordimgba/",
+    "email": ""
+  }
+}
