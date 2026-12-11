@@ -126,6 +126,10 @@
     {
       "name": "United Nations",
       "logo": "work/brand-un.png"
+    },
+    {
+      "name": "Figma",
+      "logo": "work/brand-figma.png"
     }
   ],
   "steps_title": "Design the way it should work",
