@@ -350,7 +350,7 @@ $("openPricing").onclick = () => { open("pricing"); pile(); };
 
 /* viewer */
 let cur = 0;
-const show = (i) => { cur = (i + items.length) % items.length; const it = items[cur]; $("lbBig").innerHTML = SAMPLE ? sample(cur) : /\.mp4$/.test(it.src) ? vid(it) : `<img src="${esc(it.src)}" alt="${esc(it.title || "")}"${(it.h / it.w > 1.9) ? ' class="tall"' : ""}>`; $("lbBig").scrollTop = 0; $("lbCap").textContent = it.title || ""; };
+const show = (i) => { cur = (i + items.length) % items.length; const it = items[cur]; $("lbBig").innerHTML = SAMPLE ? sample(cur) : /\.mp4$/.test(it.src) ? vid(it, " controls") : `<img src="${esc(it.src)}" alt="${esc(it.title || "")}"${(it.h / it.w > 1.9) ? ' class="tall"' : ""}>`; $("lbBig").scrollTop = 0; $("lbCap").textContent = it.title || ""; };
 grid.addEventListener("click", e => { const b = e.target.closest(".tile"); if (b) { show(+b.dataset.i); open("lb"); } });
 $("prev").onclick = () => show(cur - 1); $("next").onclick = () => show(cur + 1);
 if (PORT) {

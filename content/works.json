@@ -7,6 +7,13 @@
     "thumb": "work/napa-logo-anim-t.jpg"
   },
   {
+    "src": "work/edit.mp4",
+    "title": "Video edit",
+    "thumb": "work/edit-t.jpg",
+    "w": 1080,
+    "h": 1920
+  },
+  {
     "src": "work/xeno-5.jpg",
     "title": "Xeno website",
     "w": 2000,
@@ -26,6 +33,13 @@
     "w": 1410,
     "h": 2000,
     "thumb": "work/ngwa-t.jpg"
+  },
+  {
+    "src": "work/frag-a.jpg",
+    "title": "Fuzz fragrance 3D renders",
+    "thumb": "work/frag-a-t.jpg",
+    "w": 1600,
+    "h": 2000
   },
   {
     "src": "work/tonimas-3.jpg",
@@ -49,6 +63,13 @@
     "thumb": "work/lev-logo-1-t.jpg"
   },
   {
+    "src": "work/fuzz.mp4",
+    "title": "Fuzz fragrance 3D animation",
+    "thumb": "work/fuzz-t.jpg",
+    "w": 1080,
+    "h": 1450
+  },
+  {
     "src": "work/ed-main.jpg",
     "title": "EdTech Xperience speakers",
     "w": 1479,
@@ -68,6 +89,13 @@
     "w": 1500,
     "h": 2000,
     "thumb": "work/poster-t.jpg"
+  },
+  {
+    "src": "work/post2.jpg",
+    "title": "Profile card design",
+    "thumb": "work/post2-t.jpg",
+    "w": 1597,
+    "h": 2000
   },
   {
     "src": "work/frame-4.jpg",
@@ -91,6 +119,13 @@
     "thumb": "work/edt-banner-t.jpg"
   },
   {
+    "src": "work/flyer-option-1.jpg",
+    "title": "Live in Vietnam flyer",
+    "thumb": "work/flyer-option-1-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
     "src": "work/white.jpg",
     "title": "BagPlanet grand opening",
     "w": 1410,
@@ -110,6 +145,13 @@
     "w": 1280,
     "h": 2000,
     "thumb": "work/lev-open-t.jpg"
+  },
+  {
+    "src": "work/noodles-2.mp4",
+    "title": "Indomie noodles 3D animation",
+    "thumb": "work/noodles-2-t.jpg",
+    "w": 1080,
+    "h": 1450
   },
   {
     "src": "work/napa-clarity.jpg",
@@ -133,6 +175,13 @@
     "thumb": "work/flyer-b1-t.jpg"
   },
   {
+    "src": "work/indomie-a.jpg",
+    "title": "Indomie 3D product renders",
+    "thumb": "work/indomie-a-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
     "src": "work/flyer-01.jpg",
     "title": "Jofez Agro",
     "w": 914,
@@ -152,6 +201,13 @@
     "w": 1024,
     "h": 1024,
     "thumb": "work/lev-hl-client-t.jpg"
+  },
+  {
+    "src": "work/logo-a.jpg",
+    "title": "Logo collection",
+    "thumb": "work/logo-a-t.jpg",
+    "w": 1600,
+    "h": 2000
   },
   {
     "src": "work/ember-26.jpg",
@@ -175,6 +231,13 @@
     "thumb": "work/logo-07-t.jpg"
   },
   {
+    "src": "work/fig-mo.mp4",
+    "title": "Motion design",
+    "thumb": "work/fig-mo-t.jpg",
+    "w": 1080,
+    "h": 1080
+  },
+  {
     "src": "work/noraxluxe-logo-2.jpg",
     "title": "NoraxLuxe logo",
     "w": 2000,
@@ -196,6 +259,13 @@
     "thumb": "work/divine-4x6ft-t.jpg"
   },
   {
+    "src": "work/logo-2.jpg",
+    "title": "Logo collection",
+    "thumb": "work/logo-2-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
     "src": "work/macbook.jpg",
     "title": "Website design",
     "w": 1728,
@@ -215,6 +285,13 @@
     "w": 1440,
     "h": 1024,
     "thumb": "work/xeno-desktop-t.jpg"
+  },
+  {
+    "src": "work/clip-26.mp4",
+    "title": "Motion design",
+    "thumb": "work/clip-26-t.jpg",
+    "w": 1080,
+    "h": 810
   },
   {
     "src": "work/xmas.jpg",
