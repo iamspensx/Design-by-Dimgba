@@ -1,4 +1,34 @@
 {
+  "stats": [
+    {
+      "icon": "clock",
+      "number": "10",
+      "suffix": "+",
+      "label": "years designing for brands",
+      "pricing_only": false
+    },
+    {
+      "icon": "layers",
+      "number": "800",
+      "suffix": "+",
+      "label": "projects delivered",
+      "pricing_only": false
+    },
+    {
+      "icon": "sparkle",
+      "number": "15",
+      "suffix": "+",
+      "label": "services, from 3D renders to motion",
+      "pricing_only": false
+    },
+    {
+      "icon": "bolt",
+      "number": "12",
+      "suffix": "h",
+      "label": "fastest delivery on the VIP plan",
+      "pricing_only": true
+    }
+  ],
   "ticker": [
     "10+ years of design",
     "500+ projects delivered",
@@ -12,33 +42,6 @@
   "about": [
     "I'm Victor Dimgba, the designer behind Design by Dimgba. For more than ten years I've designed brands, visuals and digital products for businesses that want to look as good as they are.",
     "Scroll the page to see the work, tap any piece to see it larger, and book a call when you're ready to start."
-  ],
-  "stats": [
-    {
-      "icon": "clock",
-      "number": "10",
-      "suffix": "+",
-      "label": "years designing for brands"
-    },
-    {
-      "icon": "layers",
-      "number": "500",
-      "suffix": "+",
-      "label": "projects delivered"
-    },
-    {
-      "icon": "sparkle",
-      "number": "15",
-      "suffix": "+",
-      "label": "services, from 3D renders to motion"
-    },
-    {
-      "icon": "bolt",
-      "number": "12",
-      "suffix": "h",
-      "label": "fastest delivery on the VIP plan",
-      "pricing_only": true
-    }
   ],
   "pricing_title": "One subscription, endless possibilities",
   "plans": [
