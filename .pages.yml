@@ -28,6 +28,13 @@ content:
         options:
           creatable: true
           values: [Post, Flyer, Logo, Branding, Poster, Banner, Website, 3D render, Packaging, Stationery, Video, Logo animation, Motion, Design]
+      - name: category
+        label: Filter button it shows under
+        type: select
+        description: "Which filter above the feed shows this piece. Pick one or type a new category to add a new button."
+        options:
+          creatable: true
+          values: [UI/UX, Packaging, Motion & Video, Logo & Branding, Print & Social]
       - name: sound
         label: Video has sound (shows the sound button)
         type: boolean

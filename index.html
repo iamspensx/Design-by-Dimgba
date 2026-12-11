@@ -126,6 +126,15 @@ body.modal .page{filter:blur(14px)}
 @keyframes tick{to{transform:translateX(-50%)}}
 .grid{display:grid;grid-template-columns:repeat(var(--cols,3),minmax(0,1fr));gap:clamp(8px,1vw,14px);align-items:start;padding-block:clamp(14px,1.6vw,22px) 0}
 .col{display:grid;gap:clamp(8px,1vw,14px)}
+.filt{position:sticky;top:0;z-index:20;display:flex;gap:8px;justify-content:center;overflow-x:auto;scrollbar-width:none;padding:clamp(18px,2.4vw,30px) 2px 12px;background:linear-gradient(var(--bg) 78%,transparent)}
+.filt::-webkit-scrollbar{display:none}
+.filt:empty{display:none}
+.filt button{flex:none;height:42px;padding:0 18px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 14px Montserrat,system-ui,sans-serif;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:8px;transition:background .2s,color .2s,border-color .2s}
+.filt button small{font:500 11px "Martian Mono",monospace;font-stretch:75%;color:var(--grey)}
+.filt button:hover{border-color:var(--ink)}
+.filt button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filt button[aria-pressed=true] small{color:light-dark(var(--lime),#008a1b)}
+@media(max-width:700px){.filt{justify-content:flex-start;margin-inline:calc(-1*max(3vw,16px));padding-inline:max(3vw,16px)}}
 .foot{padding-block:20px 140px;text-align:center;color:var(--grey);font-size:13px}
 .wk{position:relative;padding:clamp(7px,.9vw,12px);border-radius:clamp(18px,1.8vw,26px);background:light-dark(#f1f1f1,#161616);box-shadow:inset 0 0 0 1px light-dark(#d6d6d6,rgb(255 255 255/.08))}
 .wk .ptag{position:absolute;left:calc(clamp(7px,.9vw,12px) + 12px);top:calc(clamp(7px,.9vw,12px) + 12px);font:500 13px/1 Montserrat,system-ui,sans-serif;color:#fff;background:rgb(95 95 95/.72);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding:8px 14px;border-radius:99px;pointer-events:none;box-shadow:inset 0 0 0 1px rgb(255 255 255/.12)}
@@ -227,7 +236,7 @@ body.modal .page{filter:blur(14px)}
     <div class="band"><h2 class="h2c" id="tt">What clients say</h2></div>
     <div class="marq tmarq"><div class="mtrack" id="trail"></div></div>
   </section>
-  <main class="band"><div class="grid" id="grid"></div></main>
+  <main class="band"><div class="filt" id="filt" role="toolbar" aria-label="Filter work"></div><div class="grid" id="grid"></div></main>
 </div>
 
 <nav class="dock" id="dock" aria-label="Contact and pricing">
@@ -392,7 +401,12 @@ const sample = (i) => {
 };
 
 const SAMPLE = !WORKS.length;
-const items = SAMPLE ? Array.from({ length: 24 }, (_, i) => ({ i, title: "Sample tile" })) : WORKS;
+const ALL = SAMPLE ? Array.from({ length: 24 }, (_, i) => ({ i, title: "Sample tile" })) : WORKS;
+let items = ALL;
+/* filter row: a category comes from the piece's "category", or is guessed from its tag */
+const CATS = ["UI/UX", "Packaging", "Motion & Video", "Logo & Branding", "Print & Social"];
+const GUESS = { website: "UI/UX", "ui/ux": "UI/UX", app: "UI/UX", packaging: "Packaging", "3d render": "Packaging", video: "Motion & Video", motion: "Motion & Video", "logo animation": "Motion & Video", logo: "Logo & Branding", branding: "Logo & Branding" };
+const catOf = (it) => it.category || GUESS[(it.type || "").toLowerCase()] || (/\.mp4$/.test(it.src || "") ? "Motion & Video" : "Print & Social");
 const ar = (it) => SAMPLE ? 4 / 3 : it.w && it.h ? it.w / it.h : 0.8;   /* every card is the design's true shape: nothing is cropped */
 const vid = (it, cls) => `<video src="${esc(it.src)}"${it.thumb ? ` poster="${esc(it.thumb)}"` : ""} autoplay muted loop playsinline preload="metadata"${cls || ""}></video>`;
 const media = (it, k) => SAMPLE ? sample(k) : /\.mp4$/.test(it.src) ? vid(it) : `<img src="${esc(it.thumb || it.src)}" alt="${esc(it.title || "Work by Dimgba")}" loading="lazy" decoding="async">`;
@@ -426,6 +440,19 @@ const more = () => {
 };
 const io = new IntersectionObserver((e) => { if (e[0].isIntersecting) more(); }, { rootMargin: "1400px" });
 layout(); more(); io.observe(foot);
+if (!SAMPLE) {
+  const seen = [...new Set(ALL.map(catOf))], list = [...CATS.filter(c => seen.includes(c)), ...seen.filter(c => !CATS.includes(c))];
+  const n = (c) => ALL.filter(it => catOf(it) === c).length;
+  $("filt").innerHTML = list.length > 1 ? [`<button aria-pressed="true" data-c="">All <small>${ALL.length}</small></button>`, ...list.map(c => `<button aria-pressed="false" data-c="${esc(c)}">${esc(c)} <small>${n(c)}</small></button>`)].join("") : "";
+  $("filt").addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b || b.getAttribute("aria-pressed") === "true") return;
+    $("filt").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+    b.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+    items = b.dataset.c ? ALL.filter(it => catOf(it) === b.dataset.c) : ALL;
+    shown = 0; foot.textContent = ""; layout(); more(); io.disconnect(); if (shown < items.length) io.observe(foot);
+    const top = $("filt").getBoundingClientRect().top; if (top <= 1) scrollTo({ top: scrollY + $("grid").getBoundingClientRect().top - $("filt").offsetHeight - 4 });
+  });
+}
 let lastN = nCols();
 addEventListener("resize", () => { if (nCols() !== lastN) { lastN = nCols(); layout(); } });
 

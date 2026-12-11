@@ -72,6 +72,12 @@ def main():
         if src and not item.get("type"):
             item["type"] = "Video" if src.lower().endswith(".mp4") else "Design"
             changed = True
+        if src and not item.get("category"):
+            t = (item.get("type") or "").lower()
+            item["category"] = {"website": "UI/UX", "ui/ux": "UI/UX", "packaging": "Packaging", "3d render": "Packaging",
+                                "video": "Motion & Video", "motion": "Motion & Video", "logo animation": "Motion & Video",
+                                "logo": "Logo & Branding", "branding": "Logo & Branding"}.get(t, "Print & Social")
+            changed = True
         if not src or (item.get("thumb") and item.get("w") and item.get("h")):
             continue
         if not os.path.exists(path(src)):
