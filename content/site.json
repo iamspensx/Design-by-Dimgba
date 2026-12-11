@@ -31,7 +31,7 @@
   ],
   "ticker": [
     "10+ years of design",
-    "500+ projects delivered",
+    "800+ projects delivered",
     "Branding and logos",
     "Product packaging",
     "3D product renders",
@@ -47,7 +47,7 @@
   "plans": [
     {
       "name": "Base",
-      "price": "$1,500",
+      "price": "₦1,000,000",
       "note": "Monthly access to me for your design work.",
       "perks": [
         "Direct access to me all month",
@@ -58,7 +58,7 @@
     },
     {
       "name": "VIP",
-      "price": "$3,000",
+      "price": "₦1,800,000",
       "note": "You own my time and availability for the month.",
       "perks": [
         "Call me almost any time",
@@ -148,7 +148,7 @@
     }
   ],
   "benefits_label": "",
-  "benefits_title": "Why work with me",
+  "benefits_title": "Why work *with me*",
   "benefits": [
     {
       "icon": "chat",
