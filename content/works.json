@@ -9,11 +9,29 @@
     "h": 2567
   },
   {
+    "src": "work/etf-cover.jpg",
+    "title": "Enugu Tech Fest 2026 identity",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/etf-cover-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
     "src": "work/autohaus-logo.jpg",
     "title": "AutoHaus by LSM logo",
     "type": "Branding",
     "category": "Logo & Branding",
     "thumb": "work/autohaus-logo-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/etf-welcome.jpg",
+    "title": "Enugu Tech Fest welcome post",
+    "type": "Post",
+    "category": "Print & Social",
+    "thumb": "work/etf-welcome-t.jpg",
     "w": 1600,
     "h": 2000
   },
@@ -27,11 +45,29 @@
     "h": 2000
   },
   {
+    "src": "work/etf-tote.jpg",
+    "title": "Enugu Tech Fest tote bag",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/etf-tote-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
     "src": "work/autohaus-grand-opening.jpg",
     "title": "AutoHaus grand opening flyer",
     "type": "Flyer",
     "category": "Print & Social",
     "thumb": "work/autohaus-grand-opening-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/etf-connect.jpg",
+    "title": "Enugu Tech Fest Connect illustration",
+    "type": "Post",
+    "category": "Print & Social",
+    "thumb": "work/etf-connect-t.jpg",
     "w": 1600,
     "h": 2000
   },
@@ -45,11 +81,29 @@
     "h": 2000
   },
   {
+    "src": "work/etf-brand.jpg",
+    "title": "Enugu Tech Fest brand board",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/etf-brand-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
     "src": "work/autohaus-drift-thursday.jpg",
     "title": "AutoHaus Drift Thursday post",
     "type": "Post",
     "category": "Print & Social",
     "thumb": "work/autohaus-drift-thursday-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/etf-speaker.jpg",
+    "title": "Enugu Tech Fest speaker post",
+    "type": "Post",
+    "category": "Print & Social",
+    "thumb": "work/etf-speaker-t.jpg",
     "w": 1600,
     "h": 2000
   },
@@ -63,11 +117,29 @@
     "h": 2000
   },
   {
+    "src": "work/etf-wristbands.jpg",
+    "title": "Enugu Tech Fest wristbands",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/etf-wristbands-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
     "src": "work/autohaus-soft-launch.jpg",
     "title": "AutoHaus soft launch flyer",
     "type": "Flyer",
     "category": "Print & Social",
     "thumb": "work/autohaus-soft-launch-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/etf-imagery.jpg",
+    "title": "Enugu Tech Fest imagery",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/etf-imagery-t.jpg",
     "w": 1600,
     "h": 2000
   },
@@ -81,11 +153,29 @@
     "h": 2000
   },
   {
+    "src": "work/etf-build.jpg",
+    "title": "Enugu Tech Fest Build illustration",
+    "type": "Post",
+    "category": "Print & Social",
+    "thumb": "work/etf-build-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
     "src": "work/autohaus-apron.jpg",
     "title": "AutoHaus aprons",
     "type": "Branding",
     "category": "Logo & Branding",
     "thumb": "work/autohaus-apron-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/etf-type.jpg",
+    "title": "Enugu Tech Fest type and colours",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/etf-type-t.jpg",
     "w": 1600,
     "h": 2000
   },
@@ -99,6 +189,15 @@
     "h": 2000
   },
   {
+    "src": "work/etf-badges.jpg",
+    "title": "Enugu Tech Fest pin badges",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/etf-badges-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
     "src": "work/autohaus-stationery.jpg",
     "title": "AutoHaus stationery and collateral",
     "type": "Branding",
@@ -108,11 +207,56 @@
     "h": 2000
   },
   {
+    "src": "work/etf-code-create.jpg",
+    "title": "Enugu Tech Fest Code, Create, Innovate",
+    "type": "Post",
+    "category": "Print & Social",
+    "thumb": "work/etf-code-create-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
     "src": "work/autohaus-opening-dark.jpg",
     "title": "AutoHaus grand opening flyer",
     "type": "Flyer",
     "category": "Print & Social",
     "thumb": "work/autohaus-opening-dark-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/etf-patterns.jpg",
+    "title": "Enugu Tech Fest patterns",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/etf-patterns-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/etf-cards.jpg",
+    "title": "Enugu Tech Fest #etf cards",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/etf-cards-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/etf-screens.jpg",
+    "title": "Enugu Tech Fest screens",
+    "type": "Post",
+    "category": "Print & Social",
+    "thumb": "work/etf-screens-t.jpg",
+    "w": 1600,
+    "h": 2000
+  },
+  {
+    "src": "work/etf-tape.jpg",
+    "title": "Enugu Tech Fest branded tape",
+    "type": "Branding",
+    "category": "Logo & Branding",
+    "thumb": "work/etf-tape-t.jpg",
     "w": 1600,
     "h": 2000
   },
