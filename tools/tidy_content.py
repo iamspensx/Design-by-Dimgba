@@ -63,6 +63,15 @@ def main():
     works = json.load(open(wf))
     for item in works:
         src = (item.get("src") or "").lstrip("/")
+        if src.lower().endswith(".mp4") and "sound" not in item and os.path.exists(path(src)):
+            # a video with an audio track gets the sound button on its card
+            a = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index",
+                                "-of", "csv=p=0", path(src)], capture_output=True, text=True).stdout.strip()
+            item["sound"] = bool(a)
+            changed = True
+        if src and not item.get("type"):
+            item["type"] = "Video" if src.lower().endswith(".mp4") else "Design"
+            changed = True
         if not src or (item.get("thumb") and item.get("w") and item.get("h")):
             continue
         if not os.path.exists(path(src)):

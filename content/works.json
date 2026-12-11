@@ -2,6 +2,8 @@
   {
     "src": "work/napa-logo-anim.mp4",
     "title": "Napa Onwusah logo animation",
+    "type": "Logo animation",
+    "sound": false,
     "w": 1280,
     "h": 720,
     "thumb": "work/napa-logo-anim-t.jpg"
@@ -9,6 +11,8 @@
   {
     "src": "work/edit.mp4",
     "title": "Video edit",
+    "type": "Video",
+    "sound": true,
     "thumb": "work/edit-t.jpg",
     "w": 1080,
     "h": 1920
@@ -16,6 +20,7 @@
   {
     "src": "work/xeno-5.jpg",
     "title": "Xeno website",
+    "type": "Website",
     "w": 2000,
     "h": 1333,
     "thumb": "work/xeno-5-t.jpg"
@@ -23,6 +28,7 @@
   {
     "src": "work/orah-call-s.jpg",
     "title": "Orah Fest call for sponsors",
+    "type": "Flyer",
     "w": 1600,
     "h": 2000,
     "thumb": "work/orah-call-s-t.jpg"
@@ -30,6 +36,7 @@
   {
     "src": "work/ngwa.jpg",
     "title": "Ngwa Day",
+    "type": "Flyer",
     "w": 1410,
     "h": 2000,
     "thumb": "work/ngwa-t.jpg"
@@ -37,6 +44,7 @@
   {
     "src": "work/frag-a.jpg",
     "title": "Fuzz fragrance 3D renders",
+    "type": "3D render",
     "thumb": "work/frag-a-t.jpg",
     "w": 1600,
     "h": 2000
@@ -44,6 +52,7 @@
   {
     "src": "work/tonimas-3.jpg",
     "title": "Tonimas signage",
+    "type": "Branding",
     "w": 2000,
     "h": 1400,
     "thumb": "work/tonimas-3-t.jpg"
@@ -51,6 +60,7 @@
   {
     "src": "work/adaeze-1.jpg",
     "title": "Adaeze Kingsley Anyanwu logo",
+    "type": "Logo",
     "w": 2000,
     "h": 2000,
     "thumb": "work/adaeze-1-t.jpg"
@@ -58,6 +68,7 @@
   {
     "src": "work/lev-logo-1.jpg",
     "title": "Leviticut Barbing Saloon logo",
+    "type": "Logo",
     "w": 1024,
     "h": 1024,
     "thumb": "work/lev-logo-1-t.jpg"
@@ -65,6 +76,8 @@
   {
     "src": "work/fuzz.mp4",
     "title": "Fuzz fragrance 3D animation",
+    "type": "Video",
+    "sound": true,
     "thumb": "work/fuzz-t.jpg",
     "w": 1080,
     "h": 1450
@@ -72,6 +85,7 @@
   {
     "src": "work/ed-main.jpg",
     "title": "EdTech Xperience speakers",
+    "type": "Flyer",
     "w": 1479,
     "h": 2000,
     "thumb": "work/ed-main-t.jpg"
@@ -79,6 +93,7 @@
   {
     "src": "work/orah-flyer.jpg",
     "title": "Orah Fest flyer",
+    "type": "Flyer",
     "w": 1600,
     "h": 2000,
     "thumb": "work/orah-flyer-t.jpg"
@@ -86,6 +101,7 @@
   {
     "src": "work/poster.jpg",
     "title": "Campaign poster",
+    "type": "Poster",
     "w": 1500,
     "h": 2000,
     "thumb": "work/poster-t.jpg"
@@ -93,6 +109,7 @@
   {
     "src": "work/post2.jpg",
     "title": "Profile card design",
+    "type": "Post",
     "thumb": "work/post2-t.jpg",
     "w": 1597,
     "h": 2000
@@ -100,6 +117,7 @@
   {
     "src": "work/frame-4.jpg",
     "title": "Orah Fest logo",
+    "type": "Logo",
     "w": 2000,
     "h": 2000,
     "thumb": "work/frame-4-t.jpg"
@@ -107,6 +125,7 @@
   {
     "src": "work/teens2.jpg",
     "title": "Teens Evolve 2.0",
+    "type": "Flyer",
     "w": 1414,
     "h": 2000,
     "thumb": "work/teens2-t.jpg"
@@ -114,6 +133,7 @@
   {
     "src": "work/edt-banner.jpg",
     "title": "EdTech Xperience banner, 25 x 8 ft",
+    "type": "Banner",
     "w": 2000,
     "h": 640,
     "thumb": "work/edt-banner-t.jpg"
@@ -121,6 +141,7 @@
   {
     "src": "work/flyer-option-1.jpg",
     "title": "Live in Vietnam flyer",
+    "type": "Flyer",
     "thumb": "work/flyer-option-1-t.jpg",
     "w": 1600,
     "h": 2000
@@ -128,6 +149,7 @@
   {
     "src": "work/white.jpg",
     "title": "BagPlanet grand opening",
+    "type": "Flyer",
     "w": 1410,
     "h": 2000,
     "thumb": "work/white-t.jpg"
@@ -135,6 +157,7 @@
   {
     "src": "work/casting.jpg",
     "title": "Model casting call",
+    "type": "Flyer",
     "w": 1600,
     "h": 2000,
     "thumb": "work/casting-t.jpg"
@@ -142,6 +165,7 @@
   {
     "src": "work/lev-open.jpg",
     "title": "Leviticut official launch",
+    "type": "Flyer",
     "w": 1280,
     "h": 2000,
     "thumb": "work/lev-open-t.jpg"
@@ -149,6 +173,8 @@
   {
     "src": "work/noodles-2.mp4",
     "title": "Indomie noodles 3D animation",
+    "type": "Video",
+    "sound": true,
     "thumb": "work/noodles-2-t.jpg",
     "w": 1080,
     "h": 1450
@@ -156,6 +182,7 @@
   {
     "src": "work/napa-clarity.jpg",
     "title": "Clarity Circle logo",
+    "type": "Logo",
     "w": 1024,
     "h": 1024,
     "thumb": "work/napa-clarity-t.jpg"
@@ -163,6 +190,7 @@
   {
     "src": "work/angel-convocation.jpg",
     "title": "Convocation poster",
+    "type": "Poster",
     "w": 1414,
     "h": 2000,
     "thumb": "work/angel-convocation-t.jpg"
@@ -170,6 +198,7 @@
   {
     "src": "work/flyer-b1.jpg",
     "title": "EdTech Xperience",
+    "type": "Flyer",
     "w": 1080,
     "h": 1350,
     "thumb": "work/flyer-b1-t.jpg"
@@ -177,6 +206,7 @@
   {
     "src": "work/indomie-a.jpg",
     "title": "Indomie 3D product renders",
+    "type": "3D render",
     "thumb": "work/indomie-a-t.jpg",
     "w": 1600,
     "h": 2000
@@ -184,6 +214,7 @@
   {
     "src": "work/flyer-01.jpg",
     "title": "Jofez Agro",
+    "type": "Flyer",
     "w": 914,
     "h": 2000,
     "thumb": "work/flyer-01-t.jpg"
@@ -191,6 +222,7 @@
   {
     "src": "work/adaeze-pdf-4.jpg",
     "title": "Adaeze logo variations",
+    "type": "Logo",
     "w": 2000,
     "h": 1500,
     "thumb": "work/adaeze-pdf-4-t.jpg"
@@ -198,6 +230,7 @@
   {
     "src": "work/lev-hl-client.jpg",
     "title": "Leviticut highlight icon",
+    "type": "Branding",
     "w": 1024,
     "h": 1024,
     "thumb": "work/lev-hl-client-t.jpg"
@@ -205,6 +238,7 @@
   {
     "src": "work/logo-a.jpg",
     "title": "Logo collection",
+    "type": "Logo",
     "thumb": "work/logo-a-t.jpg",
     "w": 1600,
     "h": 2000
@@ -212,6 +246,7 @@
   {
     "src": "work/ember-26.jpg",
     "title": "Ember Sales",
+    "type": "Flyer",
     "w": 1080,
     "h": 1550,
     "thumb": "work/ember-26-t.jpg"
@@ -219,6 +254,7 @@
   {
     "src": "work/proposal-afw.jpg",
     "title": "AFW proposal",
+    "type": "Design",
     "w": 2000,
     "h": 1200,
     "thumb": "work/proposal-afw-t.jpg"
@@ -226,6 +262,7 @@
   {
     "src": "work/logo-07.jpg",
     "title": "Uyo Fashion Week logo",
+    "type": "Logo",
     "w": 2000,
     "h": 2000,
     "thumb": "work/logo-07-t.jpg"
@@ -233,6 +270,8 @@
   {
     "src": "work/fig-mo.mp4",
     "title": "Motion design",
+    "type": "Video",
+    "sound": true,
     "thumb": "work/fig-mo-t.jpg",
     "w": 1080,
     "h": 1080
@@ -240,6 +279,7 @@
   {
     "src": "work/noraxluxe-logo-2.jpg",
     "title": "NoraxLuxe logo",
+    "type": "Logo",
     "w": 2000,
     "h": 1999,
     "thumb": "work/noraxluxe-logo-2-t.jpg"
@@ -247,6 +287,7 @@
   {
     "src": "work/orah-call-v.jpg",
     "title": "Orah Fest call for volunteers",
+    "type": "Flyer",
     "w": 1600,
     "h": 2000,
     "thumb": "work/orah-call-v-t.jpg"
@@ -254,6 +295,7 @@
   {
     "src": "work/divine-4x6ft.jpg",
     "title": "31 Days Divine",
+    "type": "Banner",
     "w": 1200,
     "h": 1800,
     "thumb": "work/divine-4x6ft-t.jpg"
@@ -261,6 +303,7 @@
   {
     "src": "work/logo-2.jpg",
     "title": "Logo collection",
+    "type": "Logo",
     "thumb": "work/logo-2-t.jpg",
     "w": 1600,
     "h": 2000
@@ -268,6 +311,7 @@
   {
     "src": "work/macbook.jpg",
     "title": "Website design",
+    "type": "Website",
     "w": 1728,
     "h": 1117,
     "thumb": "work/macbook-t.jpg"
@@ -275,6 +319,7 @@
   {
     "src": "work/orah-call-v-cover.jpg",
     "title": "Orah Fest volunteers cover",
+    "type": "Post",
     "w": 2000,
     "h": 500,
     "thumb": "work/orah-call-v-cover-t.jpg"
@@ -282,6 +327,7 @@
   {
     "src": "work/xeno-desktop.jpg",
     "title": "Xeno brand visuals",
+    "type": "Branding",
     "w": 1440,
     "h": 1024,
     "thumb": "work/xeno-desktop-t.jpg"
@@ -289,6 +335,8 @@
   {
     "src": "work/clip-26.mp4",
     "title": "Motion design",
+    "type": "Video",
+    "sound": true,
     "thumb": "work/clip-26-t.jpg",
     "w": 1080,
     "h": 810
@@ -296,6 +344,7 @@
   {
     "src": "work/xmas.jpg",
     "title": "72 Hours Christmas Sales",
+    "type": "Flyer",
     "w": 1600,
     "h": 2000,
     "thumb": "work/xmas-t.jpg"
@@ -303,6 +352,7 @@
   {
     "src": "work/adaeze-5.jpg",
     "title": "Adaeze Kingsley Anyanwu logo",
+    "type": "Logo",
     "w": 2000,
     "h": 2000,
     "thumb": "work/adaeze-5-t.jpg"
@@ -310,6 +360,7 @@
   {
     "src": "work/lev-hl-experience.jpg",
     "title": "Leviticut highlight icon",
+    "type": "Branding",
     "w": 1024,
     "h": 1024,
     "thumb": "work/lev-hl-experience-t.jpg"
@@ -317,6 +368,7 @@
   {
     "src": "work/smith-induction.jpg",
     "title": "Induction ceremony poster",
+    "type": "Poster",
     "w": 1080,
     "h": 1450,
     "thumb": "work/smith-induction-t.jpg"
@@ -324,6 +376,7 @@
   {
     "src": "work/flyer-13.jpg",
     "title": "EdTech Xperience",
+    "type": "Flyer",
     "w": 1080,
     "h": 1350,
     "thumb": "work/flyer-13-t.jpg"
@@ -331,6 +384,7 @@
   {
     "src": "work/tonimas-2.jpg",
     "title": "Tonimas brand mockup",
+    "type": "Branding",
     "w": 2000,
     "h": 1375,
     "thumb": "work/tonimas-2-t.jpg"
@@ -338,6 +392,7 @@
   {
     "src": "work/flyer-02.jpg",
     "title": "Jofez Agro",
+    "type": "Flyer",
     "w": 914,
     "h": 2000,
     "thumb": "work/flyer-02-t.jpg"
@@ -345,6 +400,7 @@
   {
     "src": "work/ora-fest-logo.jpg",
     "title": "Orah Fest logo",
+    "type": "Logo",
     "w": 2000,
     "h": 2000,
     "thumb": "work/ora-fest-logo-t.jpg"
@@ -352,6 +408,7 @@
   {
     "src": "work/tonimas-4.jpg",
     "title": "Tonimas billboard",
+    "type": "Branding",
     "w": 2000,
     "h": 1385,
     "thumb": "work/tonimas-4-t.jpg"
@@ -359,6 +416,7 @@
   {
     "src": "work/lev-logo-2.jpg",
     "title": "Leviticut Barbing Saloon logo",
+    "type": "Logo",
     "w": 1024,
     "h": 1024,
     "thumb": "work/lev-logo-2-t.jpg"
@@ -366,6 +424,7 @@
   {
     "src": "work/teens2-banner-4x8ft-b.jpg",
     "title": "Teens Evolve 2.0 banner",
+    "type": "Banner",
     "w": 1000,
     "h": 2000,
     "thumb": "work/teens2-banner-4x8ft-b-t.jpg"
@@ -373,6 +432,7 @@
   {
     "src": "work/adaeze-8.jpg",
     "title": "Adaeze logo sheet",
+    "type": "Logo",
     "w": 2000,
     "h": 2000,
     "thumb": "work/adaeze-8-t.jpg"
@@ -380,6 +440,7 @@
   {
     "src": "work/logo-1.jpg",
     "title": "The Mojekwu Kids logo",
+    "type": "Logo",
     "w": 1000,
     "h": 1000,
     "thumb": "work/logo-1-t.jpg"
@@ -387,6 +448,7 @@
   {
     "src": "work/flyer-b2.jpg",
     "title": "EdTech Xperience",
+    "type": "Flyer",
     "w": 1080,
     "h": 1350,
     "thumb": "work/flyer-b2-t.jpg"
@@ -394,6 +456,7 @@
   {
     "src": "work/ngwa-day-2.jpg",
     "title": "Ngwa Day",
+    "type": "Flyer",
     "w": 1088,
     "h": 1439,
     "thumb": "work/ngwa-day-2-t.jpg"
@@ -401,6 +464,7 @@
   {
     "src": "work/lev-open-sponsor.jpg",
     "title": "Leviticut launch, sponsor flyer",
+    "type": "Flyer",
     "w": 1280,
     "h": 2000,
     "thumb": "work/lev-open-sponsor-t.jpg"
@@ -408,6 +472,7 @@
   {
     "src": "work/theochehs2026-1.jpg",
     "title": "Wedding stationery",
+    "type": "Stationery",
     "w": 2000,
     "h": 611,
     "thumb": "work/theochehs2026-1-t.jpg"
@@ -415,6 +480,7 @@
   {
     "src": "work/adaeze-pdf-6.jpg",
     "title": "Adaeze logo variations",
+    "type": "Logo",
     "w": 2000,
     "h": 1500,
     "thumb": "work/adaeze-pdf-6-t.jpg"
@@ -422,6 +488,7 @@
   {
     "src": "work/tinyopening.jpg",
     "title": "Tiny Fits store opening",
+    "type": "Flyer",
     "w": 1080,
     "h": 1550,
     "thumb": "work/tinyopening-t.jpg"
@@ -429,6 +496,7 @@
   {
     "src": "work/tonimas-1.jpg",
     "title": "Tonimas filling station",
+    "type": "Branding",
     "w": 1456,
     "h": 816,
     "thumb": "work/tonimas-1-t.jpg"
@@ -436,6 +504,7 @@
   {
     "src": "work/flyer-03.jpg",
     "title": "Jofez Agro",
+    "type": "Flyer",
     "w": 914,
     "h": 2000,
     "thumb": "work/flyer-03-t.jpg"
@@ -443,6 +512,7 @@
   {
     "src": "work/orah-call-v-2.jpg",
     "title": "Orah Fest call for volunteers",
+    "type": "Flyer",
     "w": 1600,
     "h": 2000,
     "thumb": "work/orah-call-v-2-t.jpg"
@@ -450,6 +520,7 @@
   {
     "src": "work/nclovestory.jpg",
     "title": "Love story wedding stationery",
+    "type": "Stationery",
     "w": 1000,
     "h": 3095,
     "thumb": "work/nclovestory-t.jpg"
@@ -457,6 +528,7 @@
   {
     "src": "work/logo-09.jpg",
     "title": "Uyo Fashion Week logo",
+    "type": "Logo",
     "w": 2000,
     "h": 2000,
     "thumb": "work/logo-09-t.jpg"
@@ -464,6 +536,7 @@
   {
     "src": "work/lev-hl-feedback.jpg",
     "title": "Leviticut highlight icon",
+    "type": "Branding",
     "w": 1024,
     "h": 1024,
     "thumb": "work/lev-hl-feedback-t.jpg"
@@ -471,6 +544,7 @@
   {
     "src": "work/bagplanet-logo-black.jpg",
     "title": "BagPlanet logo",
+    "type": "Logo",
     "w": 2000,
     "h": 2000,
     "thumb": "work/bagplanet-logo-black-t.jpg"
@@ -478,6 +552,7 @@
   {
     "src": "work/flyer-04.jpg",
     "title": "Jofez Agro",
+    "type": "Flyer",
     "w": 914,
     "h": 2000,
     "thumb": "work/flyer-04-t.jpg"
@@ -485,6 +560,7 @@
   {
     "src": "work/ngwa-day-attending.jpg",
     "title": "Ngwa Day",
+    "type": "Post",
     "w": 1080,
     "h": 1431,
     "thumb": "work/ngwa-day-attending-t.jpg"
@@ -492,6 +568,7 @@
   {
     "src": "work/flyer-05.jpg",
     "title": "Jofez Agro",
+    "type": "Flyer",
     "w": 914,
     "h": 2000,
     "thumb": "work/flyer-05-t.jpg"
@@ -499,6 +576,7 @@
   {
     "src": "work/lev-hl-hair.jpg",
     "title": "Leviticut highlight icon",
+    "type": "Design",
     "w": 1024,
     "h": 1024,
     "thumb": "work/lev-hl-hair-t.jpg"
@@ -506,6 +584,7 @@
   {
     "src": "work/flyer-06.jpg",
     "title": "Jofez Agro",
+    "type": "Flyer",
     "w": 914,
     "h": 2000,
     "thumb": "work/flyer-06-t.jpg"

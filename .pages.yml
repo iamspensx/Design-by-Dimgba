@@ -21,6 +21,17 @@ content:
       - name: title
         label: Caption
         type: string
+      - name: type
+        label: Tag on the card
+        type: select
+        description: "Shown as the little pill on the card. Pick one or type your own."
+        options:
+          creatable: true
+          values: [Post, Flyer, Logo, Branding, Poster, Banner, Website, 3D render, Packaging, Stationery, Video, Logo animation, Motion, Design]
+      - name: sound
+        label: Video has sound (shows the sound button)
+        type: boolean
+        description: "Filled in automatically for new videos. Untick to hide the sound button."
       - name: thumb
         label: Small preview (filled in automatically)
         type: image
@@ -81,6 +92,58 @@ content:
         label: About (the ? button)
         type: text
         list: true
+      - name: tools
+        label: Tools under the name (Photoshop, Illustrator, CorelDraw, Premiere Pro, After Effects, Figma, Framer, Claude, Gemini, ChatGPT, Blender have icons)
+        type: string
+        list: true
+      - name: brands_title
+        label: Brands heading
+        type: string
+      - name: brands
+        label: Brand logos
+        type: object
+        list: true
+        fields:
+          - { name: name, type: string }
+          - { name: logo, label: Logo (PNG or JPG; a white or clear background works best), type: image }
+      - name: steps_title
+        label: How it works heading (pricing version only)
+        type: string
+      - name: steps
+        label: How it works cards
+        type: object
+        list: true
+        fields:
+          - { name: title, type: string }
+          - { name: text, type: text }
+      - name: benefits_label
+        label: Benefits small label
+        type: string
+      - name: benefits_title
+        label: Benefits heading
+        type: string
+      - name: benefits
+        label: Benefits slider
+        type: object
+        list: true
+        fields:
+          - name: icon
+            type: select
+            options:
+              values: [chat, tag, bolt, star, cube, layers, check, pause, clock, heart]
+          - { name: title, type: string }
+          - { name: text, type: text }
+      - name: promises
+        label: Dashed reassurance cards
+        type: object
+        list: true
+        fields:
+          - name: icon
+            type: select
+            options:
+              values: [chat, tag, bolt, star, cube, layers, check, pause, clock, heart]
+          - { name: title, type: string }
+          - { name: text, type: text }
       - name: pricing_title
         label: Pricing heading
         type: string

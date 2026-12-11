@@ -36,15 +36,70 @@ body.modal .page{filter:blur(14px)}
 .stat{display:grid;align-content:start;justify-items:center;text-align:center;gap:8px;padding:clamp(18px,2vw,26px) 12px;border-radius:20px;background:var(--soft)}
 .stat i{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:#141414;color:var(--lime);rotate:-6deg}
 :root[data-theme=dark] .stat i{background:#050505;box-shadow:0 0 0 1px #2c2c2c,0 0 18px rgb(200 255 26/.18)}
-.testi{padding-block:clamp(36px,5vw,64px) clamp(8px,1vw,16px)}
+.testi{padding-block:clamp(40px,6vw,80px) clamp(16px,2vw,28px)}
+.tnav{display:flex;gap:8px;margin-top:22px}
+.h2c{font:700 clamp(30px,4.4vw,56px)/1.02 "Inter Tight","Helvetica Neue",Arial,sans-serif;letter-spacing:-.03em;text-align:center;margin:0 auto 28px;max-width:20ch;text-wrap:balance}
+.lab2{text-align:center;font:500 12px "Martian Mono",monospace;font-stretch:75%;letter-spacing:.08em;text-transform:uppercase;color:var(--grey);margin:0 0 12px}
+.tools{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:0;margin:clamp(18px,2.4vw,30px) auto 0;max-width:980px}
+.tools li{display:flex;align-items:center;gap:8px;height:44px;padding:0 16px 0 8px;border:1px solid var(--line);border-radius:99px;background:var(--card);font-size:14px;font-weight:500;white-space:nowrap}
+.tools svg{width:28px;height:28px;flex:none;color:var(--ink)}
+.marq{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mtrack{display:flex;gap:16px;width:max-content;animation:tick var(--dur,40s) linear infinite}
+.marq:hover .mtrack{animation-play-state:paused}
+.brands{padding-block:clamp(36px,5vw,64px) 0}
+.brands .mtrack{gap:clamp(28px,4vw,56px);align-items:center}
+.brands img{height:clamp(44px,5vw,64px);width:auto;filter:grayscale(1) contrast(1.1);opacity:.75;transition:filter .3s,opacity .3s;border-radius:10px;background:#fff;padding:6px 10px}
+.brands img:hover{filter:none;opacity:1}
+.steps{padding-block:clamp(56px,8vw,110px) 0}
+.scards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);max-width:1300px;margin:0 auto}
+.scard{border-radius:26px;overflow:hidden;display:grid;grid-template-rows:minmax(230px,1fr) auto;min-height:460px;color:#fff;position:relative;isolation:isolate}
+.scard::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--g)}
+.scard .art{position:relative;display:grid;place-items:center;padding:28px 22px 0}
+.scard .txt{padding:22px 26px 28px}
+.scard h3{font:700 clamp(24px,2.4vw,32px)/1.1 "Inter Tight",Arial,sans-serif;letter-spacing:-.02em;margin:0 0 8px}
+.scard p{margin:0;font-size:16px;opacity:.85;max-width:30ch}
+.g1 p{opacity:1}
+.g2{--g:radial-gradient(80% 70% at 20% 20%,#3a3a3a 0,transparent 60%),radial-gradient(90% 80% at 100% 100%,#c8ff1a 0,#3c6b00 35%,transparent 65%),#0b0b0b}
+.g3{--g:radial-gradient(100% 80% at 50% 0%,#e8ffb0 0,#c8ff1a 25%,#2e5200 60%,#0b0b0b 100%)}
+.g1{--g:linear-gradient(160deg,#f2ffd1 0%,#c8ff1a 38%,#7cc400 70%,#1e3d00 100%);color:#101010}
+.mini{background:#0d0d0d;color:#f2f2f2;border-radius:18px;padding:18px 20px;width:min(300px,100%);box-shadow:0 24px 50px rgb(0 0 0/.35);rotate:-3deg}
+.mini small{display:block;color:#9b9b9b;font-size:13px}
+.mini b{display:block;font:700 34px/1.1 "Inter Tight",Arial,sans-serif;letter-spacing:-.02em;margin:6px 0 12px}
+.mini b span{font-size:13px;font-weight:500;color:#9b9b9b}
+.mini i{display:inline-block;font-style:normal;font-size:12px;border:1px dashed #3a3a3a;border-radius:99px;padding:4px 10px;margin:0 4px 6px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:340px}
+.chips span{padding:8px 14px;border-radius:99px;background:rgb(255 255 255/.12);backdrop-filter:blur(6px);border:1px solid rgb(255 255 255/.18);font-size:14px}
+.chips span:nth-child(3n){background:#c8ff1a;color:#101010;border-color:#c8ff1a}
+.stack{position:relative;width:210px;height:220px}
+.stack img{position:absolute;width:150px;height:200px;object-fit:cover;object-position:top;border-radius:14px;border:4px solid #fff;box-shadow:0 18px 40px rgb(0 0 0/.35)}
+.stack img:nth-child(1){left:0;top:16px;rotate:-12deg}
+.stack img:nth-child(2){left:60px;top:0;rotate:8deg}
+.stack img:nth-child(3){left:30px;top:24px;rotate:-1deg}
+.bens{padding-block:clamp(56px,8vw,110px) 0;max-width:1440px;margin:0 auto}
+.btrack{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 4*18px)/5);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.btrack::-webkit-scrollbar{display:none}
+.ben{scroll-snap-align:start}
+.ben .tile2{aspect-ratio:1;border-radius:24px;display:grid;place-items:center;background:var(--g);margin-bottom:16px}
+.ben .tile2 svg{width:30%;height:30%;fill:none;stroke:#101010;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 6px 10px rgb(0 0 0/.25))}
+.ben:nth-child(3n+2) .tile2 svg{stroke:#c8ff1a}
+.ben h3{font:700 20px/1.2 "Inter Tight",Arial,sans-serif;letter-spacing:-.01em;margin:0 0 6px}
+.ben p{margin:0;color:var(--grey);font-size:15px}
+.proms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:clamp(36px,5vw,64px)}
+.prom{border:1.5px dashed color-mix(in srgb,var(--ink) 28%,transparent);border-radius:22px;padding:clamp(22px,3vw,36px)}
+.prom h3{display:flex;align-items:center;gap:12px;font:700 clamp(20px,2vw,26px)/1.2 "Inter Tight",Arial,sans-serif;margin:0 0 8px}
+.prom svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.prom p{margin:0;color:var(--grey);max-width:44ch}
+.tmarq{padding-block:6px}
+.tmarq .mtrack{align-items:stretch}
+@media(max-width:1100px){.btrack{grid-auto-columns:calc((100% - 2*18px)/3)}}
+@media(max-width:860px){.scards{grid-template-columns:minmax(0,1fr)}.scard{min-height:400px}.btrack{grid-auto-columns:calc((100% - 18px)/2)}.proms{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.btrack{grid-auto-columns:78%}.tools li{height:40px;font-size:13px;padding-right:12px}.tools svg{width:24px;height:24px}}
+@media(prefers-reduced-motion:reduce){.mtrack{animation:none;flex-wrap:wrap;justify-content:center;width:auto}}
 .thead{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:18px}
 .thead h2{font:700 clamp(26px,3.2vw,40px)/1.05 "Inter Tight","Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;margin:0}
-.tnav{display:flex;gap:8px}
 .tnav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
 .tnav button:hover{border-color:var(--ink)}
-.trail{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 32px)/3);justify-content:start;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
-.trail::-webkit-scrollbar{display:none}
-.quote{margin:0;scroll-snap-align:start;display:flex;flex-direction:column;gap:18px;padding:26px 24px 22px;border-radius:22px;background:var(--soft);position:relative;min-height:250px}
+.quote{margin:0;width:min(380px,82vw);flex:none;display:flex;flex-direction:column;gap:18px;padding:26px 24px 22px;border-radius:22px;background:var(--soft);position:relative;min-height:250px}
 .quote::before{content:"\201C";font:800 72px/.7 "Inter Tight",Arial,sans-serif;color:var(--ink);height:34px}
 .quote:first-child{background:#141414;color:#f2f2f2}
 .quote:first-child::before{color:var(--lime)}
@@ -59,8 +114,6 @@ body.modal .page{filter:blur(14px)}
 .who span{font-size:13px;color:var(--grey)}
 .quote .tag{position:absolute;top:18px;right:18px;font:500 11px "Martian Mono",monospace;font-stretch:75%;background:var(--lime);color:#141414;padding:3px 8px;border-radius:99px}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .stat i{background:#050505;box-shadow:0 0 0 1px #2c2c2c,0 0 18px rgb(200 255 26/.18)}}
-@media(max-width:900px){.trail{grid-auto-columns:calc((100% - 16px)/2)}}
-@media(max-width:600px){.trail{grid-auto-columns:86%}}
 :root[data-theme=dark] .quote:first-child{box-shadow:inset 0 0 0 1px rgb(200 255 26/.35)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .quote:first-child{box-shadow:inset 0 0 0 1px rgb(200 255 26/.35)}}
 .stat i svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -74,7 +127,13 @@ body.modal .page{filter:blur(14px)}
 .grid{display:grid;grid-template-columns:repeat(var(--cols,3),minmax(0,1fr));gap:clamp(8px,1vw,14px);align-items:start;padding-block:clamp(14px,1.6vw,22px) 0}
 .col{display:grid;gap:clamp(8px,1vw,14px)}
 .foot{padding-block:20px 140px;text-align:center;color:var(--grey);font-size:13px}
-.tile{aspect-ratio:var(--ar,4/3);border:0;padding:0;border-radius:6px;overflow:hidden;cursor:zoom-in;background:var(--soft);position:relative;display:block;width:100%}
+.wk{position:relative;padding:clamp(7px,.9vw,12px);border-radius:clamp(18px,1.8vw,26px);background:#161616;box-shadow:inset 0 0 0 1px rgb(255 255 255/.07)}
+.wk .ptag{position:absolute;left:calc(clamp(7px,.9vw,12px) + 12px);top:calc(clamp(7px,.9vw,12px) + 12px);font:500 13px/1 Montserrat,system-ui,sans-serif;color:#fff;background:rgb(95 95 95/.72);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding:8px 14px;border-radius:99px;pointer-events:none;box-shadow:inset 0 0 0 1px rgb(255 255 255/.12)}
+.wk .snd{position:absolute;right:calc(clamp(7px,.9vw,12px) + 12px);bottom:calc(clamp(7px,.9vw,12px) + 12px);width:44px;height:44px;border-radius:50%;border:0;display:grid;place-items:center;cursor:pointer;color:#fff;background:rgb(95 95 95/.72);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1px rgb(255 255 255/.12);transition:background .2s,color .2s}
+.wk .snd svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wk .snd.on{background:var(--lime);color:#101010}
+.wk .snd:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+.tile{aspect-ratio:var(--ar,4/3);border:0;padding:0;border-radius:clamp(11px,1.1vw,16px);overflow:hidden;cursor:zoom-in;background:var(--soft);position:relative;display:block;width:100%}
 .tile img,.tile video{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .5s ease}
 .tile:hover img,.tile:hover svg{transform:scale(1.03)}
 .tile svg{width:100%;height:100%;display:block;transition:transform .5s ease}
@@ -145,12 +204,21 @@ body.modal .page{filter:blur(14px)}
   <header class="band word">
     <h1 class="sr" style="position:absolute;left:-9999px">Design by Dimgba</h1>
     <div class="dimrow"><div class="dim" id="big" aria-hidden="true"><span class="s1">DESIGN BY</span><span class="s2">DIMGBA</span></div></div>
+    <ul class="tools" id="tools" aria-label="Tools I use"></ul>
     <div class="stats" id="stats"></div>
   </header>
   <div class="ticker mono" aria-hidden="true"><div id="tick"></div></div>
-  <section class="band testi" id="testi" aria-labelledby="tt" hidden>
-    <div class="thead"><h2 id="tt">What clients say</h2><div class="tnav"><button id="tPrev" aria-label="Previous testimonials">←</button><button id="tNext" aria-label="Next testimonials">→</button></div></div>
-    <div class="trail" id="trail"></div>
+  <section class="brands" id="brands" hidden><p class="lab2" id="brandsTitle"></p><div class="marq"><div class="mtrack" id="brandTrack"></div></div></section>
+  <section class="band steps sales" id="steps" hidden><h2 class="h2c" id="stepsTitle"></h2><div class="scards" id="scards"></div></section>
+  <section class="band bens sales" id="bens" hidden>
+    <p class="lab2" id="bensLabel"></p><h2 class="h2c" id="bensTitle"></h2>
+    <div class="btrack" id="btrack"></div>
+    <div class="tnav"><button id="bPrev" aria-label="Previous">←</button><button id="bNext" aria-label="Next">→</button></div>
+    <div class="proms" id="proms"></div>
+  </section>
+  <section class="testi" id="testi" aria-labelledby="tt" hidden>
+    <div class="band"><h2 class="h2c" id="tt">What clients say</h2></div>
+    <div class="marq tmarq"><div class="mtrack" id="trail"></div></div>
   </section>
   <main class="band"><div class="grid" id="grid"></div></main>
 </div>
@@ -222,13 +290,60 @@ $("stats").style.setProperty("--n", stats.length);
 /* testimonials: sample cards until real ones are added */
 const TS = TESTI.length ? TESTI : [1, 2, 3].map(() => ({ sample: true, quote: "Your client's words go here. Two or three sentences about working with Dimgba read best.", name: "Client name", role: "Role, Company" }));
 const initials = (n) => String(n || "?").split(/\s+/).map(w => w[0]).slice(0, 2).join("").toUpperCase();
-$("trail").innerHTML = TS.map(q => `<figure class="quote">${q.sample ? '<span class="tag">Sample</span>' : ""}<p>${esc(q.quote)}</p>
+$("trail").innerHTML = Array(TS.length < 5 ? 4 : 2).fill(TS).flat().map(q => `<figure class="quote">${q.sample ? '<span class="tag">Sample</span>' : ""}<p>${esc(q.quote)}</p>
   <figcaption class="who">${q.photo ? `<img src="${esc(q.photo)}" alt="" loading="lazy">` : `<span class="av">${esc(initials(q.name))}</span>`}<div><b>${esc(q.name)}</b><span>${esc(q.role || "")}</span></div></figcaption></figure>`).join("");
 $("testi").hidden = false;
-const trail = $("trail"), step = () => trail.firstElementChild.getBoundingClientRect().width + 16;
-$("tPrev").onclick = () => trail.scrollBy({ left: -step(), behavior: "smooth" });
-$("tNext").onclick = () => trail.scrollBy({ left: step(), behavior: "smooth" });
-$("tPrev").parentElement.hidden = TS.length <= 3 && innerWidth > 900;
+$("trail").style.setProperty("--dur", Math.max(30, TS.length * 9) + "s");
+
+/* tools under the name */
+const TI = {
+  app: (t) => `<svg viewBox="0 0 32 32"><rect x="2" y="2" width="28" height="28" rx="7" fill="currentColor"/><text x="16" y="21" text-anchor="middle" font-family="Inter Tight,Arial,sans-serif" font-weight="700" font-size="13" fill="var(--card)">${t}</text></svg>`,
+  Figma: '<svg viewBox="0 0 32 32" fill="currentColor"><path d="M11 3h5v8.5h-5a4.25 4.25 0 0 1 0-8.5Z"/><path d="M16 3h5a4.25 4.25 0 0 1 0 8.5h-5Z" opacity=".7"/><path d="M11 11.5h5V20h-5a4.25 4.25 0 0 1 0-8.5Z" opacity=".85"/><circle cx="20.25" cy="15.75" r="4.25" opacity=".55"/><path d="M11 20h5v4.25A4.25 4.25 0 1 1 11 20Z" opacity=".7"/></svg>',
+  Framer: '<svg viewBox="0 0 32 32" fill="currentColor"><path d="M8 3h16v9H16Zm0 9h8l8 9H16v9l-8-9Z"/></svg>',
+  Claude: '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">' + Array.from({ length: 12 }, (_, i) => { const a = i * Math.PI / 6, r1 = 3, r2 = i % 2 ? 11 : 13; return `<path d="M${(16 + r1 * Math.cos(a)).toFixed(1)} ${(16 + r1 * Math.sin(a)).toFixed(1)}L${(16 + r2 * Math.cos(a)).toFixed(1)} ${(16 + r2 * Math.sin(a)).toFixed(1)}"/>`; }).join("") + '</svg>',
+  Gemini: '<svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3c.9 7 5.9 12 13 13-7.1 1-12.1 6-13 13-.9-7-5.9-12-13-13 7.1-1 12.1-6 13-13Z"/></svg>',
+  ChatGPT: '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2">' + Array.from({ length: 6 }, (_, i) => `<rect x="12.5" y="4" width="7" height="14" rx="3.5" transform="rotate(${i * 60} 16 16)"/>`).join("") + '</svg>',
+  Blender: '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="18.5" cy="18" r="8"/><circle cx="18.5" cy="18" r="3" fill="currentColor" stroke="none"/><path d="M11 12 4 7M10.5 18H3M12 14l-6 .5"/></svg>',
+};
+const TA = { Photoshop: "Ps", Illustrator: "Ai", "CorelDRAW": "Cd", "Premiere Pro": "Pr", "After Effects": "Ae", InDesign: "Id", Lightroom: "Lr" };
+$("tools").innerHTML = (SITE.tools || []).map(n => `<li>${TI[n] || TI.app(esc(TA[n] || String(n).slice(0, 2)))}${esc(n)}</li>`).join("");
+
+/* brands strip */
+const BR = SITE.brands || [];
+if (BR.length) {
+  $("brandsTitle").textContent = SITE.brands_title || "";
+  const one = BR.map(b => `<img src="${esc(b.logo)}" alt="${esc(b.name)}" title="${esc(b.name)}" loading="lazy">`).join("");
+  $("brandTrack").innerHTML = Array(BR.length < 6 ? 4 : 2).fill(one).join("");
+  $("brandTrack").style.setProperty("--dur", Math.max(20, BR.length * 6) + "s");
+  $("brands").hidden = false;
+}
+
+/* how it works */
+const BI = { chat: '<path d="M4 5h16v11H9l-5 4V5Z"/>', tag: '<path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/>', bolt: '<path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/>', star: '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/>', cube: '<path d="m12 2 9 5v10l-9 5-9-5V7l9-5Z"/><path d="m3 7 9 5 9-5M12 12v10"/>', layers: '<path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/>', check: '<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>', pause: '<circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/>', clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', heart: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/>' };
+const GR = ["linear-gradient(150deg,#f4ffd6,#c8ff1a 45%,#6fb300)", "radial-gradient(90% 90% at 80% 90%,#c8ff1a 0,#2f5a00 40%,#0b0b0b 80%)", "linear-gradient(200deg,#d9d9d9,#8a8a8a 50%,#2a2a2a)", "radial-gradient(100% 100% at 20% 10%,#ffffff 0,#c8ff1a 35%,#4a8a00 75%)", "linear-gradient(160deg,#1c1c1c,#3d3d3d 50%,#c8ff1a 140%)", "radial-gradient(120% 100% at 100% 0,#e7ffa0 0,#9ae000 35%,#1d3a00 90%)"];
+const ST = SITE.steps || [];
+if (ST.length && !PORT) {
+  $("stepsTitle").textContent = SITE.steps_title || "";
+  const plan = (SITE.plans || [])[0] || {};
+  const pics = WORKS.filter(w => w.thumb && /\.jpg$/.test(w.src)).slice(0, 3);
+  const art = [
+    `<div class="mini"><small>${esc(plan.name || "")} plan</small><b>${esc(plan.price || "")}<span> /month</span></b>${(plan.perks || []).slice(0, 3).map(x => `<i>${esc(x)}</i>`).join("")}</div>`,
+    `<div class="chips">${(SITE.services || []).filter(x => x !== "+more").slice(0, 9).map(x => `<span>${esc(x)}</span>`).join("")}</div>`,
+    `<div class="stack">${pics.map(w => `<img src="${esc(w.thumb)}" alt="" loading="lazy">`).join("")}</div>`];
+  $("scards").innerHTML = ST.map((x, i) => `<article class="scard g${i % 3 + 1}"><div class="art">${art[i] || ""}</div><div class="txt"><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></div></article>`).join("");
+  $("steps").hidden = false;
+}
+const BE = SITE.benefits || [];
+if (BE.length && !PORT) {
+  $("bensLabel").textContent = SITE.benefits_label || "";
+  $("bensTitle").textContent = SITE.benefits_title || "";
+  $("btrack").innerHTML = BE.map((x, i) => `<div class="ben"><div class="tile2" style="--g:${GR[i % GR.length]}"><svg viewBox="0 0 24 24">${BI[x.icon] || BI.star}</svg></div><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></div>`).join("");
+  $("proms").innerHTML = (SITE.promises || []).map(x => `<div class="prom"><h3><svg viewBox="0 0 24 24">${BI[x.icon] || BI.check}</svg>${esc(x.title)}</h3><p>${esc(x.text)}</p></div>`).join("");
+  const bt = $("btrack"), bstep = () => (bt.firstElementChild?.getBoundingClientRect().width || 200) + 18;
+  $("bPrev").onclick = () => bt.scrollBy({ left: -bstep(), behavior: "smooth" });
+  $("bNext").onclick = () => bt.scrollBy({ left: bstep(), behavior: "smooth" });
+  $("bens").hidden = false;
+}
 
 const C = SITE.contact, links = [];
 const handle = (u) => "@" + u.replace(/\/+$/, "").split("/").pop();
@@ -276,7 +391,10 @@ const media = (it, k) => SAMPLE ? sample(k) : /\.mp4$/.test(it.src) ? vid(it) : 
 const grid = $("grid"), STEP = 15;
 let shown = 0, cols = [], heights = [];
 const nCols = () => innerWidth < 600 ? 1 : innerWidth < 900 ? 2 : 3;
-const tile = (it, i) => `<button class="tile" style="--ar:${ar(it).toFixed(4)}" data-i="${i}" aria-label="${esc(it.title || "View work")}">${media(it, i)}${SAMPLE ? '<span class="tag">Sample</span>' : ""}</button>`;
+const isVid = (it) => /\.mp4$/.test(it.src || "");
+const kind = (it) => SAMPLE ? "Sample" : it.type || (isVid(it) ? "Video" : "Design");
+const SND = { off: '<svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m16 9 5 6m0-6-5 6"/></svg>', on: '<svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>' };
+const tile = (it, i) => `<div class="wk" data-i="${i}"><button class="tile" style="--ar:${ar(it).toFixed(4)}" data-i="${i}" aria-label="${esc(it.title || "View work")}">${media(it, i)}</button><span class="ptag">${esc(kind(it))}</span>${!SAMPLE && isVid(it) && it.sound ? `<button class="snd" aria-pressed="false" aria-label="Turn sound on">${SND.off}</button>` : ""}</div>`;
 const place = (from, to) => {
   for (let i = from; i < to; i++) {
     let c = heights.indexOf(Math.min(...heights));
@@ -351,7 +469,17 @@ $("openPricing").onclick = () => { open("pricing"); pile(); };
 /* viewer */
 let cur = 0;
 const show = (i) => { cur = (i + items.length) % items.length; const it = items[cur]; $("lbBig").innerHTML = SAMPLE ? sample(cur) : /\.mp4$/.test(it.src) ? vid(it, " controls") : `<img src="${esc(it.src)}" alt="${esc(it.title || "")}"${(it.h / it.w > 1.9) ? ' class="tall"' : ""}>`; $("lbBig").scrollTop = 0; $("lbCap").textContent = it.title || ""; };
-grid.addEventListener("click", e => { const b = e.target.closest(".tile"); if (b) { show(+b.dataset.i); open("lb"); } });
+grid.addEventListener("click", e => {
+  const sb = e.target.closest(".snd");
+  if (sb) {   /* sound plays right in the feed; only one card talks at a time */
+    const v = sb.parentNode.querySelector("video"), on = v.muted;
+    grid.querySelectorAll(".snd.on").forEach(o => { if (o !== sb) { o.parentNode.querySelector("video").muted = true; o.classList.remove("on"); o.setAttribute("aria-pressed", "false"); o.setAttribute("aria-label", "Turn sound on"); o.innerHTML = SND.off; } });
+    v.muted = !on; if (on) { v.play().catch(() => {}); }
+    sb.classList.toggle("on", on); sb.setAttribute("aria-pressed", String(on)); sb.setAttribute("aria-label", on ? "Turn sound off" : "Turn sound on"); sb.innerHTML = on ? SND.on : SND.off;
+    return;
+  }
+  const b = e.target.closest(".tile"); if (b) { grid.querySelectorAll(".snd.on").forEach(o => o.click()); show(+b.dataset.i); open("lb"); }
+});
 $("prev").onclick = () => show(cur - 1); $("next").onclick = () => show(cur + 1);
 if (PORT) {
   $("openPricing").hidden = true;

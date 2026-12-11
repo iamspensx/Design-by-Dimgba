@@ -95,5 +95,98 @@
     "xPersonal": "https://x.com/Victor_spensx",
     "linkedin": "https://www.linkedin.com/in/victordimgba/",
     "email": ""
-  }
+  },
+  "tools": [
+    "Photoshop",
+    "Illustrator",
+    "CorelDRAW",
+    "Premiere Pro",
+    "After Effects",
+    "Figma",
+    "Framer",
+    "Claude",
+    "Gemini",
+    "ChatGPT",
+    "Blender"
+  ],
+  "brands_title": "Brands I've worked with",
+  "brands": [
+    {
+      "name": "Oilserv",
+      "logo": "work/brand-oilserv.png"
+    },
+    {
+      "name": "Ekcel Farms",
+      "logo": "work/brand-ekcel.png"
+    },
+    {
+      "name": "USAID",
+      "logo": "work/brand-usaid.png"
+    },
+    {
+      "name": "United Nations",
+      "logo": "work/brand-un.png"
+    }
+  ],
+  "steps_title": "Design the way it should work",
+  "steps": [
+    {
+      "title": "Subscribe",
+      "text": "Pick the Base or VIP plan and book a quick call to get started."
+    },
+    {
+      "title": "Request",
+      "text": "Send whatever you need, from logos and flyers to 3D renders and motion."
+    },
+    {
+      "title": "Receive",
+      "text": "Get your designs in 48 to 72 hours, or from 12 hours on VIP."
+    }
+  ],
+  "benefits_label": "Why work with me",
+  "benefits_title": "One designer, every format, one monthly price",
+  "benefits": [
+    {
+      "icon": "chat",
+      "title": "Direct line to me",
+      "text": "No account managers in between. Message or call me on WhatsApp."
+    },
+    {
+      "icon": "tag",
+      "title": "Fixed monthly price",
+      "text": "$1,500 or $3,000 a month. No quotes for every single job."
+    },
+    {
+      "icon": "bolt",
+      "title": "Fast delivery",
+      "text": "48 to 72 hours on Base, and from 12 hours on VIP."
+    },
+    {
+      "icon": "star",
+      "title": "10+ years of craft",
+      "text": "800+ projects for brands, events, NGOs and businesses."
+    },
+    {
+      "icon": "cube",
+      "title": "Every format",
+      "text": "Branding, packaging, 3D renders, motion, print and web in one place."
+    },
+    {
+      "icon": "layers",
+      "title": "The right tools",
+      "text": "Adobe, Figma, Blender and AI tools, used where they help your project."
+    }
+  ],
+  "promises": [
+    {
+      "icon": "chat",
+      "title": "Talk to me first",
+      "text": "Book a call and tell me about your brand before you commit."
+    },
+    {
+      "icon": "check",
+      "title": "One clear price",
+      "text": "You know the monthly cost up front, with nothing hidden."
+    }
+  ]
 }
