@@ -2,14 +2,14 @@
   "stats": [
     {
       "icon": "clock",
-      "number": "10",
+      "number": "8",
       "suffix": "+",
       "label": "years designing for brands",
       "pricing_only": false
     },
     {
       "icon": "layers",
-      "number": "800",
+      "number": "750",
       "suffix": "+",
       "label": "projects delivered",
       "pricing_only": false
@@ -18,7 +18,7 @@
       "icon": "sparkle",
       "number": "15",
       "suffix": "+",
-      "label": "services, from 3D renders to motion",
+      "label": "services, from graphic design to motion",
       "pricing_only": false
     },
     {
@@ -30,8 +30,8 @@
     }
   ],
   "ticker": [
-    "10+ years of design",
-    "800+ projects delivered",
+    "8+ years of design",
+    "750+ projects delivered",
     "Branding and logos",
     "Product packaging",
     "3D product renders",
@@ -40,7 +40,7 @@
     "Web and app design"
   ],
   "about": [
-    "I'm Victor Dimgba, the designer behind Design by Dimgba. For more than ten years I've designed brands, visuals and digital products for businesses that want to look as good as they are.",
+    "I'm Victor Dimgba, the designer behind Design by Dimgba. For more than eight years I've designed brands, visuals and digital products for businesses that want to look as good as they are.",
     "Scroll the page to see the work, tap any piece to see it larger, and book a call when you're ready to start."
   ],
   "pricing_title": "One subscription, endless possibilities",
@@ -94,7 +94,7 @@
     "x": "https://x.com/design_by_dim",
     "xPersonal": "https://x.com/Victor_spensx",
     "linkedin": "https://www.linkedin.com/in/victordimgba/",
-    "email": ""
+    "email": "designbydimgba@gmail.com"
   },
   "tools": [
     "Photoshop",
@@ -167,7 +167,7 @@
     },
     {
       "icon": "star",
-      "title": "10+ years of craft",
+      "title": "8+ years of craft",
       "text": ""
     },
     {
