@@ -1,11 +1,47 @@
 {
   "rewrites": [
-    { "source": "/", "destination": "https://iamspensx.github.io/Design-by-Dimgba/index.html" },
-    { "source": "/portfolio", "destination": "https://iamspensx.github.io/Design-by-Dimgba/portfolio/index.html" },
-    { "source": "/portfolio/", "destination": "https://iamspensx.github.io/Design-by-Dimgba/portfolio/index.html" },
-    { "source": "/:path(.*)", "destination": "https://iamspensx.github.io/Design-by-Dimgba/:path" }
+    {
+      "source": "/",
+      "destination": "https://iamspensx.github.io/Design-by-Dimgba/index.html"
+    },
+    {
+      "source": "/portfolio",
+      "destination": "https://iamspensx.github.io/Design-by-Dimgba/portfolio/index.html"
+    },
+    {
+      "source": "/portfolio/",
+      "destination": "https://iamspensx.github.io/Design-by-Dimgba/portfolio/index.html"
+    },
+    {
+      "source": "/projects",
+      "destination": "https://iamspensx.github.io/Design-by-Dimgba/projects/index.html"
+    },
+    {
+      "source": "/projects/",
+      "destination": "https://iamspensx.github.io/Design-by-Dimgba/projects/index.html"
+    },
+    {
+      "source": "/portfolio/projects",
+      "destination": "https://iamspensx.github.io/Design-by-Dimgba/portfolio/projects/index.html"
+    },
+    {
+      "source": "/portfolio/projects/",
+      "destination": "https://iamspensx.github.io/Design-by-Dimgba/portfolio/projects/index.html"
+    },
+    {
+      "source": "/:path(.*)",
+      "destination": "https://iamspensx.github.io/Design-by-Dimgba/:path"
+    }
   ],
   "headers": [
-    { "source": "/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] }
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
   ]
 }
