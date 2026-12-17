@@ -1,0 +1,127 @@
+[
+  {
+    "slug": "bole-rush",
+    "title": "Bolè Rush",
+    "subtitle": "Street food brand identity",
+    "category": "Branding",
+    "featured": true,
+    "client": "Bolè Rush",
+    "services": [
+      "Brand identity",
+      "Logo design",
+      "Packaging",
+      "Out of home"
+    ],
+    "summary": "Bolè Rush grills ripe plantain, fish and yam over open charcoal in Delta State, Nigeria. The identity had to feel as warm and loud as the grill itself: a roadside bolè spot, dressed up for the whole of Delta.",
+    "cover": "work/cases/bole-rush/01-cover.jpg",
+    "thumb": "work/cases/bole-rush/01-cover.jpg",
+    "sections": [
+      {
+        "heading": "The *story*",
+        "images": [
+          "work/cases/bole-rush/02-overview.jpg",
+          "work/cases/bole-rush/03-food.jpg"
+        ]
+      },
+      {
+        "heading": "The *identity*",
+        "images": [
+          "work/cases/bole-rush/04-logo.jpg",
+          "work/cases/bole-rush/05-mark.jpg",
+          "work/cases/bole-rush/06-colour.jpg",
+          "work/cases/bole-rush/07-type.jpg"
+        ]
+      },
+      {
+        "heading": "Packaging and *sauces*",
+        "images": [
+          "work/cases/bole-rush/08-sauces.jpg",
+          "work/cases/bole-rush/09-packaging.jpg"
+        ]
+      },
+      {
+        "heading": "Out *in the world*",
+        "images": [
+          "work/cases/bole-rush/10-street.jpg",
+          "work/cases/bole-rush/11-delivery.jpg",
+          "work/cases/bole-rush/12-crew.jpg",
+          "work/cases/bole-rush/13-lifestyle.jpg",
+          "work/cases/bole-rush/14-outro.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sharperly",
+    "title": "Sharperly",
+    "subtitle": "Fintech brand, app and web",
+    "category": "Branding",
+    "featured": true,
+    "client": "Sharperly",
+    "services": [
+      "Brand identity",
+      "UI/UX design",
+      "Mobile app",
+      "Web app",
+      "Motion"
+    ],
+    "summary": "Sharperly helps people abroad send money home, bid for a better exchange rate, and pay bills for family, all in one place. One brand across four surfaces: mobile, web, print and motion.",
+    "cover": "work/cases/sharperly/01-cover.jpg",
+    "thumb": "work/cases/sharperly/01-cover.jpg",
+    "sections": [
+      {
+        "heading": "The *challenge*",
+        "images": [
+          "work/cases/sharperly/02-overview.jpg",
+          "work/cases/sharperly/03-problem.jpg",
+          "work/cases/sharperly/04-audience.jpg"
+        ]
+      },
+      {
+        "heading": "Research and *flows*",
+        "images": [
+          "work/cases/sharperly/05-research.jpg",
+          "work/cases/sharperly/06-flows.jpg",
+          "work/cases/sharperly/07-testing.jpg"
+        ]
+      },
+      {
+        "heading": "The *brand*",
+        "images": [
+          "work/cases/sharperly/08-brand.jpg",
+          "work/cases/sharperly/09-colour.jpg",
+          "work/cases/sharperly/10-applications.jpg",
+          "work/cases/sharperly/11-apparel.jpg"
+        ]
+      },
+      {
+        "heading": "Product: *mobile and web*",
+        "images": [
+          "work/cases/sharperly/12-mobile.jpg",
+          "work/cases/sharperly/13-fees.jpg",
+          "work/cases/sharperly/14-website.jpg"
+        ]
+      },
+      {
+        "heading": "*Motion*",
+        "text": "Launch motion built from the bolt, the gradient and the product itself.",
+        "layout": "grid",
+        "images": [
+          "work/cases/sharperly/motion-main.mp4",
+          "work/cases/sharperly/brand-film.mp4",
+          "work/cases/sharperly/logo-anim.mp4",
+          "work/cases/sharperly/todays-rate.mp4",
+          "work/cases/sharperly/zero-charges.mp4",
+          "work/cases/sharperly/rates.mp4",
+          "work/cases/sharperly/bid.mp4"
+        ]
+      },
+      {
+        "heading": "",
+        "images": [
+          "work/cases/sharperly/16-outcome.jpg"
+        ]
+      }
+    ]
+  }
+]

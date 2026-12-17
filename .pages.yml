@@ -53,6 +53,42 @@ content:
         label: Height (automatic)
         type: number
 
+  - name: cases
+    label: Case studies
+    icon: Briefcase01
+    type: file
+    path: content/cases.json
+    list: true
+    fields:
+      - { name: slug, label: "Short web name (lowercase, dashes, e.g. bole-rush)", type: string, required: true }
+      - { name: title, type: string, required: true }
+      - { name: subtitle, label: Line under the title on the card, type: string }
+      - name: category
+        label: Filter button it shows under
+        type: select
+        options:
+          creatable: true
+          values: [Branding, Logo design, Pitch decks, Web design, UI/UX, Mobile apps, Packaging, Motion & Video, Print & Social]
+      - { name: featured, label: Show on the home page, type: boolean }
+      - { name: client, type: string }
+      - { name: role, type: string }
+      - { name: year, type: string }
+      - { name: services, type: string, list: true }
+      - { name: summary, type: text }
+      - { name: cover, label: Cover image (top of the case study), type: image }
+      - { name: thumb, label: Card image (4:3 works best), type: image }
+      - name: sections
+        type: object
+        list: true
+        fields:
+          - { name: heading, label: "Heading (*stars* for italic)", type: string }
+          - { name: text, type: text }
+          - name: layout
+            type: select
+            options:
+              values: [stack, pair, grid]
+          - { name: images, label: Images or videos, type: file, list: true }
+
   - name: testimonials
     label: Testimonials and clients
     icon: Message01

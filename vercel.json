@@ -29,6 +29,38 @@
       "destination": "https://iamspensx.github.io/Design-by-Dimgba/portfolio/projects/index.html"
     },
     {
+      "source": "/about",
+      "destination": "https://iamspensx.github.io/Design-by-Dimgba/about/index.html"
+    },
+    {
+      "source": "/about/",
+      "destination": "https://iamspensx.github.io/Design-by-Dimgba/about/index.html"
+    },
+    {
+      "source": "/case",
+      "destination": "https://iamspensx.github.io/Design-by-Dimgba/case/index.html"
+    },
+    {
+      "source": "/case/",
+      "destination": "https://iamspensx.github.io/Design-by-Dimgba/case/index.html"
+    },
+    {
+      "source": "/portfolio/about",
+      "destination": "https://iamspensx.github.io/Design-by-Dimgba/portfolio/about/index.html"
+    },
+    {
+      "source": "/portfolio/about/",
+      "destination": "https://iamspensx.github.io/Design-by-Dimgba/portfolio/about/index.html"
+    },
+    {
+      "source": "/portfolio/case",
+      "destination": "https://iamspensx.github.io/Design-by-Dimgba/portfolio/case/index.html"
+    },
+    {
+      "source": "/portfolio/case/",
+      "destination": "https://iamspensx.github.io/Design-by-Dimgba/portfolio/case/index.html"
+    },
+    {
       "source": "/:path(.*)",
       "destination": "https://iamspensx.github.io/Design-by-Dimgba/:path"
     }

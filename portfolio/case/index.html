@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Victor Dimgba</title>
+</head>
+<body>
+<script>
+/* Loads the main page in its "case" view. Nothing to edit here. */
+fetch("../../index.html", { cache: "no-cache" }).then(r => r.text()).then(t => {
+  t = t.replace("<head>", '<head>\n<base href="../../">').replace('<html lang="en">', '<html lang="en" data-mode="portfolio" data-view="case">');
+  document.open(); document.write(t); document.close();
+});
+</script>
+</body>
+</html>
