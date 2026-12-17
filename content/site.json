@@ -1,4 +1,8 @@
 {
+  "intro": "I'm a creative entrepreneur who builds brands, digital experiences and scalable creative systems. Design is one of my tools, not the entirety of my professional identity.",
+  "intro_portfolio": "I design brands, packaging, 3D and motion for businesses that want to look as good as they are. Eight years in, still obsessed with the details.",
+  "photo": "work/victor-photo.jpg",
+  "work_title": "A few things *I'm proud of*",
   "stats": [
     {
       "icon": "clock",
@@ -41,7 +45,7 @@
   ],
   "about": [
     "I'm Victor Dimgba, the designer behind Design by Dimgba. For more than eight years I've designed brands, visuals and digital products for businesses that want to look as good as they are.",
-    "Scroll the page to see the work, tap any piece to see it larger, and book a call when you're ready to start."
+    "Tap any piece to see it larger, and book a call when you're ready to start."
   ],
   "pricing_title": "One subscription, endless possibilities",
   "plans": [

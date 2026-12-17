@@ -24,7 +24,8 @@
     "category": "Packaging",
     "thumb": "work/neomac-plantain-flour-t.jpg",
     "w": 1600,
-    "h": 2000
+    "h": 2000,
+    "featured": true
   },
   {
     "src": "work/bluekite-tee.jpg",
@@ -42,7 +43,8 @@
     "category": "Logo & Branding",
     "thumb": "work/etf-cover-t.jpg",
     "w": 1600,
-    "h": 2000
+    "h": 2000,
+    "featured": true
   },
   {
     "src": "work/riz-food-africa-2.jpg",
@@ -79,7 +81,8 @@
     "category": "Logo & Branding",
     "thumb": "work/autohaus-logo-t.jpg",
     "w": 1600,
-    "h": 2000
+    "h": 2000,
+    "featured": true
   },
   {
     "src": "work/genius-14x10.jpg",
@@ -97,7 +100,8 @@
     "category": "Packaging",
     "thumb": "work/neomac-yam-poundo-t.jpg",
     "w": 1600,
-    "h": 2000
+    "h": 2000,
+    "featured": true
   },
   {
     "src": "work/ella-chuku-website.jpg",
@@ -133,7 +137,8 @@
     "category": "Logo & Branding",
     "thumb": "work/neomac-logo-t.jpg",
     "w": 1600,
-    "h": 2000
+    "h": 2000,
+    "featured": true
   },
   {
     "src": "work/abacha-village.jpg",
@@ -142,7 +147,8 @@
     "category": "Logo & Branding",
     "thumb": "work/abacha-village-t.jpg",
     "w": 1600,
-    "h": 2000
+    "h": 2000,
+    "featured": true
   },
   {
     "src": "work/autohaus-post-coffee.jpg",

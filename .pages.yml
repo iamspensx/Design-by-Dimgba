@@ -35,6 +35,9 @@ content:
         options:
           creatable: true
           values: [UI/UX, Packaging, Motion & Video, Logo & Branding, Print & Social]
+      - name: featured
+        label: Show on the home page (Selected work; the first six ticked show, and the first four images also go in the hero fan)
+        type: boolean
       - name: sound
         label: Video has sound (shows the sound button)
         type: boolean
@@ -78,8 +81,20 @@ content:
     type: file
     path: content/site.json
     fields:
+      - name: intro
+        label: Line under "Victor Dimgba" (main site, with pricing)
+        type: text
+      - name: intro_portfolio
+        label: Line under "Victor Dimgba" (portfolio version, for job applications)
+        type: text
+      - name: photo
+        label: Your photo (hero card and About)
+        type: image
+      - name: work_title
+        label: "Selected work heading. Put *stars* around words to show them in italic"
+        type: string
       - name: stats
-        label: Numbers under the name
+        label: Numbers in the About section
         type: object
         list: true
         fields:
@@ -96,7 +111,7 @@ content:
         type: string
         list: true
       - name: about
-        label: About (the ? button)
+        label: About text (first paragraph shows on the page, all of it in More about me)
         type: text
         list: true
       - name: tools
