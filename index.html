@@ -55,8 +55,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
 .h1{margin:0;font-weight:600;font-size:min(112px,8vw);line-height:.95;letter-spacing:-.045em}
 .intro{margin:22px auto 0;max-width:600px;font-size:17px;line-height:1.5;color:var(--grey);text-wrap:pretty}
 .cta{display:flex;gap:12px;justify-content:center;margin-top:34px;flex-wrap:wrap}
-.me{position:relative;width:min(440px,100%);margin:56px auto 0}
-.me .ph{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:40px;background:#e9e9e9;box-shadow:0 40px 80px rgb(0 0 0/.14)}
+.me{position:relative;width:min(560px,100%);margin:56px auto 0}
+.me .ph{display:block;width:100%;aspect-ratio:1500/1324;object-fit:contain;object-position:center bottom;border-radius:40px;background:radial-gradient(60% 50% at 50% 40%,#f7f7f7,#e6e6e6 70%,#dcdcdc);box-shadow:0 40px 80px rgb(0 0 0/.12)}
 .tag{position:absolute;display:flex;flex-direction:column;align-items:flex-start;gap:2px;pointer-events:none;animation:float 6s ease-in-out infinite;z-index:2}
 .tag svg{width:16px;height:16px}
 .tag b{margin-left:12px;padding:6px 13px;border-radius:99px;font-size:13px;font-weight:600;white-space:nowrap;box-shadow:0 8px 20px rgb(0 0 0/.1)}
@@ -148,7 +148,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
 
 /* about page */
 .ahero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;max-width:1200px;align-items:center;padding-top:40px}
-.ahero .ph{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:36px;display:block;background:#e9e9e9}
+.ahero .ph{width:100%;aspect-ratio:1500/1324;object-fit:contain;object-position:center bottom;border-radius:36px;display:block;background:radial-gradient(60% 50% at 50% 40%,#f7f7f7,#e6e6e6 70%,#dcdcdc)}
 .ahero .h1{font-size:clamp(44px,5vw,76px);text-align:left}
 .ahero p{font-size:16px;color:#4a4a4a;max-width:52ch}
 .nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}
@@ -265,7 +265,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
   .cta{gap:10px;margin-top:24px}
   .cta .btn{height:46px;padding:0 20px;font-size:14px}
   .cta .arr{display:none}
-  .me{width:min(320px,82%);margin-top:48px}
+  .me{width:min(340px,88%);margin-top:48px}
   .me .ph{border-radius:28px}
   .tag b{font-size:11px;padding:5px 10px;margin-left:8px}
   .tag svg{width:11px;height:11px}
@@ -340,7 +340,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
         <p class="intro" id="intro"></p>
         <div class="cta"><a class="btn dark" href="#work">See my work <span class="arr" aria-hidden="true">↗</span></a><a class="btn" href="about/" data-to="about">About me</a></div>
         <div class="me">
-          <img class="ph" id="heroPhoto" src="work/victor-photo.jpg" alt="Victor Dimgba">
+          <img class="ph" id="heroPhoto" src="work/victor-cutout.webp" alt="Victor Dimgba">
           <div class="tag t1" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 1.5 14 7l-5.2 1.6L6.6 14Z"/></svg><b>Branding</b></div>
           <div class="tag t4" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 1.5 14 7l-5.2 1.6L6.6 14Z"/></svg><b>UI/UX</b></div>
           <div class="tag t2" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 1.5 14 7l-5.2 1.6L6.6 14Z"/></svg><b>3D &amp; Motion</b></div>
@@ -378,7 +378,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
   <!-- ABOUT -->
   <main id="v-about" hidden>
     <section class="wrap ahero">
-      <img class="ph" id="aboutPhoto" src="work/victor-photo.jpg" alt="Victor Dimgba">
+      <img class="ph" id="aboutPhoto" src="work/victor-cutout.webp" alt="Victor Dimgba">
       <div>
         <p class="lab">About</p>
         <h1 class="h1">Hi, I'm <em>Victor</em></h1>
@@ -533,7 +533,7 @@ if (PORT) {
 }
 
 /* shared bits */
-const photo = SITE.photo || "work/victor-photo.jpg";
+const photo = SITE.photo || "work/victor-cutout.webp";
 const isVid = (s) => /\.mp4$/.test(s || "");
 const media = (src, alt, extra) => isVid(src) ? `<video src="${esc(src)}" autoplay muted loop playsinline preload="metadata"${extra || ""}></video>` : `<img src="${esc(src)}" alt="${esc(alt || "")}" loading="lazy" decoding="async">`;
 const kind = (it) => it.type || (isVid(it.src) ? "Video" : "Design");
