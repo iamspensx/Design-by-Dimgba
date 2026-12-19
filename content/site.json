@@ -1,7 +1,7 @@
 {
   "intro": "I'm a creative entrepreneur who builds brands, digital experiences and scalable creative systems. Design is one of my tools, not the entirety of my professional identity.",
   "intro_portfolio": "I design brands, packaging, 3D and motion for businesses that want to look as good as they are. Eight years in, still obsessed with the details.",
-  "photo": "work/victor-cutout.webp",
+  "photo": "work/fig/victor.webp",
   "work_title": "A few things *I'm proud of*",
   "stats": [
     {
@@ -103,9 +103,14 @@
   "tools": [
     "Photoshop",
     "Illustrator",
-    "Figma",
-    "After Effects",
+    "CorelDRAW",
     "Premiere Pro",
+    "After Effects",
+    "Figma",
+    "Framer",
+    "Claude",
+    "Gemini",
+    "ChatGPT",
     "Blender"
   ],
   "brands_title": "Brands I've *worked with*",
@@ -131,19 +136,23 @@
       "logo": "work/brand-figma.png"
     }
   ],
-  "steps_title": "Design the way it *should work.*",
+  "steps_title": "Design the way it should work",
   "steps": [
     {
-      "title": "Subscribe",
-      "text": "Pick the Base or VIP plan and book a quick call to get started."
+      "title": "Discovery",
+      "text": "Understanding your brand and goals."
     },
     {
-      "title": "Request",
-      "text": "Send whatever you need, from logos and flyers to 3D renders and motion."
+      "title": "Conceptualization",
+      "text": "Sketching ideas and building foundation."
     },
     {
-      "title": "Receive",
-      "text": "Get your designs in 48 to 72 hours, or from 12 hours on VIP."
+      "title": "Refinement",
+      "text": "Iterating for perfection."
+    },
+    {
+      "title": "Delivery",
+      "text": "Providing a complete scalable identity."
     }
   ],
   "benefits_label": "",
@@ -170,21 +179,23 @@
       "text": ""
     },
     {
-      "icon": "cube",
+      "icon": "file",
       "title": "Every format",
       "text": ""
     }
   ],
   "things_i_do": [
-    "Branding",
     "Logo design",
-    "Pitch decks",
-    "Web design",
-    "UI/UX design",
     "Mobile apps",
-    "Icons",
+    "Web design",
+    "Slide decks",
+    "Branding",
+    "UI/UX design",
+    "Social media",
     "Display ads",
-    "Flyers and campaign ads"
+    "Framer development",
+    "Icons",
+    "Motion graphics"
   ],
   "hobbies": [
     {

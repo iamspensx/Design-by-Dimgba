@@ -165,10 +165,10 @@ content:
           - { name: name, type: string }
           - { name: logo, label: Logo (PNG or JPG; a white or clear background works best), type: image }
       - name: steps_title
-        label: "How it works heading (pricing version only). Put *stars* around words to show them in italic"
+        label: "Process heading on the home page (Design the way it should work)"
         type: string
       - name: steps
-        label: How it works cards
+        label: Process cards (big word, title and short line)
         type: object
         list: true
         fields:
@@ -181,14 +181,14 @@ content:
         label: "Benefits heading. Put *stars* around words to show them in italic"
         type: string
       - name: benefits
-        label: Benefits slider
+        label: Why me tiles
         type: object
         list: true
         fields:
           - name: icon
             type: select
             options:
-              values: [chat, tag, bolt, star, cube, layers, check, pause, clock, heart]
+              values: [chat, tag, bolt, star, file, cube, layers, check, pause, clock, heart]
           - { name: title, type: string }
           - { name: text, type: text }
       - name: pricing_title
