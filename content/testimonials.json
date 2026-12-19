@@ -1,5 +1,50 @@
 [
   {
+    "quote": "Working with him has been a great experience. He understands what I want from the beginning and brings the ideas together beautifully. The attention to detail and overall delivery is always very impressive.",
+    "name": "Norah Ubani",
+    "role": "Founder/CEO, Noraxpebbles Events & Management"
+  },
+  {
+    "quote": "One thing that always gets me is how good his eye for designs are and he knows how to turn ideas into something meaningful. His approach to branding is thoughtful, and he always puts quality into the work.",
+    "name": "George Goodwill",
+    "role": "Co-Founder/CEO, Bluekite Consult"
+  },
+  {
+    "quote": "From ideation to execution, the workflow is very easy as he understands professional brand identity. He understands our products and creates designs that communicate what we stand for. I appreciate his creativity and commitment.",
+    "name": "Adanne Uche",
+    "role": "Founder/CEO, Ady's Agro Processing Limited"
+  },
+  {
+    "quote": "What I appreciated most was how you paid attention to the details of our brand. You understood the direction we wanted and translated it into a visual identity that feels consistent across our materials. Thank you.",
+    "name": "Rita Jabin",
+    "role": "Founder/CEO, Riz Herbal Farms"
+  },
+  {
+    "quote": "He brings fresh ideas to the table and is easy to collaborate with. He doesn't just focus on making things look good; he takes time to understand the message behind the brand.",
+    "name": "Napa Onwusa",
+    "role": "Founder, B2B Partners"
+  },
+  {
+    "quote": "Victor approaches work with professionalism and a clear understanding of the brief. His creativity and ability to interpret ideas visually has made the entire process worthwhile.",
+    "name": "Ella Chuku",
+    "role": "Manager, National Theatre Lagos, Nigeria"
+  },
+  {
+    "quote": "I wanted designs that would give my brand its own personality, and Victor understood that. The process was smooth, communication was straightforward, and I was pleased with the creative direction.",
+    "name": "Onu Cynthia Adannaya",
+    "role": "Founder, Sips by Cee Restaurant"
+  },
+  {
+    "quote": "He is someone who takes his work seriously. He listens, makes useful suggestions, and delivers with good attention to detail. Working with him made the creative process much easier.",
+    "name": "Angel Isaac",
+    "role": "COO, Noraxpebbles Events & Management"
+  },
+  {
+    "quote": "Victor brought a fresh perspective to our brand. I liked that he was intentional about the design choices and didn't just settle for the obvious. The result was a direction we could confidently work with.",
+    "name": "Jude-be-You",
+    "role": "Founder, Healthy Options"
+  },
+  {
     "quote": "",
     "name": "Neomac Farms",
     "role": "Brand identity and packaging",
@@ -25,12 +70,6 @@
   },
   {
     "quote": "",
-    "name": "Riz Herbal",
-    "role": "Website and Food Africa stall posters",
-    "photo": "work/riz-food-africa-1-t.jpg"
-  },
-  {
-    "quote": "",
     "name": "Peechit",
     "role": "Brand identity and website",
     "photo": "work/peechit-brand-t.jpg"
@@ -40,12 +79,6 @@
     "name": "Creative Corner Summit 2.0",
     "role": "Event identity and social campaign",
     "photo": "work/ccs-poster-tv-t.jpg"
-  },
-  {
-    "quote": "",
-    "name": "Ella Chuku",
-    "role": "Website and Instagram design",
-    "photo": "work/ella-chuku-website-t.jpg"
   },
   {
     "quote": "",
@@ -88,29 +121,5 @@
     "name": "Aba Express Connect",
     "role": "Brand identity",
     "photo": "work/aec-identity-t.jpg"
-  },
-  {
-    "quote": "Victor took our scattered ideas and turned them into a brand that finally feels like us. Every file came back clean, on time and ready to use.",
-    "name": "Founder",
-    "role": "Fintech startup",
-    "sample": true
-  },
-  {
-    "quote": "He reads a brief properly. We got the pitch deck we needed on the first round, and investors kept mentioning how clear it looked.",
-    "name": "CEO",
-    "role": "Agritech company",
-    "sample": true
-  },
-  {
-    "quote": "Fast, calm and very easy to work with. Our packaging stands out on the shelf and customers notice it.",
-    "name": "Brand manager",
-    "role": "Food and drinks brand",
-    "sample": true
-  },
-  {
-    "quote": "From the logo to the website, everything finally looks like one brand. I would hire him again without thinking twice.",
-    "name": "Creative director",
-    "role": "Events company",
-    "sample": true
   }
 ]
