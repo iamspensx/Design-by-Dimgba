@@ -88,5 +88,29 @@
     "name": "Aba Express Connect",
     "role": "Brand identity",
     "photo": "work/aec-identity-t.jpg"
+  },
+  {
+    "quote": "Victor took our scattered ideas and turned them into a brand that finally feels like us. Every file came back clean, on time and ready to use.",
+    "name": "Founder",
+    "role": "Fintech startup",
+    "sample": true
+  },
+  {
+    "quote": "He reads a brief properly. We got the pitch deck we needed on the first round, and investors kept mentioning how clear it looked.",
+    "name": "CEO",
+    "role": "Agritech company",
+    "sample": true
+  },
+  {
+    "quote": "Fast, calm and very easy to work with. Our packaging stands out on the shelf and customers notice it.",
+    "name": "Brand manager",
+    "role": "Food and drinks brand",
+    "sample": true
+  },
+  {
+    "quote": "From the logo to the website, everything finally looks like one brand. I would hire him again without thinking twice.",
+    "name": "Creative director",
+    "role": "Events company",
+    "sample": true
   }
 ]

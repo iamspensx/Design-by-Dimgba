@@ -110,6 +110,9 @@ content:
       - name: photo
         label: "Photo or logo (for a client card, an image of the work)"
         type: image
+      - name: sample
+        label: "Sample review (shows a small Sample review tag). Untick once this is a real client's words"
+        type: boolean
 
   - name: site
     label: Site text, prices and contacts
