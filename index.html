@@ -15,7 +15,7 @@
    One file, four views: home, work (projects/), about (about/) and a case study (case/?s=slug).
    Sizes on desktop are the Figma sizes in px. The hero is laid out on a 1440 stage that shrinks to fit laptops.
    White page, near-black ink, one green accent (#00C828). Font: Montserrat. */
-:root{color-scheme:light;--lime:#00c828;--ink:#141414;--grey:#6b6b6b;--line:#e4e4e4;--soft:#efefef}
+:root{--hg:80px;color-scheme:light;--lime:#00c828;--ink:#141414;--grey:#6b6b6b;--line:#e4e4e4;--soft:#efefef}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
@@ -78,11 +78,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
 .pl{flex:none;height:42px;padding:0 16px;border-radius:99px;border:1.5px solid var(--ink);display:flex;align-items:center;font:700 14px/1 Montserrat,system-ui,sans-serif;white-space:nowrap}
 .pl img{height:24px;width:auto;display:block;filter:grayscale(1) contrast(1.15);mix-blend-mode:multiply}
 .strip{margin:152px auto 0;width:min(1232px,100%)}
-.svc{margin-top:43.7px}
+.svc{margin-top:var(--hg)}
 
 /* process cards */
 .steps-s{margin-top:130px}
-.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:23.7px}
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:var(--hg)}
 .st{position:relative;height:358px;border-radius:32px;overflow:hidden;background:linear-gradient(140deg,#595959 0%,#434343 45%,#2e2e2e 100%);color:#d9d9d9}
 .st .big{position:absolute;left:134px;top:25px;margin:0;font:700 120px/120px Montserrat,system-ui,sans-serif;letter-spacing:-.053em;white-space:nowrap;color:transparent;background:linear-gradient(90deg,#6d6d6d 0%,#4a4a4a 45%,#151515 92%);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(-1px -1px 0 rgb(255 255 255/.12));user-select:none}
 .st .pn{position:absolute;left:16px;right:16px;top:192px;bottom:20px}
@@ -96,7 +96,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
 
 /* selected works: frameless cards, two a row */
 .sel{margin-top:130px}
-.cgrid{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 40px;width:min(1208px,calc(100% - 32px));margin:23.7px auto 0}
+.cgrid{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 40px;width:min(1208px,calc(100% - 32px));margin:var(--hg) auto 0}
 .cc{display:block;text-decoration:none;color:var(--ink)}
 .cc .cv{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:584/360;background:#eaeaea}
 .cc .cv img,.cc .cv video{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .6s ease}
@@ -114,7 +114,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
 /* testimonials */
 .tst{position:relative;margin-top:110px}
 .tst .gh{position:absolute;left:50%;top:41.1px;translate:-50% 0;margin:0;font:400 144px/144px "Bruno Ace",Montserrat,system-ui,sans-serif;letter-spacing:-.12em;padding-left:.12em;color:#e3e3e3;white-space:nowrap;text-transform:uppercase;pointer-events:none;user-select:none}
-.tmarq{position:relative;margin:75px auto 0;width:min(1240px,100%)}
+.tmarq{position:relative;margin:var(--hg) auto 0;width:min(1240px,100%)}
 .tcards{display:flex;gap:40px;width:max-content;padding:0 20px;animation:roll var(--dur,60s) linear infinite}
 .tmarq:hover .tcards{animation-play-state:paused}
 .tc{flex:none;width:350px;min-height:260px;border-radius:20px;border:1px solid #e2e2e2;background:linear-gradient(180deg,rgb(236 236 236/.9) 0%,rgb(255 255 255/.92) 48%);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);padding:33px 40px 26px;text-align:center;display:flex;flex-direction:column}
@@ -129,7 +129,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
 
 /* why me tiles, also used for numbers and tools on About */
 .why{margin-top:110px}
-.tiles{display:flex;flex-wrap:wrap;justify-content:center;gap:40px;margin-top:23.7px}
+.tiles{display:flex;flex-wrap:wrap;justify-content:center;gap:40px;margin-top:var(--hg)}
 .tl{position:relative;flex:none;width:200px;height:200px;border-radius:20px;border:1px solid #dedede;background:#fff;transition:background .35s ease,border-color .35s ease,color .35s ease}
 .tl .ic{position:absolute;left:50%;top:55px;translate:-50% 0;width:56px;height:56px;display:grid;place-items:center}
 .tl .ic svg{width:56px;height:56px;display:block}
@@ -172,7 +172,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
 
 /* work page */
 .whead{margin-top:56px;text-align:center}
-.whead p{margin:12px auto 0;max-width:520px;color:var(--grey);font:500 16px/22px Montserrat,system-ui,sans-serif}
+.whead p{margin:18px auto 0;max-width:520px;color:var(--grey);font:500 16px/22px Montserrat,system-ui,sans-serif}
 .filt{position:sticky;top:0;z-index:20;display:flex;gap:12px;justify-content:center;overflow-x:auto;scrollbar-width:none;padding:28px 16px 16px;background:linear-gradient(#fff 80%,rgb(255 255 255/0))}
 .filt::-webkit-scrollbar{display:none}
 .filt:empty{display:none}
@@ -180,7 +180,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
 .filt button small{font-size:11px;font-weight:600;color:var(--grey)}
 .filt button[aria-pressed=true]{background:var(--ink);color:#fff}
 .filt button[aria-pressed=true] small{color:var(--lime)}
-#v-work .cgrid{margin-top:12px}
+#v-work .cgrid{margin-top:var(--hg)}
+#v-work .filt:not(:empty){margin-top:calc(var(--hg) - 28px)}
+#v-work .filt:not(:empty)+.cgrid{margin-top:24px}
 
 /* about page */
 .ab{position:relative;width:min(1280px,calc(100% - 32px));margin:40px auto 0;display:grid;grid-template-columns:minmax(0,1fr) 560px;gap:40px;align-items:end}
@@ -193,7 +195,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
 .abp .ghost{left:50%;translate:-50% 0;top:190px;font-size:132px;line-height:132px;padding-left:.3em;background-image:linear-gradient(90deg,#e4e4e4,#ececec 70%,#f4f4f4)}
 .abp img{position:absolute;left:50%;top:0;translate:-50% 0;width:560px;height:auto;-webkit-mask:linear-gradient(#000 47%,transparent 73%);mask:linear-gradient(#000 47%,transparent 73%)}
 .asec{margin-top:110px}
-.qcard{margin:23.7px auto 0;max-width:720px;min-height:0;padding:40px 56px 34px}
+.qcard{margin:var(--hg) auto 0;max-width:720px;min-height:0;padding:40px 56px 34px}
 .qcard q{font-size:18px;line-height:26px}
 
 /* case study */
@@ -350,7 +352,7 @@ html:not(.entered) .hero .tag{opacity:0;scale:.5}
 .rv{opacity:0;transform:translateY(36px);transition:opacity .8s ease var(--d,0s),transform 1s cubic-bezier(.2,.8,.2,1) var(--d,0s)}
 .rv.shown{opacity:1;transform:none}
 .tl.rv{transition:opacity .8s ease var(--d,0s),transform 1s cubic-bezier(.2,.8,.2,1) var(--d,0s),background .35s ease,border-color .35s ease,color .35s ease}
-.hd.rv{transform:translateY(22px)}
+.hd.rv:not(.shown){transform:translateY(22px)}
 .st .big{transition:opacity 1.2s ease calc(var(--d,0s) + .2s),transform 1.4s cubic-bezier(.2,.8,.2,1) calc(var(--d,0s) + .2s)}
 .st.rv:not(.shown) .big{opacity:0;transform:translateX(70px)}
 .st .pn{transition:opacity .8s ease calc(var(--d,0s) + .35s),transform 1s cubic-bezier(.2,.8,.2,1) calc(var(--d,0s) + .35s)}
@@ -398,7 +400,6 @@ html:not(.entered) .hero .tag{opacity:0;scale:.5}
   .tcards{gap:16px}
   .tc{width:300px;padding:28px 28px 24px}
   .tst .gh{font-size:13vw;line-height:1;top:44px}
-  .tmarq{margin-top:56px}
   .tiles{gap:16px}
   .ftop{height:auto;grid-template-columns:1fr 1fr;padding:36px 28px 32px;gap:28px 16px;background-size:auto 100%}
   .fl{grid-column:1/-1;padding-top:0}
@@ -420,6 +421,7 @@ html:not(.entered) .hero .tag{opacity:0;scale:.5}
   .cols{grid-template-columns:repeat(2,minmax(0,1fr))}.cols .pills{grid-column:1/-1;min-height:240px}
 }
 @media(max-width:760px){
+  :root{--hg:56px}
   .nav{display:none}
   .top .btn{height:40px;font-size:14px;padding:0 16px}
   .logo img{height:40px}
@@ -645,7 +647,7 @@ const RV = ".hd, .steps > *, .strip, .svc, .cgrid > *, .more, .tmarq, .tiles > *
 let io = null;
 const reveal = (root) => {
   if (!("IntersectionObserver" in window)) return;
-  io = io || new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("shown"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px", threshold: .08 });
+  io = io || new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("shown"); } else if (e.boundingClientRect.top > 0) e.target.classList.remove("shown"); }), { rootMargin: "0px 0px -8% 0px", threshold: .08 });
   root.querySelectorAll(RV).forEach(el => {
     if (el.closest(".hero") || el.classList.contains("shown")) return;
     const sib = el.parentElement ? [...el.parentElement.children].filter(x => x.matches(RV)) : [];
