@@ -75,6 +75,7 @@ content:
       - { name: year, type: string }
       - { name: services, type: string, list: true }
       - { name: summary, type: text }
+      - { name: page, label: "Case study page (work/cases/<slug>/index.html, uploaded with its assets folder; shown exactly as designed)", type: string }
       - { name: cover, label: Cover image (top of the case study), type: image }
       - { name: thumb, label: Card image (4:3 works best), type: image }
       - name: sections

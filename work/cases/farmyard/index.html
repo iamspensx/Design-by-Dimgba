@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farmyard case study</title>
+<meta name="claude:search" content="A Behance-style brand identity case study for Farmyard, a Nigerian livestock and agricultural produce brand. Deep green, lime and yellow bands of rounded tiles with the sprouting-leaf logo, quarter-circle pattern, colour and Montserrat type motion pieces, kinetic text, a flat animated farm scene, poultry farm video, stationery, apparel, packaging, signage, billboard, delivery van and social posts.">
+<style>
+@font-face{font-family:Montserrat;src:url(assets/fonts/montserrat.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--dp:#014E21;--gr:#038939;--li:#80C603;--ye:#FFD103;--sp:#EAF5D6;--ink:#3F3F3F;--dp2:#06401D;--mut:#8DBF7A;--r:32px;--g:20px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--dp);color:#fff;font:500 17px/1.6 Montserrat,system-ui,sans-serif;letter-spacing:-.01em;overflow-x:clip}
+img,video{max-width:100%;display:block}
+h1,h2,h3{font-family:Montserrat,sans-serif;font-weight:800;line-height:1.04;margin:0;letter-spacing:-.025em}
+h2{font-size:clamp(34px,4.4vw,62px)}
+h3{font-size:24px;letter-spacing:-.02em}
+h2 span{color:var(--mut)}
+p{margin:0 0 1em;max-width:58ch;color:#CFE3C6}
+.band{padding:clamp(44px,6.4vw,96px) max(3vw,14px)}
+.dk{background:var(--dp)}
+.lt{background:var(--sp);color:var(--dp)}
+.lt p{color:#3E6A47}.lt h2 span{color:#7FAE6E}
+.wh{background:#fff;color:var(--dp)}.wh p{color:#3E6A47}.wh h2 span{color:#7FAE6E}
+.lib{background:var(--li);color:var(--dp)}.lib p{color:#1F4A12}.lib h2 span{color:#2F6B12}
+.in{max-width:1400px;margin:0 auto;display:grid;gap:var(--g)}
+.mod{display:grid;gap:var(--g)}
+.tile{border-radius:var(--r);background:var(--dp2);position:relative;overflow:hidden;padding:clamp(28px,4.2vw,60px)}
+.lt .tile,.wh .tile{background:#fff}
+.wh .tile{background:var(--sp)}
+.tile.n{padding:0}
+.tile.n>img,.tile.n>video{width:100%;height:100%;object-fit:cover}
+.col{display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.T-dp{background:var(--dp)!important;color:#fff}.T-dp p{color:#CFE3C6}.T-dp h2 span{color:var(--mut)}
+.T-gr{background:var(--gr)!important;color:#fff}.T-gr p{color:#DDF2D2}.T-gr h2 span{color:#B9E39A}
+.T-li{background:var(--li)!important;color:var(--dp)}.T-li p{color:#1F4A12}.T-li h2 span{color:#2F6B12}
+.T-ye{background:var(--ye)!important;color:var(--dp)}.T-ye p{color:#4A4210}
+.T-wh{background:#fff!important;color:var(--dp)}.T-wh p{color:#3E6A47}
+.T-sp{background:var(--sp)!important;color:var(--dp)}.T-sp p{color:#3E6A47}
+.pill{display:inline-block;font-size:13px;font-weight:500;padding:7px 15px;border-radius:999px;background:#ffffff14;border:1px solid #ffffff2e;color:#fff;white-space:nowrap;letter-spacing:0}
+.lt .pill,.wh .pill,.lib .pill,.T-wh .pill,.T-sp .pill,.T-li .pill,.T-ye .pill{background:#014E210a;border-color:#014E2126;color:var(--dp)}
+.T-dp .pill,.T-gr .pill{background:#ffffff1c!important;border-color:#ffffff40!important;color:#fff!important}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.cap{position:absolute;left:22px;bottom:22px;z-index:3}
+.cap .pill{background:#014E21c4!important;border-color:#ffffff30!important;color:#fff!important;backdrop-filter:blur(6px)}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.75;margin-bottom:18px}
+.play{position:absolute;right:22px;top:22px;z-index:3;width:44px;height:44px;border-radius:50%;background:#ffffffdd;display:flex;align-items:center;justify-content:center}
+.play:after{content:"";border-left:13px solid var(--dp);border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:4px}
+.behance .play{display:none}
+
+/* cover */
+.cover{background:var(--dp);padding:0;position:relative;overflow:hidden;min-height:min(940px,100vw)}
+.cover .word{position:absolute;left:-1vw;bottom:-5vw;font:800 25vw/0.8 Montserrat;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:2px #80C60340;white-space:nowrap;pointer-events:none}
+.cover .wrap{position:relative;max-width:1400px;margin:0 auto;padding:clamp(40px,5vw,72px) max(3vw,14px);display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center;min-height:inherit}
+.cover .lock{width:min(300px,60%);margin-bottom:40px}
+.cover h1{font-size:clamp(38px,4.8vw,72px)}
+.cover h1 b{color:var(--li);font-weight:800}
+.screen{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 50px 100px #00140899;border:10px solid #ffffff;transform:rotate(2deg)}
+.screen video,.screen img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.chip{position:absolute;z-index:3;border-radius:22px;background:#fff;color:var(--dp);padding:14px 18px;font:700 15px/1.25 Montserrat;box-shadow:0 20px 40px #00140855;display:flex;gap:12px;align-items:center;letter-spacing:-.01em}
+.chip i{width:30px;height:30px;border-radius:50%;flex:none}
+.stamp{width:150px;height:150px;border-radius:50%;background:var(--ye);color:var(--dp);font:800 19px/1.08 Montserrat;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-12deg);letter-spacing:.01em;box-shadow:0 20px 40px #00140855}
+
+/* logo */
+.logo-stage{display:flex;align-items:center;justify-content:center;min-height:580px}
+.logo-stage img{width:min(380px,58%)}
+.grid-bg{background-image:linear-gradient(#014E210d 1px,transparent 1px),linear-gradient(90deg,#014E210d 1px,transparent 1px);background-size:40px 40px}
+.note{position:absolute;font:500 14px/1.3 Montserrat;color:#3E6A47;display:flex;gap:10px;align-items:center;max-width:220px}
+.note:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--li);flex:none}
+.tile.var{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:14%}
+.tile.var>img{width:64%!important;height:auto!important;max-height:100%;object-fit:contain!important}
+.tile.var{aspect-ratio:4/3;padding:9%}
+.behance .noB{display:none}
+.pat{background:url(assets/img/pattern-a.svg) center/cover}
+.pat-b{background:url(assets/img/pattern-b.svg) center/cover}
+.pat-c{background:url(assets/img/pattern-c.svg) center/cover}
+
+/* colour */
+.sw{border-radius:var(--r);padding:28px;display:flex;flex-direction:column;justify-content:space-between;min-height:320px}
+.sw b{font:800 26px/1.05 Montserrat;letter-spacing:-.025em;display:block}
+.hex{display:inline-block;font-size:13px;padding:6px 12px;border-radius:999px;background:#ffffff26;border:1px solid #ffffff40;margin-top:10px}
+.sw.l .hex{background:#014E210d;border-color:#014E2120}
+.bar{display:flex;gap:8px;height:22px}.bar i{border-radius:11px}
+
+/* type */
+.spec{font-weight:800;font-size:clamp(100px,14vw,220px);line-height:.85;letter-spacing:-.05em}
+.glyphs{font:600 clamp(24px,2.5vw,38px)/1.3 Montserrat;letter-spacing:.01em;word-break:break-all}
+.wrow{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #014E2120;padding:12px 0;font-size:28px;letter-spacing:-.02em}
+.wrow small{font-size:13px;font-weight:600;color:var(--gr)}
+
+/* rows */
+.row{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px dashed #ffffff35;padding:14px 0}
+.row b{font:800 22px Montserrat;letter-spacing:-.02em}
+.T-li .row,.T-ye .row,.lt .row,.T-wh .row{border-color:#014E2130}
+
+/* outro */
+.outro{text-align:center;padding:clamp(70px,10vw,160px) 20px calc(clamp(70px,10vw,160px) + 90px);position:relative;overflow:hidden}
+.outro img{width:min(320px,60%);margin:0 auto 40px}
+.outro h2{color:#fff}
+
+@media (max-width:900px){
+ .cover .wrap{grid-template-columns:1fr}
+ .mod{grid-template-columns:1fr!important}
+ .mod>*{grid-column:auto!important;grid-row:auto!important}
+ .note{display:none}
+ .chip{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- 01 COVER -->
+<section class="cover band" id="s01">
+  <div class="word">Farmyard</div>
+  <div class="wrap">
+    <div>
+      <img class="lock" src="assets/img/lockup-white.svg" alt="Farmyard logo">
+      <div class="pills" style="margin-bottom:26px"><span class="pill">Brand identity</span><span class="pill">Motion</span><span class="pill">Packaging</span><span class="pill">Signage</span><span class="pill">Nigeria</span></div>
+      <h1>Quality produce, <b>raised right</b> and brought from the farm to your table.</h1>
+    </div>
+    <div style="position:relative">
+      <div class="screen"><video src="assets/vid/kinetic-title.mp4" poster="assets/img/poster-kinetic-title.jpg" autoplay muted loop playsinline></video></div>
+      <div class="chip" style="left:-5%;top:-6%"><i style="background:var(--li)"></i>Poultry &amp; eggs</div>
+      <div class="chip" style="right:-3%;top:40%"><i style="background:var(--gr)"></i>Ram, goat &amp; antelope</div>
+      <div class="chip" style="left:4%;bottom:-8%"><i style="background:var(--ye)"></i>Catfish, snail &amp; plantain flour</div>
+      <div class="stamp" style="position:absolute;right:2%;bottom:-14%">FARM<br>TO<br>TABLE</div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 OVERVIEW -->
+<section class="band lt" id="s02">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1.25fr 1fr">
+      <div class="tile col">
+        <div>
+          <div class="eyebrow">Overview</div>
+          <h2>A farm brand <span>that looks as fresh as what it sells.</span></h2>
+        </div>
+        <div>
+          <p>Farmyard raises and supplies livestock and agricultural produce across Nigeria: poultry and eggs, ram, goat and antelope, catfish, snail, turkey, grasshopper and plantain flour.</p>
+          <p style="margin:0">The identity needed to feel clean, modern and trustworthy, the opposite of a muddy market stall, while staying warm and rooted in the land. It had to work on a polo shirt, a feed sack and a billboard, and come alive in motion for social.</p>
+        </div>
+      </div>
+      <div class="tile n" style="min-height:560px"><video src="assets/vid/poultry.mp4" poster="assets/img/poster-poultry.jpg" autoplay muted loop playsinline style="object-position:0% 50%"></video><div class="cap" style="top:22px;bottom:auto;right:22px;left:auto"><span class="pill">Poultry house film</span></div></div>
+    </div>
+    <div class="mod" style="grid-template-columns:repeat(4,1fr)">
+      <div class="tile T-dp"><div class="eyebrow">Sector</div><h3>Agriculture &amp; livestock</h3></div>
+      <div class="tile T-li"><div class="eyebrow">Based in</div><h3>Nigeria</h3></div>
+      <div class="tile"><div class="eyebrow" style="color:var(--gr)">Produce</div><h3>Poultry, livestock, fish &amp; flour</h3></div>
+      <div class="tile T-gr"><div class="eyebrow">Scope</div><h3>Logo, system, motion, applications</h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 LOGO -->
+<section class="band wh" id="s03">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1.1fr;align-items:end">
+      <h2>A seedling <span>rising over the horizon.</span></h2>
+      <p>Two leaves open from a single stem to form a Y, for yard and for yield. The lime circle is the sun, cut flat at the bottom by the curve of a field. The wordmark is set in soft, rounded letters with a single-storey a and a looping y that echo the leaves.</p>
+    </div>
+    <div class="tile grid-bg logo-stage" style="position:relative;background-color:var(--sp)">
+      <img src="assets/img/lockup-dark.svg" alt="Farmyard primary logo">
+      <div class="note" style="left:7%;top:16%">Two leaves form a Y: yard and yield</div>
+      <div class="note" style="right:7%;top:14%">Lime circle as the morning sun</div>
+      <div class="note" style="left:7%;bottom:16%">Flat arc: the horizon of a field</div>
+      <div class="note" style="right:7%;bottom:14%">Rounded letters with a looping y</div>
+    </div>
+    <div class="mod" style="grid-template-columns:repeat(3,1fr)">
+      <div class="tile n var T-dp"><img src="assets/img/lockup-white.svg" alt="White lockup on deep green"></div>
+      <div class="tile n var T-li"><img src="assets/img/lockup-mono-deep.svg" alt="Deep green mono lockup on lime"></div>
+      <div class="tile n var T-wh" style="box-shadow:inset 0 0 0 1px #014E2115"><img src="assets/img/lockup-dark.svg" alt="Full colour lockup on white"></div>
+      <div class="tile n var T-gr"><img src="assets/img/lockup-mono-white.svg" alt="White mono lockup on green"></div>
+      <div class="tile n var T-ye"><img src="assets/img/lockup-mono-deep.svg" alt="Deep green mono lockup on yellow"></div>
+      <div class="tile n var T-sp"><img src="assets/img/mark.svg" alt="The mark on its own"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 LOGO MOTION -->
+<section class="band dk" id="s04">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <h2>The logo, <span>grown in motion.</span></h2>
+      <p style="justify-self:end">The pattern bursts in and folds into the sun, the stem pushes up through the field, then each letter of the wordmark springs up on its own beat and the tagline settles underneath.</p>
+    </div>
+    <div class="tile n" style="aspect-ratio:16/9"><video src="assets/vid/kinetic-title.mp4" poster="assets/img/poster-kinetic-title.jpg" autoplay muted loop playsinline></video><div class="cap"><span class="pill">Kinetic title · 8s</span></div></div>
+  </div>
+</section>
+
+<!-- 05 PATTERN -->
+<section class="band lib" id="s05">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1.5fr">
+      <div class="tile T-dp col" style="min-height:540px">
+        <div>
+          <div class="eyebrow">Pattern</div>
+          <h2>Fields, <span>seen from above.</span></h2>
+        </div>
+        <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:20px">
+          <p style="margin:0">Quarter circles in the brand greens, white and a flash of yellow, like a patchwork of plots and leaves. It tiles across flags, ID cards, signage and packaging.</p>
+          <img src="assets/img/mark.svg" alt="" style="width:120px;flex:none">
+        </div>
+      </div>
+      <div class="tile n pat" style="min-height:540px"></div>
+    </div>
+    <div class="mod" style="grid-template-columns:1fr 1fr 1fr">
+      <div class="tile n" style="aspect-ratio:1"><img src="assets/img/pennant.jpg" alt="Hanging pennant with the mark and pattern"><div class="cap"><span class="pill">Pennant</span></div></div>
+      <div class="tile n pat-b" style="aspect-ratio:1"></div>
+      <div class="tile n" style="aspect-ratio:1"><img src="assets/img/feather-flag.jpg" alt="Feather flag with the pattern and logo" style="object-position:50% 50%"><div class="cap"><span class="pill">Feather flag</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 COLOUR -->
+<section class="band dk" id="s06">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <h2>Rooted in the pasture, <span>ripened by the sun.</span></h2>
+      <p style="justify-self:end">Deep Pasture grounds the brand, Farmyard Green and Fresh Lime carry the growth, Harvest Yellow is the one sharp accent and Sprout keeps light layouts soft.</p>
+    </div>
+    <div class="mod" style="grid-template-columns:1.6fr 1.2fr 1.1fr 1fr 1fr">
+      <div class="sw" style="background:#0A3A1C;box-shadow:inset 0 0 0 2px #ffffff18;min-height:420px"><span class="eyebrow" style="margin:0">Primary</span><div><b>Deep Pasture</b><span class="hex">#014E21</span></div></div>
+      <div class="sw" style="background:var(--gr)"><span class="eyebrow" style="margin:0">Primary</span><div><b>Farmyard Green</b><span class="hex">#038939</span></div></div>
+      <div class="sw l" style="background:var(--li);color:var(--dp)"><span class="eyebrow" style="margin:0">Primary</span><div><b>Fresh Lime</b><span class="hex">#80C603</span></div></div>
+      <div class="sw l" style="background:var(--ye);color:var(--dp)"><span class="eyebrow" style="margin:0">Accent</span><div><b>Harvest Yellow</b><span class="hex">#FFD103</span></div></div>
+      <div class="sw l" style="background:var(--sp);color:var(--dp)"><span class="eyebrow" style="margin:0">Base</span><div><b>Sprout</b><span class="hex">#EAF5D6</span></div></div>
+    </div>
+    <div class="tile n" style="aspect-ratio:16/9"><video src="assets/vid/palette.mp4" poster="assets/img/poster-palette.jpg" autoplay muted loop playsinline></video><div class="cap"><span class="pill">Palette motion · 10s</span></div></div>
+  </div>
+</section>
+
+<!-- 07 TYPE -->
+<section class="band lt" id="s07">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1.35fr 1fr">
+      <div class="tile T-dp col" style="min-height:560px">
+        <div class="eyebrow">Typeface · Montserrat</div>
+        <div class="spec">Aa<span style="color:var(--li)">Gg</span></div>
+        <div class="glyphs" style="color:var(--mut)">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789 ₦&amp;?!</div>
+      </div>
+      <div class="tile col">
+        <div>
+          <div class="eyebrow" style="color:var(--gr)">Weights in use</div>
+          <div class="wrow" style="font-weight:400">Regular <small>400</small></div>
+          <div class="wrow" style="font-weight:500">Medium <small>500</small></div>
+          <div class="wrow" style="font-weight:600">SemiBold <small>600</small></div>
+          <div class="wrow" style="font-weight:700">Bold <small>700</small></div>
+          <div class="wrow" style="font-weight:800;border:0">ExtraBold <small>800</small></div>
+        </div>
+        <p style="margin:0">Montserrat's wide geometric shapes stay readable on a flag in the wind or a sack across a store room. ExtraBold with tight tracking for headlines, Medium for everything else.</p>
+      </div>
+    </div>
+    <div class="tile n" style="aspect-ratio:16/9"><video src="assets/vid/typography.mp4" poster="assets/img/poster-typography.jpg" autoplay muted loop playsinline></video><div class="cap"><span class="pill">Typography motion · 11s</span></div></div>
+  </div>
+</section>
+
+<!-- 08 KINETIC TEXT -->
+<section class="band dk" id="s08">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1.6fr 1fr">
+      <div class="tile n" style="aspect-ratio:16/9;box-shadow:inset 0 0 0 2px #ffffff22"><video src="assets/vid/products.mp4" poster="assets/img/poster-products.jpg" autoplay muted loop playsinline></video><div class="cap"><span class="pill">Kinetic text · 9s</span></div></div>
+      <div class="tile T-li col">
+        <div>
+          <div class="eyebrow">Everything on the farm</div>
+          <h2>Available <span>in the Farmyard.</span></h2>
+        </div>
+        <div>
+          <div class="row"><b>Poultry</b><span>Broilers, layers, eggs</span></div>
+          <div class="row"><b>Livestock</b><span>Ram, goat, antelope</span></div>
+          <div class="row"><b>Aquatic</b><span>Catfish, snail</span></div>
+          <div class="row" style="border:0"><b>Processed</b><span>Plantain flour</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 09 FARM SCENE -->
+<section class="band lib" id="s09">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <h2>A flat farm <span>that never sleeps.</span></h2>
+      <p style="justify-self:end">An illustrated loop for screens and social: hens pecking, chicks trailing their mother, eggs dropping into a branded tray and the delivery van heading out past the windmill.</p>
+    </div>
+    <div class="tile n" style="aspect-ratio:16/9"><video src="assets/vid/farm-scene.mp4" poster="assets/img/poster-farm-scene.jpg" autoplay muted loop playsinline></video><div class="cap"><span class="pill">Flat farm loop · 12s</span></div></div>
+  </div>
+</section>
+
+<!-- 10 STATIONERY & TEAM -->
+<section class="band wh" id="s10">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1.1fr;align-items:end">
+      <h2>Worn and carried <span>by the team.</span></h2>
+      <p>Business cards and staff passes carry the pattern; polos and caps keep it simple with the lockup on deep green and white.</p>
+    </div>
+    <div class="mod" style="grid-template-columns:1.3fr 1fr">
+      <div class="tile n" style="min-height:560px"><img src="assets/img/cards.jpg" alt="Farmyard business cards"><div class="cap"><span class="pill">Business cards</span></div></div>
+      <div class="tile n" style="min-height:560px"><img src="assets/img/id-card.jpg" alt="Staff ID card on a lanyard"><div class="cap"><span class="pill">Staff pass</span></div></div>
+    </div>
+    <div class="mod" style="grid-template-columns:1fr 1.3fr">
+      <div class="tile n" style="min-height:520px"><img src="assets/img/cap.jpg" alt="White and green cap with logo"><div class="cap"><span class="pill">Cap</span></div></div>
+      <div class="tile n" style="min-height:520px"><img src="assets/img/polo.jpg" alt="Green polo shirt with lime collar and logo"><div class="cap"><span class="pill">Polo shirt</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 PACKAGING -->
+<section class="band dk" id="s11">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <h2>Packed on the farm, <span>recognised in the kitchen.</span></h2>
+      <p style="justify-self:end">Shipping boxes, egg cartons and feed sacks all lead with the mark and one clear line, so the brand travels with every order.</p>
+    </div>
+    <div class="tile n" style="aspect-ratio:6/5"><img src="assets/img/box.jpg" alt="Farmyard shipping box on green and lime"><div class="cap"><span class="pill">Shipping box</span></div></div>
+    <div class="mod" style="grid-template-columns:1fr 1fr">
+      <div class="tile n" style="aspect-ratio:4/3"><img src="assets/img/m-carton.jpg" alt="Green pulp egg carton with white Farmyard logo"><div class="cap"><span class="pill">Egg carton</span></div></div>
+      <div class="tile n" style="aspect-ratio:4/3"><img src="assets/img/m-sack.jpg" alt="Woven feed sack printed with Farmyard layer feed"><div class="cap"><span class="pill">Layer feed sack</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 ON THE FARM -->
+<section class="band lt" id="s12">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1.1fr;align-items:end">
+      <h2>On site, <span>from the gate to the coop.</span></h2>
+      <p>Signage welcomes buyers at the gate and labels every unit inside, in the same deep green, lime and white.</p>
+    </div>
+    <div class="tile n" style="aspect-ratio:16/9"><img src="assets/img/m-house.jpg" alt="Poultry house with a Farmyard sign and hens in front"><div class="cap"><span class="pill">Poultry unit sign</span></div></div>
+    <div class="mod" style="grid-template-columns:1.3fr 1fr">
+      <div class="tile n" style="min-height:480px"><img src="assets/img/m-gate.jpg" alt="Farm gate with a Welcome to the farm sign"><div class="cap"><span class="pill">Gate sign</span></div></div>
+      <div class="tile n" style="min-height:480px"><img src="assets/img/signboard.jpg" alt="Wall-mounted signboard with Quality Agricultural Produce"><div class="cap"><span class="pill">Projecting sign</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 OOH & DELIVERY -->
+<section class="band dk" id="s13">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <h2>From our farm <span>to your table.</span></h2>
+      <p style="justify-self:end">On the highway, one line and the mark. On the road, vans and scooters that carry the promise to the door.</p>
+    </div>
+    <div class="tile n" style="aspect-ratio:16/9"><img src="assets/img/m-billboard.jpg" alt="Roadside billboard: From our farm to your table"><div class="cap"><span class="pill">Highway billboard</span></div></div>
+    <div class="mod" style="grid-template-columns:1.3fr 1fr">
+      <div class="tile n" style="min-height:500px"><img src="assets/img/m-van.jpg" alt="White delivery van with Farmyard livery"><div class="cap"><span class="pill">Delivery van</span></div></div>
+      <div class="tile T-li" style="display:flex;align-items:center;justify-content:center;min-height:500px;padding:20px"><img src="assets/img/scooter.png" alt="Green scooter with a Farmyard delivery box" style="width:100%"><div class="cap"><span class="pill">Delivery scooter</span></div></div>
+    </div>
+    <div class="tile n noB" style="aspect-ratio:16/9"><video src="assets/vid/mockups-reel.mp4" poster="assets/img/m-house.jpg" autoplay muted loop playsinline></video><div class="cap"><span class="pill">Applications reel · 30s</span></div></div>
+  </div>
+</section>
+
+<!-- 14 SOCIAL -->
+<section class="band lib" id="s14">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <h2>Posts that <span>sell the harvest.</span></h2>
+      <p style="justify-self:end">Bold Montserrat headlines, rounded photo tiles and a contact bar that sits in the same place every time.</p>
+    </div>
+    <div class="mod" style="grid-template-columns:repeat(3,1fr)">
+      <div class="tile n" style="aspect-ratio:1"><img src="assets/img/flyer-1.jpg" alt="Social post: Growing a sustainable future, one animal at a time"></div>
+      <div class="tile n" style="aspect-ratio:1"><img src="assets/img/flyer-2.jpg" alt="Social post: From our farm to your table"></div>
+      <div class="tile n" style="aspect-ratio:1"><img src="assets/img/flyer-3.jpg" alt="Social post: Available in the Farmyard"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 15 OUTRO -->
+<section class="band dk outro" id="s15">
+  <img src="assets/img/lockup-white.svg" alt="Farmyard">
+  <h2>Quality agricultural produce. <span>Raised right.</span></h2>
+  <div class="pat-c" style="position:absolute;left:0;right:0;bottom:0;height:90px"></div>
+</section>
+
+<script>
+{
+ if(location.search.includes('behance')){
+  document.body.classList.add('behance');
+  document.querySelectorAll('video').forEach(v=>{const i=document.createElement('img');i.src=v.poster;i.alt='';i.style.cssText='width:100%;height:100%;object-fit:cover';v.replaceWith(i);});
+ }
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('video').forEach(v=>{v.removeAttribute('autoplay');v.pause();});
+}
+</script>
+</body>
+</html>

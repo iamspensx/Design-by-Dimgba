@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visage Mulla case study</title>
+<meta name="claude:search" content="A light, sharp-cornered Behance-style brand identity case study for Visage Mulla, a premium custom-print fashion label in South Africa. Bone, mist and sage grounds with ink and green accents, the VM monogram, Fraunces and Montserrat type, logo, colour and type motion pieces, the custom print service, billboards in the Karoo, Cape Town and Drakensberg, a boutique storefront, clothing rack, model shoot and merchandise.">
+<style>
+@font-face{font-family:Fraunces;src:url(assets/fonts/fraunces.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Fraunces;font-style:italic;src:url(assets/fonts/fraunces-italic.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Montserrat;src:url(assets/fonts/montserrat.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--bone:#F4F2EC;--white:#FBFAF7;--mist:#E7ECE4;--stone:#DCE1D8;--sage:#99A599;--green:#44B043;--deep:#2F8A2E;--ink:#131512;--mut:#5D665C;--line:#CBD2C7;--g:20px}
+*{box-sizing:border-box;min-width:0;border-radius:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bone);color:var(--ink);font:500 16px/1.65 Montserrat,system-ui,sans-serif;letter-spacing:-.01em;overflow-x:clip}
+img,video{max-width:100%;display:block}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1;margin:0;letter-spacing:-.025em;font-variation-settings:'opsz' 144}
+h1{font-size:clamp(46px,6.4vw,104px)}
+h2{font-size:clamp(38px,4.6vw,72px)}
+h3{font-size:clamp(24px,2vw,32px);letter-spacing:-.02em}
+h1 i,h2 i,h3 i{font-weight:350;color:var(--deep)}
+p{margin:0 0 1em;max-width:56ch;color:var(--mut)}
+.band{padding:clamp(48px,6.6vw,104px) max(3vw,14px)}
+.bone{background:var(--bone)}.white{background:var(--white)}.mist{background:var(--mist)}
+.ink{background:var(--ink);color:var(--bone)}.ink p{color:#AEB7AC}.ink h2 i,.ink h3 i{color:var(--green)}
+.in{max-width:1400px;margin:0 auto;display:grid;gap:var(--g)}
+.mod{display:grid;gap:var(--g)}
+.tile{background:var(--white);position:relative;overflow:hidden;padding:clamp(28px,4vw,60px)}
+.white .tile{background:var(--bone)}
+.tile.n{padding:0}
+.tile.n>img,.tile.n>video{width:100%;height:100%;object-fit:cover}
+.T-ink{background:var(--ink)!important;color:var(--bone)}.T-ink p{color:#AEB7AC}
+.T-sage{background:var(--sage)!important}.T-sage p{color:#2A3029}
+.T-mist{background:var(--mist)!important}.T-bone{background:var(--bone)!important}.T-white{background:var(--white)!important}
+.T-green{background:var(--green)!important}.T-green p{color:#102A10}
+.T-stone{background:var(--stone)!important}
+.col{display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.lbl{font-size:12px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--mut)}
+.ink .lbl,.T-ink .lbl{color:#9AA597}
+.tag{display:inline-block;font-size:12.5px;font-weight:500;padding:7px 13px;border:1px solid #13151226;color:var(--ink);background:#ffffff70;white-space:nowrap;letter-spacing:.02em}
+.T-ink .tag,.ink .tag{border-color:#F4F2EC33;color:var(--bone);background:transparent}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.cap{position:absolute;left:18px;bottom:18px;z-index:3}
+.cap .tag{background:#F4F2ECe6!important;border-color:transparent!important;color:var(--ink)!important;backdrop-filter:blur(6px)}
+.hair{height:1px;background:var(--line);border:0;margin:0}
+.ink .hair{background:#F4F2EC26}
+.ink-svg{filter:brightness(0) saturate(100%) invert(6%) sepia(8%) saturate(700%) hue-rotate(60deg)}
+.wh-svg{filter:brightness(0) invert(.95)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:#F4F2ECe8;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .w{max-width:1400px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:14px max(3vw,14px)}
+.nav img{height:22px}
+.nav .links{display:flex;gap:26px;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+.nav a{color:var(--ink);text-decoration:none}
+@media(max-width:760px){.nav .links{display:none}}
+.behance .nav,.behance .noB{display:none}
+
+/* cover */
+.cover{position:relative;overflow:hidden;padding:0;background:var(--bone)}
+.cover .ghost{position:absolute;left:-1.5vw;bottom:-4.4vw;font:600 23vw/0.8 Fraunces;font-variation-settings:'opsz' 144;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px #99A59966;white-space:nowrap;pointer-events:none}
+.cover .wrap{position:relative;max-width:1400px;margin:0 auto;padding:clamp(56px,6vw,96px) max(3vw,14px) clamp(90px,10vw,150px);display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.cover .lock{width:min(340px,70%);margin-bottom:46px}
+.cover .meta{display:flex;gap:34px;margin-top:40px;flex-wrap:wrap}
+.cover .meta div{border-top:1px solid var(--ink);padding-top:12px;min-width:130px}
+.cover .meta b{display:block;font-weight:600;font-size:14px}
+.stage{position:relative;aspect-ratio:4/4.6}
+.stage .main{position:absolute;right:0;top:0;width:76%;height:100%;object-fit:cover;box-shadow:0 40px 80px #13151226}
+.stage .side{position:absolute;left:0;bottom:8%;width:42%;aspect-ratio:1;object-fit:cover;border:10px solid var(--white);box-shadow:0 30px 60px #1315122e}
+.chip{position:absolute;z-index:3;background:var(--white);padding:13px 16px;font:600 13.5px/1.3 Montserrat;display:flex;gap:12px;align-items:center;box-shadow:0 18px 40px #13151222;letter-spacing:0}
+.chip i{width:26px;height:26px;flex:none;display:block}
+.chip small{display:block;font-weight:500;color:var(--mut);font-size:12px}
+@media(max-width:900px){.cover .wrap{grid-template-columns:1fr}.stage{max-width:560px}}
+
+/* grids */
+.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.g-7-5{grid-template-columns:7fr 5fr}.g-5-7{grid-template-columns:5fr 7fr}.g-8-4{grid-template-columns:8fr 4fr}.g-4-8{grid-template-columns:4fr 8fr}
+@media(max-width:900px){.g2,.g3,.g4,.g-7-5,.g-5-7,.g-8-4,.g-4-8{grid-template-columns:1fr}}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:calc(var(--g)*1.4)}
+.head p{margin:0}
+@media(max-width:900px){.head{grid-template-columns:1fr}}
+
+/* overview */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--g)}
+.facts div{border-top:1px solid var(--ink);padding-top:14px}
+.facts b{display:block;font:600 22px/1.2 Fraunces;letter-spacing:-.01em;margin-top:6px}
+@media(max-width:900px){.facts{grid-template-columns:1fr 1fr}}
+
+/* ideation */
+.eq{display:flex;align-items:center;justify-content:center;gap:clamp(14px,2.4vw,40px);font:400 clamp(90px,11vw,180px)/1 Fraunces;color:#B9C1B6;font-variation-settings:'opsz' 144}
+.eq span.op{font:300 clamp(30px,3vw,48px)/1 Montserrat;color:var(--sage)}
+.eq img{height:clamp(84px,10vw,160px)}
+.grid-bg{background-image:linear-gradient(#99A59926 1px,transparent 1px),linear-gradient(90deg,#99A59926 1px,transparent 1px);background-size:40px 40px}
+.logo-t{display:flex;align-items:center;justify-content:center;min-height:300px}
+.logo-t img{width:min(70%,420px)}
+
+/* colour */
+.sw{min-height:360px;display:flex;flex-direction:column;justify-content:space-between;padding:28px}
+.sw h3{font-size:34px}
+.sw .hx{font-size:13px;font-weight:600;letter-spacing:.18em}
+.sw .rg{font-size:12px;opacity:.7;letter-spacing:.1em}
+
+/* type */
+.spec{font:600 clamp(160px,20vw,300px)/.9 Fraunces;letter-spacing:-.04em;font-variation-settings:'opsz' 144}
+.wt{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--g)}
+.wt div{border-top:1px solid var(--ink);padding-top:12px;font-family:Montserrat;font-size:clamp(28px,2.6vw,40px);letter-spacing:-.02em;line-height:1.1}
+
+/* process */
+.step{display:flex;flex-direction:column;gap:18px}
+.step .n{font:350 italic 64px/1 Fraunces;color:var(--deep)}
+.mosaic{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:clamp(110px,11vw,170px);gap:var(--g)}
+.mosaic>*{grid-column:span 2;grid-row:span 3}
+.mosaic .w3{grid-column:span 3}.mosaic .r2{grid-row:span 2}.mosaic .r4{grid-row:span 4}
+@media(max-width:900px){.mosaic{grid-template-columns:1fr 1fr}.mosaic>*,.mosaic .w3{grid-column:span 1}}
+
+.full{position:relative;overflow:hidden}
+.full img{width:100%;height:auto}
+.big-q{font:600 clamp(40px,5.6vw,88px)/1 Fraunces;letter-spacing:-.03em;font-variation-settings:'opsz' 144}
+.big-q i{font-weight:350;color:var(--deep)}
+.outro{text-align:center;padding:clamp(80px,10vw,160px) 20px}
+.outro img{width:min(520px,80%);margin:0 auto 36px}
+.vid{position:relative}
+.vid video,.vid img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.poster{display:none}
+.behance .vid video{display:none}.behance .vid .poster{display:block}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="w"><img src="assets/img/lockup.svg" class="ink-svg" alt="Visage Mulla"><div class="links"><a href="#identity">Identity</a><a href="#colour">Colour</a><a href="#type">Type</a><a href="#service">Service</a><a href="#campaign">Campaign</a></div></div></nav>
+
+<!-- 01 COVER -->
+<section class="cover" data-b="01-cover">
+  <div class="ghost">Visage Mulla</div>
+  <div class="wrap">
+    <div>
+      <img class="lock ink-svg" src="assets/img/lockup.svg" alt="Visage Mulla">
+      <div class="lbl" style="margin-bottom:22px">Brand identity · Motion · Campaign</div>
+      <h1>Wear your vibe.<br><i>Own your look.</i></h1>
+      <p style="margin-top:26px;font-size:17px">A premium custom-print label from South Africa. Pick a blank, choose the fabric colour and print one of the house designs, or send your own artwork and wear it as a one-off.</p>
+      <div class="meta">
+        <div><span class="lbl">Sector</span><b>Premium apparel</b></div>
+        <div><span class="lbl">Based in</span><b>South Africa</b></div>
+        <div><span class="lbl">Service</span><b>Custom print, made to order</b></div>
+      </div>
+    </div>
+    <div class="stage">
+      <img class="main" src="assets/img/m-model.jpg" alt="Model wearing a Visage Mulla tee in the Drakensberg">
+      <img class="side" src="assets/img/tee-sage.jpg" alt="Sage Visage Mulla tee">
+      <div class="chip" style="left:6%;top:9%"><i style="background:var(--green)"></i><span>Your design<small>Upload artwork</small></span></div>
+      <div class="chip" style="right:-10px;bottom:22%"><i style="background:var(--sage)"></i><span>Sage · Heavyweight<small>VM-001 oversized tee</small></span></div>
+      <div class="chip" style="left:-3%;top:34%"><i style="background:var(--ink)"></i><span>Print on any colour</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 OVERVIEW -->
+<section class="band white" data-b="02-overview">
+  <div class="in">
+    <div class="head">
+      <h2>Fashion that starts<br><i>with you.</i></h2>
+      <p>Visage Mulla blends fashion with individuality. The label makes premium custom T-shirts and hoodies that carry a statement: streetwear, minimal or artistic prints, set on quality fabric. The identity had to feel like a luxury house while staying open to whatever the customer brings to it.</p>
+    </div>
+    <div class="mod g-5-7">
+      <div class="tile col T-mist">
+        <span class="lbl">The brief</span>
+        <h3>Build a calm, premium frame that lets loud prints do the talking.</h3>
+        <p style="margin:0">Customers design their own pieces, so every garment looks different. The brand needed a quiet system that holds those designs together: a confident monogram, a literary serif, soft grounds and one sharp green.</p>
+      </div>
+      <div class="tile n"><img src="assets/img/m-rack.jpg" alt="Visage Mulla rack in a boutique"><div class="cap tags"><span class="tag">Boutique · rail and wall mark</span></div></div>
+    </div>
+    <div class="facts" style="margin-top:calc(var(--g)*1.6)">
+      <div><span class="lbl">Deliverables</span><b>Monogram, lockups, seal</b></div>
+      <div><span class="lbl">Motion</span><b>Logo, colour, type</b></div>
+      <div><span class="lbl">Range</span><b>Tees, singlets, caps, hats, socks</b></div>
+      <div><span class="lbl">Campaign</span><b>Billboards, store, lookbook</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 LOGO MOTION -->
+<section class="band bone" id="identity" data-b="03-logo-motion">
+  <div class="in">
+    <div class="head">
+      <h2>The monogram,<br><i>drawn in motion.</i></h2>
+      <p>The reveal traces the construction lines first, draws the outline, fills the mark with a slow diagonal pass and lets a soft light run across it before the wordmark settles in. Nothing bounces; everything glides.</p>
+    </div>
+    <div class="tile n vid"><video src="assets/vid/01-logo-reveal.mp4" autoplay muted loop playsinline poster="assets/img/poster-01-logo-reveal.jpg"></video><img class="poster" src="assets/img/poster-01-logo-reveal.jpg" alt="Logo reveal"></div>
+  </div>
+</section>
+
+<!-- 04 IDEATION + LOCKUPS -->
+<section class="band white" data-b="04-mark">
+  <div class="in">
+    <div class="mod g-7-5">
+      <div class="tile grid-bg T-bone col" style="min-height:440px">
+        <span class="lbl">Ideation</span>
+        <div class="eq"><span>V</span><span class="op">+</span><span>M</span><span class="op">=</span><img class="ink-svg" src="assets/img/mark.svg" alt="VM mark"></div>
+        <p style="margin:0">The V and the M share one stroke. The V's right arm becomes the M's middle diagonal, and the ball terminals borrowed from Fraunces give a tailored, couture finish.</p>
+      </div>
+      <div class="tile T-ink logo-t"><img class="wh-svg" src="assets/img/mark.svg" alt="VM mark on ink" style="width:58%"></div>
+    </div>
+    <div class="mod g3">
+      <div class="tile T-mist logo-t"><img class="ink-svg" src="assets/img/lockup.svg" alt="Horizontal lockup" style="width:88%"></div>
+      <div class="tile T-sage logo-t"><img class="ink-svg" src="assets/img/seal.svg" alt="Seal" style="width:46%"></div>
+      <div class="tile T-bone logo-t"><img class="ink-svg" src="assets/img/stacked.svg" alt="Stacked wordmark" style="width:78%"></div>
+    </div>
+    <div class="mod g-4-8">
+      <div class="tile T-green logo-t"><img class="ink-svg" src="assets/img/mark.svg" alt="Mark on green" style="width:52%"></div>
+      <div class="tile n"><img src="assets/img/tags.jpg" alt="Hang tags" style="aspect-ratio:16/9"><div class="cap tags"><span class="tag">Hang tags · care label</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 COLOUR -->
+<section class="band mist" id="colour" data-b="05-colour">
+  <div class="in">
+    <div class="head">
+      <h2>Soft grounds,<br><i>sharp accents.</i></h2>
+      <p>The core trio from the guidelines (Ink, Sage and Mulla Green) now sits on two pale grounds, Bone and Mist. The light shades carry most of each layout, so the ink monogram and the prints on the garments pop out.</p>
+    </div>
+    <div class="tile n vid"><video src="assets/vid/02-colour-palette.mp4" autoplay muted loop playsinline poster="assets/img/poster-02-colour-palette.jpg"></video><img class="poster" src="assets/img/poster-02-colour-palette.jpg" alt="Colour palette motion"></div>
+    <div class="mod" style="grid-template-columns:2.6fr 2.2fr 1.7fr 2fr 1.5fr">
+      <div class="tile sw T-bone" style="outline:1px solid var(--line);outline-offset:-1px"><h3>Bone</h3><div><div class="hx">#F4F2EC</div><div class="rg">RGB 244 · 242 · 236</div></div></div>
+      <div class="tile sw T-white" style="background:#E7ECE4!important;outline:1px solid var(--line);outline-offset:-1px"><h3>Mist</h3><div><div class="hx">#E7ECE4</div><div class="rg">RGB 231 · 236 · 228</div></div></div>
+      <div class="tile sw T-ink"><h3>Ink</h3><div><div class="hx">#131512</div><div class="rg">RGB 19 · 21 · 18</div></div></div>
+      <div class="tile sw T-sage"><h3>Sage</h3><div><div class="hx">#99A599</div><div class="rg">RGB 153 · 165 · 153</div></div></div>
+      <div class="tile sw T-green"><h3>Green</h3><div><div class="hx">#44B043</div><div class="rg">RGB 68 · 176 · 67</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 TYPE -->
+<section class="band white" id="type" data-b="06-type">
+  <div class="in">
+    <div class="head">
+      <h2>A literary serif<br><i>with a street voice.</i></h2>
+      <p>Fraunces leads: soft, high-contrast and variable from hairline to black, with an italic that brings warmth to every headline. Montserrat handles labels, sizes and care details in clean geometric caps.</p>
+    </div>
+    <div class="tile n vid"><video src="assets/vid/03-typography.mp4" autoplay muted loop playsinline poster="assets/img/poster-03-typography.jpg"></video><img class="poster" src="assets/img/poster-03-typography.jpg" alt="Typography motion"></div>
+    <div class="mod g-7-5">
+      <div class="tile T-bone col">
+        <div style="display:flex;justify-content:space-between"><span class="lbl">Primary</span><span class="lbl">Fraunces</span></div>
+        <div class="spec">Aa<i style="font-weight:300;color:var(--deep)">g</i></div>
+        <div style="font:500 26px/1.3 Fraunces">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz 0123456789</div>
+      </div>
+      <div class="tile T-ink col">
+        <div style="display:flex;justify-content:space-between"><span class="lbl">Secondary</span><span class="lbl">Montserrat</span></div>
+        <div class="wt" style="grid-template-columns:1fr">
+          <div style="font-weight:400;border-color:#F4F2EC55">Regular — Wear your vibe</div>
+          <div style="font-weight:700;border-color:#F4F2EC55">Bold — Own your look</div>
+          <div style="font-weight:900;border-color:#F4F2EC55">Black — Custom print</div>
+        </div>
+        <p style="margin:0">Tracked caps at 12–14px for labels, sizes and SKUs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 SERVICE -->
+<section class="band bone" id="service" data-b="07-service">
+  <div class="in">
+    <div class="head">
+      <h2>Three steps to<br><i>a one-off piece.</i></h2>
+      <p>The custom palette is the heart of the business. The identity frames it as a simple ritual, so the shop, the packaging and the social posts all tell the same story.</p>
+    </div>
+    <div class="mod g3">
+      <div class="tile step T-white"><span class="n">01</span><h3>Pick the blank</h3><p style="margin:0">Oversized tees, hoodies, singlets, caps, bucket hats and socks, in heavyweight cotton.</p><div class="tags"><span class="tag">Tee</span><span class="tag">Hoodie</span><span class="tag">Singlet</span><span class="tag">Cap</span></div></div>
+      <div class="tile step T-mist"><span class="n">02</span><h3>Choose the colour</h3><p style="margin:0">Every design can be printed on any fabric colour in the range, from bone and sage to ink.</p><div class="tags"><span class="tag" style="background:#F4F2EC">Bone</span><span class="tag" style="background:#99A599">Sage</span><span class="tag" style="background:#131512;color:#F4F2EC">Ink</span><span class="tag" style="background:#C8402A;color:#fff">Rust</span><span class="tag" style="background:#1D5FD1;color:#fff">Cobalt</span></div></div>
+      <div class="tile step T-ink"><span class="n" style="color:var(--green)">03</span><h3>Print a house design, or send yours</h3><p style="margin:0">Choose from the ready-made collection or upload your own artwork. The studio prints it as a one-off.</p><div class="tags"><span class="tag">House design</span><span class="tag">Your artwork</span></div></div>
+    </div>
+    <div class="mod g-8-4">
+      <div class="tile n"><img src="assets/img/w-rack-colour.jpg" alt="Tees in every colour on a rail" style="aspect-ratio:16/9"><div class="cap"><span class="tag">Any design · any fabric colour</span></div></div>
+      <div class="tile n"><img src="assets/img/w-rack-boutique.jpg" alt="Minimal boutique rail" style="position:absolute;inset:0;height:100%;object-fit:cover"><div class="cap"><span class="tag">Studio rail</span></div></div>
+    </div>
+    <div class="mosaic">
+      <div class="tile n r4"><img src="assets/img/p-moon.jpg" alt="Moon Thief print"><div class="cap"><span class="tag">Moon Thief</span></div></div>
+      <div class="tile n r4"><img src="assets/img/p-south.jpg" alt="The South Taste print"><div class="cap"><span class="tag">The South Taste</span></div></div>
+      <div class="tile n r4"><img src="assets/img/p-forever.jpg" alt="Forever on the Guest List print"><div class="cap"><span class="tag">Forever on the Guest List</span></div></div>
+      <div class="tile n w3"><img src="assets/img/p-alone.jpg" alt="Never Alone print" style="object-position:50% 30%"><div class="cap"><span class="tag">Never Alone</span></div></div>
+      <div class="tile n w3"><img src="assets/img/p-dontgive.jpg" alt="Don't Give Up print" style="object-position:50% 30%"><div class="cap"><span class="tag">Don't Give Up</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 APPAREL -->
+<section class="band white" data-b="08-apparel">
+  <div class="in">
+    <div class="head">
+      <h2>The house tee,<br><i>in three tones.</i></h2>
+      <p>The signature print stacks a compressed VISAGE over a Fraunces "Mulla", with the sparkle and globe as small rewards for a closer look.</p>
+    </div>
+    <div class="mod g3">
+      <div class="tile n"><img src="assets/img/tee-white.jpg" alt="White tee"></div>
+      <div class="tile n"><img src="assets/img/tee-black.jpg" alt="Black tee"></div>
+      <div class="tile n"><img src="assets/img/tee-sage.jpg" alt="Sage tee"></div>
+    </div>
+    <div class="mod g-5-7">
+      <div class="tile n"><img src="assets/img/tee-folded.jpg" alt="Grow the Game folded tee" style="aspect-ratio:1"></div>
+      <div class="mod" style="grid-template-rows:1fr 1fr">
+        <div class="tile n"><img src="assets/img/bag-logo.jpg" alt="Shopping bag"></div>
+        <div class="tile n"><img src="assets/img/bag-word.jpg" alt="Shopping bag with wordmark"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 09 CAMPAIGN: KAROO -->
+<section class="band ink" id="campaign" data-b="09-karoo">
+  <div class="in">
+    <div class="head">
+      <h2>Out on the N1,<br><i>through the Karoo.</i></h2>
+      <p>The campaign travels across South Africa's landscapes. On the open road the board stays quiet and pale, so the sage tee and the monogram carry from far away.</p>
+    </div>
+    <div class="tile n full"><img src="assets/img/m-karoo.jpg" alt="Karoo billboard"><div class="cap"><span class="tag">48-sheet billboard · Great Karoo</span></div></div>
+  </div>
+</section>
+
+<!-- 10 CAMPAIGN: CITY + MOUNTAINS -->
+<section class="band mist" data-b="10-campaign">
+  <div class="in">
+    <div class="mod g-8-4">
+      <div class="tile n"><img src="assets/img/m-capetown.jpg" alt="Cape Town rooftop billboard" style="aspect-ratio:16/10.4"><div class="cap"><span class="tag">Rooftop · Cape Town city bowl</span></div></div>
+      <div class="tile n"><img src="assets/img/m-drakensberg.jpg" alt="Drakensberg poster" style="aspect-ratio:4/6.2"><div class="cap"><span class="tag">6-sheet · Drakensberg</span></div></div>
+    </div>
+    <div class="mod g-5-7">
+      <div class="tile col T-white">
+        <span class="lbl">Campaign lines</span>
+        <div class="big-q">Your design.<br><i>Our fabric.</i></div>
+        <p style="margin:0">Each board speaks to the service: send the art, pick the colour, and the studio prints it.</p>
+      </div>
+      <div class="tile n"><img src="assets/img/m-storefront.jpg" alt="Visage Mulla storefront"><div class="cap"><span class="tag">Flagship · Cape Town</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 LOOKBOOK -->
+<section class="band bone" data-b="11-lookbook">
+  <div class="in">
+    <div class="head">
+      <h2>The lookbook,<br><i>on real people.</i></h2>
+      <p>The house print and the quiet chest mark, worn the way customers wear them: oversized, relaxed and made to be photographed.</p>
+    </div>
+    <div class="mod g-5-7">
+      <div class="tile n"><img src="assets/img/w-model-oversized.jpg" alt="Oversized black tee with the house print" style="aspect-ratio:2/3;object-position:50% 20%"><div class="cap"><span class="tag">House print · Ink oversized</span></div></div>
+      <div class="mod" style="grid-template-rows:auto 1fr">
+        <div class="mod g2">
+          <div class="tile n" style="min-height:440px"><img src="assets/img/w-model-portrait.jpg" alt="Model in black tee with chest mark" style="position:absolute;inset:0;height:100%;object-fit:cover"><div class="cap"><span class="tag">Chest mark</span></div></div>
+          <div class="tile n" style="min-height:440px"><img src="assets/img/w-model-smile.jpg" alt="Smiling model in black tee with chest mark" style="position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 78%"></div>
+        </div>
+        <div class="tile col T-mist"><span class="lbl">Customer prints</span><h3>Same blank, <i>a thousand stories.</i></h3>
+          <div class="mod g2" style="margin-top:8px">
+            <div class="tile n" style="min-height:300px"><img src="assets/img/p-grace.jpg" alt="By His Grace print" style="position:absolute;inset:0;height:100%;object-fit:cover"></div>
+            <div class="tile n" style="min-height:300px"><img src="assets/img/p-world.jpg" alt="Not From This World hoodie" style="position:absolute;inset:0;height:100%;object-fit:cover"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 ACCESSORIES -->
+<section class="band white" data-b="12-accessories">
+  <div class="in">
+    <div class="head">
+      <h2>Small pieces,<br><i>same signature.</i></h2>
+      <p>Caps carry the seal, bucket hats a monogram repeat, socks a wrapped wordmark and singlets a quiet chest mark, each in the bold colourways of the summer drop.</p>
+    </div>
+    <div class="mod g3">
+      <div class="tile n"><img src="assets/img/cap-white.jpg" alt="White cap"></div>
+      <div class="tile n"><img src="assets/img/cap-blue.jpg" alt="Blue cap"></div>
+      <div class="tile n"><img src="assets/img/cap-red.jpg" alt="Red cap"></div>
+    </div>
+    <div class="mod g4">
+      <div class="tile n"><img src="assets/img/sing-white.jpg" alt="White singlet"></div>
+      <div class="tile n"><img src="assets/img/sing-black.jpg" alt="Black singlet"></div>
+      <div class="tile n"><img src="assets/img/sing-blue.jpg" alt="Blue singlet"></div>
+      <div class="tile n"><img src="assets/img/sing-red.jpg" alt="Red singlet"></div>
+    </div>
+    <div class="mod g-7-5">
+      <div class="tile n"><img src="assets/img/hat-cream.jpg" alt="Cream bucket hat"></div>
+      <div class="mod" style="grid-template-rows:1fr 1fr">
+        <div class="tile n"><img src="assets/img/hat-blue.jpg" alt="Blue bucket hat" style="height:100%"></div>
+        <div class="tile n"><img src="assets/img/hat-red.jpg" alt="Red bucket hat" style="height:100%"></div>
+      </div>
+    </div>
+    <div class="mod g4">
+      <div class="tile n"><img src="assets/img/socks-white.jpg" alt="White socks"></div>
+      <div class="tile n"><img src="assets/img/socks-black.jpg" alt="Black socks"></div>
+      <div class="tile n"><img src="assets/img/socks-blue.jpg" alt="Blue socks"></div>
+      <div class="tile n"><img src="assets/img/socks-red.jpg" alt="Red socks"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 OUTRO -->
+<section class="bone outro" data-b="13-outro">
+  <img class="ink-svg" src="assets/img/lockup.svg" alt="Visage Mulla">
+  <div class="big-q" style="font-size:clamp(34px,4vw,60px)">Wear your vibe. <i>Own your look.</i></div>
+  <p class="lbl" style="margin:28px auto 0;max-width:none">Thank you for scrolling</p>
+</section>
+
+<script>if(location.search.includes('behance'))document.documentElement.classList.add('behance');</script>
+</body>
+</html>

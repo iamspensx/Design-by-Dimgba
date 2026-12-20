@@ -200,6 +200,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
 
 /* case study */
 .cs{width:min(1100px,calc(100% - 32px));margin:28px auto 0;padding-bottom:20px}
+#v-case.full .cs{width:100%;padding-bottom:0}
+#v-case.full .back{display:inline-block;margin:0 0 20px max(16px,calc(50% - 640px))}
+.csf{display:block;width:100%;height:100vh;border:0;background:#fff}
+#v-case.full .next{width:min(1100px,calc(100% - 32px));margin:56px auto 0}
 .back{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;text-decoration:none;color:var(--grey)}
 .back:hover{color:var(--ink)}
 .cs .lab{margin:28px 0 8px;font:700 14px/1 Montserrat,system-ui,sans-serif;color:var(--grey)}
@@ -643,7 +647,7 @@ document.documentElement.classList.add("booting");
    Each folder holds a tiny loader that sets <base> to the root.
    Portfolio mode (everything under portfolio/) is the same site without pricing, for job applications. */
 /* scroll-in motion: each block rises in once, cards in a row follow one another */
-const RV = ".hd, .steps > *, .strip, .svc, .cgrid > *, .more, .tmarq, .tiles > *, .fbox, .whead p, .filt, .ab .txt > *, .abp, .qcard, .cs > *";
+const RV = ".hd, .steps > *, .strip, .svc, .cgrid > *, .more, .tmarq, .tiles > *, .fbox, .whead p, .filt, .ab .txt > *, .abp, .qcard, .cs > :not(iframe)";
 let io = null;
 const reveal = (root) => {
   if (!("IntersectionObserver" in window)) return;
@@ -866,6 +870,17 @@ if (VIEW === "case") {
     $("cs").innerHTML = `<a class="back" href="${URL_.work}">← All work</a><h1 style="margin-top:28px">This project isn't here</h1><p class="sum">It may have moved. See all the work instead.</p>`;
   } else {
     document.title = c.title + " · Victor Dimgba";
+    const nx0 = CASES[(i + 1) % CASES.length];
+    if (c.page) {
+      /* the case study page exactly as designed, with its motion, inside the site */
+      $("v-case").classList.add("full");
+      $("cs").innerHTML = `<a class="back" href="${URL_.work}">← All work</a><iframe class="csf" src="${esc(c.page)}" title="${esc(c.title)} case study" scrolling="no"></iframe>
+        ${CASES.length > 1 ? `<a class="next" href="${caseUrl(nx0.slug)}"><div><span>Next project</span><b>${plain(nx0.title)}</b></div><i aria-hidden="true">→</i></a>` : ""}`;
+      const fr = $("cs").querySelector("iframe");
+      const fit = () => { try { const d = fr.contentDocument; if (d && d.body) fr.style.height = Math.max(d.documentElement.scrollHeight, d.body.scrollHeight) + "px"; } catch (e) {} };
+      fr.addEventListener("load", () => { fit(); try { const d = fr.contentDocument; new ResizeObserver(fit).observe(d.body); d.querySelectorAll("img").forEach(im => im.addEventListener("load", fit)); d.addEventListener("click", e => { const l = e.target.closest("a[href]"); if (!l) return; const h = l.getAttribute("href"); if (h.startsWith("#")) { const t = d.getElementById(h.slice(1)); if (t) { e.preventDefault(); scrollTo({ top: fr.getBoundingClientRect().top + scrollY + t.getBoundingClientRect().top - 20, behavior: "smooth" }); } } else { l.target = "_blank"; } }); } catch (e) {} });
+      addEventListener("resize", fit);
+    } else {
     const fig = (im) => { const o = typeof im === "string" ? { src: im } : im; return `<figure>${isVid(o.src) ? media(o.src, "", " controls") : `<img src="${esc(o.src)}" alt="${esc(o.caption || c.title)}" loading="lazy" decoding="async">`}${o.caption ? `<figcaption>${esc(o.caption)}</figcaption>` : ""}</figure>`; };
     const meta = [["Client", c.client], ["Role", c.role], ["Year", c.year], ["Services", (c.services || []).join(", ")]].filter(m => m[1]);
     const nx = CASES[(i + 1) % CASES.length];
@@ -881,6 +896,7 @@ if (VIEW === "case") {
         return head + body; }).join("")}
       ${CASES.length > 1 ? `<a class="next" href="${caseUrl(nx.slug)}"><div><span>Next project</span><b>${plain(nx.title)}</b></div><i aria-hidden="true">→</i></a>` : ""}`;
   }
+    }
 }
 if (!PORT && location.hash === "#pricing") { open("pricing"); pile(); }
 };

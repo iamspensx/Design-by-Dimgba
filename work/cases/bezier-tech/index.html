@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bezier Tech case study</title>
+<meta name="claude:search" content="A Behance-style brand identity case study for Bezier Tech, a high-end phone and gadget retailer with a walk-in store in Delta State, Nigeria. Navy, electric blue and volt yellow bands with the pixel-block mark, logo reveal, animated colour palette, Montserrat typography motion, flagship phone feature motion, phone lineup, store locator motion, mailer bags, carrier bag, tee, bucket hat and social posts.">
+<style>
+@font-face{font-family:Montserrat;src:url(assets/fonts/montserrat.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--nv:#000F9A;--bl:#0000FF;--ye:#FFCC00;--pe:#3E44F2;--cl:#F2F3FF;--ink:#05051A;--nv2:#0A1AA6;--mut:#8F95E8;--r:32px;--g:20px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--nv);color:#fff;font:500 17px/1.6 Montserrat,system-ui,sans-serif;letter-spacing:-.01em;overflow-x:clip}
+img,video{max-width:100%;display:block}
+h1,h2,h3{font-family:Montserrat,sans-serif;font-weight:800;line-height:1.04;margin:0;letter-spacing:-.025em}
+h2{font-size:clamp(34px,4.4vw,62px)}
+h3{font-size:24px;letter-spacing:-.02em}
+h2 span{color:var(--mut)}
+p{margin:0 0 1em;max-width:58ch;color:#D5D8FB}
+.band{padding:clamp(44px,6.4vw,96px) max(3vw,14px)}
+.dk{background:var(--nv)}
+.lt{background:var(--cl);color:var(--nv)}
+.lt p,.wh p{color:#4B52A8}.lt h2 span,.wh h2 span{color:#8C92D9}
+.wh{background:#fff;color:var(--nv)}
+.yb{background:var(--ye);color:var(--nv)}.yb p{color:#3A3A10}.yb h2 span{color:#7A6400}
+.in{max-width:1400px;margin:0 auto;display:grid;gap:var(--g)}
+.mod{display:grid;gap:var(--g)}
+.tile{border-radius:var(--r);background:var(--nv2);position:relative;overflow:hidden;padding:clamp(28px,4.2vw,60px)}
+.lt .tile{background:#fff}.wh .tile{background:var(--cl)}.yb .tile{background:#fff}
+.tile.n{padding:0}
+.tile.n>img,.tile.n>video{width:100%;height:100%;object-fit:cover}
+.col{display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.T-nv{background:var(--nv)!important;color:#fff}.T-nv p{color:#D5D8FB}.T-nv h2 span{color:var(--mut)}
+.T-bl{background:var(--bl)!important;color:#fff}.T-bl p{color:#DDE0FF}
+.T-ye{background:var(--ye)!important;color:var(--nv)}.T-ye p{color:#3A3A10}
+.T-pe{background:var(--pe)!important;color:#fff}.T-pe p{color:#E4E6FF}
+.T-wh{background:#fff!important;color:var(--nv)}.T-wh p{color:#4B52A8}
+.T-cl{background:var(--cl)!important;color:var(--nv)}
+.pill{display:inline-block;font-size:13px;font-weight:500;padding:7px 15px;border-radius:999px;background:#ffffff14;border:1px solid #ffffff2e;color:#fff;white-space:nowrap;letter-spacing:0}
+.lt .pill,.wh .pill,.yb .pill,.T-wh .pill,.T-ye .pill,.T-cl .pill{background:#000F9A0a;border-color:#000F9A26;color:var(--nv)}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.cap{position:absolute;left:22px;bottom:22px;z-index:3}
+.cap .pill{background:#000F9Ac4!important;border-color:#ffffff30!important;color:#fff!important;backdrop-filter:blur(6px)}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.75;margin-bottom:18px}
+
+/* cover */
+.cover{background:#fff;padding:0;position:relative}
+.cover img{width:100%;aspect-ratio:7/4;object-fit:cover}
+.cover .pills{position:absolute;left:7.6%;top:63%}
+
+/* logo */
+.logo-stage{display:flex;align-items:center;justify-content:center;min-height:600px}
+.logo-stage img{width:min(560px,62%)}
+.grid-bg{background-image:linear-gradient(#000F9A10 1px,transparent 1px),linear-gradient(90deg,#000F9A10 1px,transparent 1px);background-size:40px 40px}
+.note{position:absolute;font:500 14px/1.3 Montserrat;color:#4B52A8;display:flex;gap:10px;align-items:center;max-width:230px}
+.note:before{content:"";width:10px;height:10px;border-radius:3px;background:var(--ye);flex:none}
+.tile.var{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:9%}
+.tile.var>img{width:70%!important;height:auto!important;object-fit:contain!important}
+.behance .noB{display:none}
+
+/* colour */
+.sw{border-radius:var(--r);padding:28px;display:flex;flex-direction:column;justify-content:space-between;min-height:340px}
+.sw b{font:800 26px/1.05 Montserrat;letter-spacing:-.025em;display:block}
+.hex{display:inline-block;font-size:13px;padding:6px 12px;border-radius:999px;background:#ffffff26;border:1px solid #ffffff40;margin-top:10px}
+.sw.l .hex{background:#000F9A0d;border-color:#000F9A20}
+.gradbar{border-radius:var(--r);height:140px;background:linear-gradient(90deg,#0000FF,#000F99 58%,#FFCC00);display:flex;align-items:flex-end;justify-content:space-between;padding:22px 28px;font-size:13px;font-weight:600}
+
+/* type */
+.spec{font-weight:800;font-size:clamp(100px,14vw,220px);line-height:.85;letter-spacing:-.05em}
+.glyphs{font:600 clamp(24px,2.5vw,38px)/1.3 Montserrat;letter-spacing:.01em;word-break:break-all}
+.wrow{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #000F9A20;padding:12px 0;font-size:28px;letter-spacing:-.02em}
+.wrow small{font-size:13px;font-weight:600;color:var(--pe)}
+
+.row{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px dashed #ffffff35;padding:14px 0;gap:16px}
+.row b{font:800 22px Montserrat;letter-spacing:-.02em}
+.T-ye .row,.T-wh .row{border-color:#000F9A30}
+.stat{font:200 clamp(40px,4.4vw,70px)/1 Montserrat;letter-spacing:-.04em;color:var(--ye)}
+
+.outro{text-align:center;padding:clamp(80px,11vw,170px) 20px;position:relative;overflow:hidden}
+.outro img{width:min(420px,70%);margin:0 auto 44px}
+.outro h2{color:#fff}
+
+@media (max-width:900px){
+ .mod{grid-template-columns:1fr!important}
+ .mod>*{grid-column:auto!important;grid-row:auto!important}
+ .note{display:none}
+ .cover .pills{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- 01 COVER -->
+<section class="cover" id="s01">
+  <img src="assets/img/cover-art.jpg" alt="Bezier Tech logo beside two flagship phones, one showing the brand lock screen">
+</section>
+
+<!-- 02 OVERVIEW -->
+<section class="band dk" id="s02">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1.1fr 1.2fr">
+      <div class="tile col T-wh">
+        <div>
+          <div class="eyebrow">Overview</div>
+          <h2>Flagship phones, <span>without the flagship price tag.</span></h2>
+        </div>
+        <div>
+          <p>Bezier Tech sells high-end phones and gadgets from a walk-in store in Delta State, Nigeria: Samsung Ultras, iPhone Pro Maxes, Huawei and Xiaomi, new and UK/USA used, alongside iPads, MacBooks, AirPods, watches and accessories.</p>
+          <p style="margin:0">The brand needed to feel as premium as the phones on the shelf, while staying loud, friendly and local enough to pull people off the street and into the store. Its promise: tech affordability, redefined.</p>
+        </div>
+      </div>
+      <div class="tile n" style="aspect-ratio:1;box-shadow:0 0 0 2px #ffffff26"><img src="assets/img/stacked-navy.jpg" alt="Stacked logo, yellow on navy"></div>
+    </div>
+    <div class="mod" style="grid-template-columns:repeat(4,1fr)">
+      <div class="tile T-bl"><div class="eyebrow">Sector</div><h3>Phone &amp; gadget retail</h3></div>
+      <div class="tile T-ye"><div class="eyebrow">Store</div><h3>Delta State, Nigeria</h3></div>
+      <div class="tile"><div class="eyebrow" style="color:var(--ye)">Stock</div><h3>Samsung, iPhone, Huawei, Xiaomi</h3></div>
+      <div class="tile T-pe"><div class="eyebrow">Scope</div><h3>Logo, system, motion, applications</h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 LOGO -->
+<section class="band wh" id="s03">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1.1fr;align-items:end">
+      <h2>A B built <span>from pixels.</span></h2>
+      <p>The mark is a capital B drawn on a pixel grid: one block steps out to the left like a cursor, the bowl wraps around it like a phone in its frame. The gradient runs from screen-glow blue to a bright yellow corner, the moment a good deal lands. Bold "bezier" and light "tech" sit side by side in a custom geometric wordmark.</p>
+    </div>
+    <div class="tile grid-bg logo-stage" style="position:relative;background-color:var(--cl)">
+      <img src="assets/img/lockup-h-color.svg" alt="Bezier Tech primary horizontal logo">
+      <div class="note" style="left:6%;top:15%">Pixel grid B: built from square blocks</div>
+      <div class="note" style="right:6%;top:13%">Rounded right edge, like a handset</div>
+      <div class="note" style="left:6%;bottom:15%">Blue to yellow: glow of the screen, flash of the deal</div>
+      <div class="note" style="right:6%;bottom:13%">Bold "bezier", light "tech"</div>
+    </div>
+    <div class="mod" style="grid-template-columns:repeat(3,1fr)">
+      <div class="tile n var T-nv"><img src="assets/img/lockup-s-white.svg" alt="Stacked logo, yellow mark and white wordmark on navy"></div>
+      <div class="tile n var T-ye"><img src="assets/img/lockup-s-navy.svg" alt="Navy stacked logo on yellow"></div>
+      <div class="tile n var T-wh" style="box-shadow:inset 0 0 0 1px #000F9A15"><img src="assets/img/lockup-s-color.svg" alt="Full colour stacked logo on white"></div>
+      <div class="tile n var T-bl"><img src="assets/img/lockup-h-mono-white.svg" alt="White mono logo on electric blue"></div>
+      <div class="tile n var T-cl"><img src="assets/img/mark-color.svg" alt="The gradient mark on its own" style="width:36%!important"></div>
+      <div class="tile n var T-nv"><img src="assets/img/mark-yellow.svg" alt="The yellow mark on navy" style="width:36%!important"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 LOGO MOTION -->
+<section class="band dk" id="s04">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <h2>The logo, <span>assembled in motion.</span></h2>
+      <p style="justify-self:end">The frame spins in, the pixel block slides home, and the gradient floods in from the corner. The wordmark rises letter by letter, the tagline types itself out, then the whole lockup flips to its yellow-on-navy colours.</p>
+    </div>
+    <div class="tile n" style="aspect-ratio:16/9"><video src="assets/vid/logo-reveal.mp4" poster="assets/img/poster-logo.jpg" autoplay muted loop playsinline></video><div class="cap"><span class="pill">Logo reveal · 10s</span></div></div>
+    <div class="mod" style="grid-template-columns:1fr 1fr">
+      <div class="tile n" style="aspect-ratio:1;box-shadow:0 0 0 2px #ffffff26"><img src="assets/img/mark-on-navy.jpg" alt="Yellow mark on navy"></div>
+      <div class="tile n" style="aspect-ratio:1;box-shadow:0 0 0 2px #ffffff26"><img src="assets/img/lockup-navy-tagline.jpg" alt="Horizontal logo with tagline on navy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 COLOUR -->
+<section class="band lt" id="s05">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <h2>Loud like the store, <span>bright like the deal.</span></h2>
+      <p style="justify-self:end">Bezier Navy carries the brand, Electric Blue brings the screen glow, Volt Yellow shouts the offers, Periwinkle softens packaging and backgrounds, and Cloud keeps light layouts clean.</p>
+    </div>
+    <div class="mod" style="grid-template-columns:1.6fr 1.15fr 1.15fr 1fr 1fr">
+      <div class="sw" style="background:var(--nv);color:#fff;min-height:420px"><span class="eyebrow" style="margin:0">Primary</span><div><b>Bezier Navy</b><span class="hex">#000F9A</span></div></div>
+      <div class="sw" style="background:var(--bl);color:#fff"><span class="eyebrow" style="margin:0">Primary</span><div><b>Electric Blue</b><span class="hex">#0000FF</span></div></div>
+      <div class="sw l" style="background:var(--ye);color:var(--nv)"><span class="eyebrow" style="margin:0">Accent</span><div><b>Volt Yellow</b><span class="hex">#FFCC00</span></div></div>
+      <div class="sw" style="background:var(--pe);color:#fff"><span class="eyebrow" style="margin:0">Support</span><div><b>Periwinkle</b><span class="hex">#3E44F2</span></div></div>
+      <div class="sw l" style="background:#fff;color:var(--nv);box-shadow:inset 0 0 0 1px #000F9A18"><span class="eyebrow" style="margin:0">Base</span><div><b>Cloud</b><span class="hex">#F2F3FF</span></div></div>
+    </div>
+    <div class="gradbar" style="color:#fff"><span>#0000FF</span><span>Signature gradient · mark &amp; hero moments only</span><span style="color:var(--nv)">#FFCC00</span></div>
+    <div class="tile n" style="aspect-ratio:16/9"><video src="assets/vid/colour-palette.mp4" poster="assets/img/poster-palette.jpg" autoplay muted loop playsinline></video><div class="cap"><span class="pill">Palette motion · 10s</span></div></div>
+  </div>
+</section>
+
+<!-- 06 TYPE -->
+<section class="band dk" id="s06">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1.35fr 1fr">
+      <div class="tile col" style="min-height:560px">
+        <div class="eyebrow">Typeface · Montserrat</div>
+        <div class="spec">Aa<span style="color:var(--ye)">Gg</span></div>
+        <div class="glyphs" style="color:var(--mut)">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789 ₦&amp;?!</div>
+      </div>
+      <div class="tile col T-wh">
+        <div>
+          <div class="eyebrow" style="color:var(--pe)">Weights in use</div>
+          <div class="wrow" style="font-weight:300">Light <small>300</small></div>
+          <div class="wrow" style="font-weight:500">Medium <small>500</small></div>
+          <div class="wrow" style="font-weight:600">SemiBold <small>600</small></div>
+          <div class="wrow" style="font-weight:800;border:0">ExtraBold <small>800</small></div>
+        </div>
+        <p style="margin:0">Wide and geometric, Montserrat carries prices, promos and long product lists at a glance. ExtraBold with tight tracking for headlines, a slanted ExtraBold for the shout lines, Light for big numbers.</p>
+      </div>
+    </div>
+    <div class="tile n" style="aspect-ratio:16/9"><video src="assets/vid/typography.mp4" poster="assets/img/poster-type.jpg" autoplay muted loop playsinline></video><div class="cap"><span class="pill">Typography &amp; kinetic text · 10s</span></div></div>
+  </div>
+</section>
+
+<!-- 07 FEATURES -->
+<section class="band wh" id="s07">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1.1fr;align-items:end">
+      <h2>Specs, <span>made simple.</span></h2>
+      <p>Short feature loops explain what makes a flagship worth it, camera, zoom, battery, display, storage, in big numbers anyone can read on a status scroll, then hand off to the store's promise.</p>
+    </div>
+    <div class="tile n" style="aspect-ratio:16/9"><video src="assets/vid/phone-features.mp4" poster="assets/img/poster-features-2.jpg" autoplay muted loop playsinline></video><div class="cap"><span class="pill">Phone features · 12s</span></div></div>
+    <div class="mod" style="grid-template-columns:repeat(4,1fr)">
+      <div class="tile T-nv"><div class="stat">200MP</div><p style="margin:12px 0 0">Main camera</p></div>
+      <div class="tile T-bl"><div class="stat" style="color:#fff">100×</div><p style="margin:12px 0 0">Space Zoom</p></div>
+      <div class="tile T-ye"><div class="stat" style="color:var(--nv)">5,000</div><p style="margin:12px 0 0">mAh battery</p></div>
+      <div class="tile T-pe"><div class="stat" style="color:#fff">1TB</div><p style="margin:12px 0 0">Storage</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 LINEUP -->
+<section class="band dk" id="s08">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1.6fr 1fr">
+      <div class="tile n" style="aspect-ratio:16/9"><video src="assets/vid/lineup.mp4" poster="assets/img/poster-lineup.jpg" autoplay muted loop playsinline></video><div class="cap"><span class="pill">Lineup · 10s</span></div></div>
+      <div class="tile T-ye col">
+        <div>
+          <div class="eyebrow">We sell</div>
+          <h2 style="font-size:clamp(30px,3.2vw,46px)">The phones <span>people ask for.</span></h2>
+        </div>
+        <div>
+          <div class="row"><b>Samsung</b><span>Galaxy S Ultra</span></div>
+          <div class="row"><b>Apple</b><span>iPhone Pro Max</span></div>
+          <div class="row"><b>Huawei</b><span>Mate &amp; Pura</span></div>
+          <div class="row" style="border:0"><b>Xiaomi</b><span>Ultra series</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 09 PACKAGING -->
+<section class="band lt" id="s09">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1.1fr;align-items:end">
+      <h2>Na me <span>you dey wait for!</span></h2>
+      <p>Every order leaves in a branded mailer with a line in local slang, and every walk-in purchase goes home in a Thank You carrier, so the brand travels on.</p>
+    </div>
+    <div class="tile n" style="aspect-ratio:16/9"><img src="assets/img/mailer-yellow-a.jpg" alt="Yellow mailer bag reading Na me you dey wait for"><div class="cap"><span class="pill">Mailer bag</span></div></div>
+    <div class="mod" style="grid-template-columns:1fr 1fr">
+      <div class="tile n" style="aspect-ratio:4/3"><img src="assets/img/mailer-blue.jpg" alt="White mailer bag with the logo on periwinkle"><div class="cap"><span class="pill">Shipping mailer</span></div></div>
+      <div class="tile n" style="aspect-ratio:4/3"><img src="assets/img/nylon-bag.jpg" alt="White Thank You carrier bag"><div class="cap"><span class="pill">Carrier bag</span></div></div>
+    </div>
+    <div class="tile n" style="aspect-ratio:16/9"><img src="assets/img/mailer-yellow-b.jpg" alt="Mailer bag flat on yellow"><div class="cap"><span class="pill">Mailer, front</span></div></div>
+  </div>
+</section>
+
+<!-- 10 APPAREL -->
+<section class="band yb" id="s10">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1.1fr;align-items:end">
+      <h2>Worn on the <span>shop floor.</span></h2>
+      <p>Electric Blue tees with the oversized mark wrapping the hem, and bucket hats for the team and loyal customers.</p>
+    </div>
+    <div class="mod" style="grid-template-columns:1fr 1.25fr">
+      <div class="tile n" style="min-height:560px"><img src="assets/img/tee.jpg" alt="Electric blue tee with logo and oversized yellow mark"><div class="cap"><span class="pill">Staff tee</span></div></div>
+      <div class="tile n" style="min-height:560px"><img src="assets/img/bucket-hat.jpg" alt="Blue bucket hat with white logo on yellow"><div class="cap"><span class="pill">Bucket hat</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 SOCIAL -->
+<section class="band dk" id="s11">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <h2>You deserve <span>the best.</span></h2>
+      <p style="justify-self:end">Posts and flyers share one system: a shout line in ExtraBold, the product under a spotlight, a Shop With Us badge and the same blue contact bar at the bottom every time.</p>
+    </div>
+    <div class="mod" style="grid-template-columns:repeat(3,1fr)">
+      <div class="tile n" style="aspect-ratio:1"><img src="assets/img/post-august.jpg" alt="Hello August post with a phone under a spotlight"></div>
+      <div class="tile n" style="aspect-ratio:1"><img src="assets/img/post-airpods.jpg" alt="AirPods promo post"></div>
+      <div class="tile n" style="aspect-ratio:1"><img src="assets/img/post-gadgets.jpg" alt="Let's start with your gadgets post"></div>
+    </div>
+    <div class="mod" style="grid-template-columns:2.01fr 1fr">
+      <div class="tile n"><img src="assets/img/flyer-wide.jpg" alt="Landscape flyer listing products"></div>
+      <div class="tile n"><img src="assets/img/flyer-tall.jpg" alt="Portrait flyer: let's start with your gadgets"></div>
+    </div>
+    <div class="tile n" style="aspect-ratio:5/2"><img src="assets/img/banner-wide.jpg" alt="Wide web banner with gadgets"></div>
+  </div>
+</section>
+
+<!-- 12 STORE -->
+<section class="band yb" id="s12">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1.1fr;align-items:end">
+      <h2>Come see it <span>in person.</span></h2>
+      <p>A store locator loop for status and stories: the roads draw themselves, the pin drops onto Delta State and the reasons to walk in tick off one by one.</p>
+    </div>
+    <div class="tile n" style="aspect-ratio:16/9"><video src="assets/vid/store.mp4" poster="assets/img/poster-store.jpg" autoplay muted loop playsinline></video><div class="cap"><span class="pill">Store locator · 9s</span></div></div>
+  </div>
+</section>
+
+<!-- 13 OUTRO -->
+<section class="band dk outro" id="s13">
+  <img src="assets/img/lockup-h-white.svg" alt="Bezier Tech">
+  <h2>Tech affordability, <span>redefined.</span></h2>
+</section>
+
+<script>
+{
+ if(location.search.includes('behance')){
+  document.body.classList.add('behance');
+  document.querySelectorAll('video').forEach(v=>{const i=document.createElement('img');i.src=v.poster;i.alt='';i.style.cssText='width:100%;height:100%;object-fit:cover';if(v.style.objectFit)i.style.objectFit=v.style.objectFit;v.replaceWith(i);});
+ }
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('video').forEach(v=>{v.removeAttribute('autoplay');v.pause();});
+}
+</script>
+</body>
+</html>

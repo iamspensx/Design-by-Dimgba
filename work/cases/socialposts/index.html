@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SocialPosts.ai — Pitch Deck Design</title>
+<style>
+@font-face{font-family:Mulish;src:url(assets/fonts/mulish.woff2) format("woff2");font-weight:200 900;font-display:block}
+:root{--v:#6C48FF;--v2:#8B6CFF;--c:#14F0FF;--void:#000;--ink:#0B0A14;--gr:#16151F;--mist:#F1EEFF;--muted:#8A84A8;--g:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#000}
+body{font-family:Mulish,sans-serif;color:#fff;letter-spacing:-.01em;-webkit-font-smoothing:antialiased}
+.page{width:1400px;margin:0 auto}
+.band{position:relative;overflow:hidden;padding:110px 90px}
+.dark{background:#000;color:#fff}
+.light{background:var(--mist);color:var(--ink)}
+h1,h2,h3{font-weight:300;letter-spacing:-.025em;line-height:1.02}
+h2{font-size:76px}
+h2 em{font-style:normal;color:var(--muted)}
+.dark h2 em{color:#6E6890}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:99px;font-size:14px;font-weight:500;letter-spacing:0;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04);backdrop-filter:blur(8px)}
+.light .pill{border-color:rgba(11,10,20,.14);background:rgba(255,255,255,.6)}
+.pill.v{background:var(--v);border-color:var(--v);color:#fff}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c)}
+.kick{font-size:14px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--v)}
+.dark .kick{color:var(--v2)}
+.lead{font-size:19px;line-height:1.6;color:#4B4766}
+.dark .lead{color:#A6A1C2}
+/* floor grid */
+.floor{position:absolute;left:-40%;right:-40%;bottom:-10%;height:75%;perspective:700px;pointer-events:none}
+.floor::before{content:"";position:absolute;inset:0;transform:rotateX(62deg);transform-origin:50% 100%;
+ background-image:linear-gradient(rgba(255,255,255,.16) 1.4px,transparent 1.4px),linear-gradient(90deg,rgba(255,255,255,.16) 1.4px,transparent 1.4px);background-size:70px 70px;
+ -webkit-mask:linear-gradient(to top,#000 20%,transparent 95%);mask:linear-gradient(to top,#000 20%,transparent 95%)}
+.light .floor::before{background-image:linear-gradient(rgba(108,72,255,.18) 1.4px,transparent 1.4px),linear-gradient(90deg,rgba(108,72,255,.18) 1.4px,transparent 1.4px)}
+.glow{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(108,72,255,.75),rgba(108,72,255,.18) 55%,transparent);filter:blur(10px);pointer-events:none}
+.card{border-radius:22px;background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(14px)}
+.light .card{background:#fff;border:1px solid rgba(11,10,20,.06);box-shadow:0 20px 50px -25px rgba(60,40,160,.35)}
+.tile{width:64px;height:64px;border-radius:14px;background:var(--v);display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(108,72,255,.8)}
+.tile img{width:62%;height:62%}
+.shot{display:block;width:100%;border-radius:18px;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.light .shot{box-shadow:0 40px 80px -35px rgba(40,20,120,.55)}
+
+/* 01 cover */
+.cover{height:1000px;padding:0;background:radial-gradient(80% 60% at 50% 80%,#1E1450 0%,#000 70%)}
+.cover .word{position:absolute;left:50%;top:70px;transform:translateX(-50%);font-size:238px;font-weight:800;letter-spacing:-.04em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.4px rgba(255,255,255,.16)}
+.iso{position:absolute;left:50%;top:330px;width:0;height:0}
+.iso .rings{position:absolute;width:520px;left:-260px;top:40px;opacity:.95}
+.iso .slab{position:absolute;left:-170px;top:-170px;width:340px;height:340px;border-radius:64px;background:linear-gradient(135deg,#7D5BFF,#5A35F5);transform:rotateX(55deg) rotateZ(45deg);box-shadow:0 0 0 1px rgba(255,255,255,.25) inset,-30px 30px 0 -2px #3B1FB8,0 60px 120px rgba(108,72,255,.55)}
+.iso .slab img{position:absolute;inset:22%;width:56%;transform:rotate(-45deg)}
+.cover .title{position:absolute;left:0;right:0;top:640px;text-align:center}
+.cover .title h1{font-size:96px;font-weight:300;letter-spacing:-.03em}
+.cover .title p{margin-top:14px;font-size:20px;color:#B5B0D0;font-weight:400}
+.cover .tl{position:absolute;left:60px;top:56px;display:flex;gap:10px}
+.cover .tr{position:absolute;right:60px;top:56px;display:flex;gap:10px}
+.float{position:absolute;padding:20px 22px;display:flex;gap:16px;align-items:center}
+.float .tile{width:52px;height:52px;border-radius:12px}
+.float b{display:block;font-size:17px;font-weight:600}
+.float span{font-size:13px;color:#A6A1C2}
+.fslide{position:absolute;width:420px;border-radius:14px;border:1px solid rgba(255,255,255,.15);box-shadow:0 30px 70px -20px rgba(0,0,0,.9),0 0 60px -20px rgba(108,72,255,.6)}
+.cover .bl{position:absolute;left:60px;bottom:50px;font-size:14px;color:#77729A;font-weight:500}
+.cover .br{position:absolute;right:60px;bottom:50px;font-size:14px;color:#77729A;font-weight:500}
+
+/* 02 overview */
+.ov .top{display:grid;grid-template-columns:1.15fr 1fr;gap:80px;align-items:end}
+.ov .meta{display:grid;grid-template-columns:1fr 1fr;gap:var(--g);margin-top:70px}
+.ov .meta div{padding:26px 28px;border-radius:20px;background:#fff;box-shadow:0 20px 50px -30px rgba(60,40,160,.35)}
+.ov .meta small{display:block;font-size:13px;font-weight:500;color:var(--muted);margin-bottom:8px}
+.ov .meta b{font-size:20px;font-weight:600;letter-spacing:-.02em}
+.stats{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:var(--g);margin-top:var(--g)}
+.stat{border-radius:24px;padding:34px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.stat b{font-size:84px;font-weight:300;letter-spacing:-.04em;line-height:1}
+.stat span{font-size:16px;font-weight:500}
+.stat.v{background:var(--v);color:#fff}
+.stat.k{background:#000;color:#fff}
+.stat.w{background:#fff}
+
+/* 03 story */
+.story .shot{border:1px solid rgba(255,255,255,.14);box-shadow:0 0 80px -30px rgba(108,72,255,.6)}
+.story .row{display:grid;grid-template-columns:1fr 1fr;gap:var(--g);margin-top:60px}
+.stack{position:relative}
+.pain{display:flex;gap:18px;align-items:center;padding:22px 24px}
+.pain p{font-size:17px;line-height:1.4;color:#D8D4EE}
+.pain .tile{flex:none}
+.arrowtile{display:flex;align-items:center;justify-content:center;gap:14px;font-size:15px;font-weight:500;color:#A6A1C2}
+
+/* 04 mark */
+.markgrid{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:330px 330px;gap:var(--g);margin-top:60px}
+.mk{border-radius:26px;position:relative;overflow:hidden;display:grid;place-items:center}
+.mk.big{grid-row:span 2;background:radial-gradient(70% 60% at 50% 60%,#2A1A78,#07060F 75%)}
+.mk.con{background:#0E0D18;border:1px solid rgba(255,255,255,.08)}
+.mk.lock{background:#fff;color:var(--ink)}
+.mk .cap{position:absolute;left:24px;bottom:20px;font-size:13px;font-weight:500;color:#8A84A8}
+.lockup{display:flex;align-items:center;gap:18px;font-size:46px;font-weight:800;letter-spacing:-.03em}
+.lockup img{width:70px}
+
+/* 05 system */
+.pal{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:var(--g);margin-top:60px;height:380px}
+.sw{border-radius:24px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.sw b{color:#fff;font-size:22px;font-weight:600;letter-spacing:-.02em}
+.chip{align-self:flex-start;padding:7px 13px;border-radius:99px;font-size:13px;font-weight:500;background:rgba(255,255,255,.18);backdrop-filter:blur(6px);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.sw.lt b{color:var(--ink)}
+.sw.lt .chip{background:rgba(11,10,20,.06);color:var(--ink);border-color:rgba(11,10,20,.1)}
+.sw::after{content:"";position:absolute;inset:0;background:linear-gradient(150deg,rgba(255,255,255,.22),transparent 40%);pointer-events:none}
+.typo{display:grid;grid-template-columns:1fr 1.1fr;gap:var(--g);margin-top:var(--g)}
+.spec{border-radius:24px;background:#000;color:#fff;padding:44px;position:relative;overflow:hidden;min-height:430px}
+.spec .aa{font-size:250px;font-weight:300;letter-spacing:-.05em;line-height:.9}
+.spec .beam{position:absolute;top:-40%;left:30%;width:260px;height:180%;background:linear-gradient(90deg,transparent,rgba(108,72,255,.35),transparent);transform:rotate(18deg);filter:blur(20px)}
+.weights{border-radius:24px;background:#fff;padding:44px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.weights div{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid rgba(11,10,20,.08);padding-bottom:16px}
+.weights div:last-child{border:0}
+.weights span{font-size:44px;letter-spacing:-.03em}
+.weights small{font-size:14px;font-weight:500;color:var(--muted)}
+
+/* 06 components */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--g);margin-top:60px}
+.bx{border-radius:24px;position:relative;overflow:hidden;padding:30px}
+.bx h4{font-size:14px;font-weight:500;color:#8A84A8;margin-bottom:22px}
+.icons{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.icons .tile{width:auto;height:auto;aspect-ratio:1;border-radius:16px}
+.icons .tile.o{background:#15131F;box-shadow:none;border:1px solid rgba(255,255,255,.1)}
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.plan{border-radius:18px;padding:24px 18px;text-align:center;background:linear-gradient(180deg,#1A1826,#0C0B13);border:1px solid rgba(255,255,255,.1);position:relative}
+.plan.pro{background:var(--v);border-color:var(--v);transform:translateY(-12px);box-shadow:0 30px 60px -20px rgba(108,72,255,.9)}
+.plan b{font-size:17px;font-weight:600}
+.plan p{font-size:12px;line-height:1.45;color:#AFA9CC;margin:12px 0 18px}
+.plan.pro p{color:#E6E0FF}
+.plan strong{display:block;font-size:24px;font-weight:300;letter-spacing:-.02em}
+.plan small{font-size:12px;color:#AFA9CC}
+.plan.pro small{color:#E6E0FF}
+.mkt{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.mcard{border-radius:18px;padding:26px 16px;text-align:center;background:linear-gradient(180deg,#1A1826,#0C0B13);border:1px solid rgba(255,255,255,.1);position:relative;overflow:hidden}
+.mcard::after{content:"";position:absolute;left:10%;right:10%;bottom:-40px;height:90px;border-radius:50%;background:rgba(108,72,255,.55);filter:blur(30px)}
+.mcard small{font-size:14px;font-weight:600;letter-spacing:.06em}
+.mcard i{display:block;width:10px;height:10px;border-radius:50%;background:var(--v2);margin:14px auto;box-shadow:0 0 12px var(--v)}
+.mcard b{display:block;font-size:30px;font-weight:300;letter-spacing:-.03em}
+.mcard span{display:block;font-size:12px;color:#AFA9CC;margin-top:8px}
+.tlpills{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tlpills .pill{background:var(--v);border-color:var(--v)}
+.tlpills .ln{flex:1;height:2px;background:linear-gradient(90deg,var(--v),transparent)}
+.mrk{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 16px}
+.mrk div img{width:44px;height:44px;object-fit:contain}
+.mrk div i{display:block;width:34px;height:3px;border-radius:2px;background:var(--v);margin:10px 0 10px}
+.mrk div p{font-size:12.5px;line-height:1.4;color:#AFA9CC}
+
+/* 07 showcase */
+.screen{margin-top:60px;border-radius:26px;padding:14px;background:#0B0A14;box-shadow:0 60px 120px -40px rgba(40,20,120,.6),0 0 0 1px rgba(11,10,20,.1)}
+.screen img{display:block;width:100%;border-radius:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:var(--g);margin-top:var(--g)}
+.capr{display:flex;justify-content:space-between;margin-top:16px;font-size:14px;font-weight:500;color:var(--muted)}
+
+/* 08 wall */
+.wallwrap{height:1060px;padding:0}
+.wallwrap .head{position:absolute;left:90px;top:100px;z-index:3}
+.wall{position:absolute;left:50%;top:56%;width:1900px;display:grid;grid-template-columns:repeat(4,1fr);gap:26px;transform:translate(-50%,-50%) rotateX(52deg) rotateZ(-32deg);transform-style:preserve-3d}
+.wall img{width:100%;border-radius:12px;display:block;border:1px solid rgba(255,255,255,.14);box-shadow:-24px 24px 40px rgba(0,0,0,.6)}
+.wall img.hl{outline:2px solid var(--v);box-shadow:-24px 24px 40px rgba(0,0,0,.6),0 0 60px rgba(108,72,255,.7)}
+.wallwrap .fade{position:absolute;inset:0;background:linear-gradient(180deg,#000 0%,rgba(0,0,0,.85) 18%,transparent 38%,transparent 80%,#000 100%);z-index:2;pointer-events:none}
+
+/* 09 outro */
+.outro{height:760px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(60% 55% at 50% 70%,#24186A,#000 75%)}
+.outro img.m{width:120px;margin-bottom:40px;filter:drop-shadow(0 0 30px rgba(108,72,255,.8))}
+.outro h2{font-size:110px}
+</style>
+</head>
+<body>
+<main class="page">
+<!-- 01 COVER -->
+<section class="band dark cover">
+  <div class="floor"></div>
+  <div class="word">SocialPosts.ai</div>
+  <div class="tl"><span class="pill"><i></i>Pitch Deck Design</span><span class="pill">AI · SaaS</span></div>
+  <div class="tr"><span class="pill">13 Slides</span><span class="pill">2023</span></div>
+
+  <img class="fslide" src="assets/slides/s05.jpg" style="left:-70px;top:300px;transform:perspective(1200px) rotateY(28deg) rotateZ(-2deg);opacity:.85" alt="">
+  <img class="fslide" src="assets/slides/s07.jpg" style="right:-70px;top:300px;transform:perspective(1200px) rotateY(-28deg) rotateZ(2deg);opacity:.85" alt="">
+
+  <div class="glow" style="left:400px;top:250px;width:600px;height:380px"></div>
+  <div class="iso">
+    <img class="rings" src="assets/img/rings.png" alt="">
+    <div class="slab"><img src="assets/img/mark-white.svg" alt=""></div>
+  </div>
+
+  <div class="card float" style="left:230px;top:200px"><div class="tile"><img src="assets/glyph/bot.png" alt=""></div><div><b>NLP Chatbot</b><span>Books, advises, orders</span></div></div>
+  <div class="card float" style="right:220px;top:180px"><div class="tile"><img src="assets/glyph/plus.png" alt=""></div><div><b>Automations</b><span>Schedule every post</span></div></div>
+  <div class="card float" style="right:300px;top:470px"><div class="tile"><img src="assets/glyph/gallery.png" alt=""></div><div><b>Content Creation</b><span>Posts + hashtags</span></div></div>
+
+  <div class="title">
+    <h1>SocialPosts.ai</h1>
+    <p>A pitch deck for an AI that writes, schedules and talks to your customers.</p>
+  </div>
+  <div class="bl">Presentation Design · Brand Visuals</div>
+  <div class="br">Seed Round Deck</div>
+</section>
+
+<!-- 02 OVERVIEW -->
+<section class="band light ov">
+  <div class="top">
+    <div>
+      <div class="kick">Overview</div>
+      <h2 style="margin-top:22px">A seed pitch that<br><em>feels like the product.</em></h2>
+    </div>
+    <p class="lead">SocialPosts.ai helps small businesses create and schedule social posts and answer customers with an NLP chatbot. The deck had to sell a technical product to investors in thirteen slides, so every slide borrows the product's own language: an isometric grid floor, glassy cards, a violet glow and one icon system.</p>
+  </div>
+  <div class="meta">
+    <div><small>Discipline</small><b>Pitch deck · Presentation design</b></div>
+    <div><small>Industry</small><b>AI · Social media SaaS</b></div>
+    <div><small>Deliverables</small><b>13-slide deck · PPTX + PDF</b></div>
+    <div><small>Tools</small><b>PowerPoint · Illustrator</b></div>
+  </div>
+  <div class="stats">
+    <div class="stat v"><span>Seed capital asked</span><b>$750K</b><div class="glow" style="right:-120px;top:-120px;width:340px;height:340px;opacity:.6;background:radial-gradient(closest-side,rgba(20,240,255,.5),transparent)"></div></div>
+    <div class="stat k"><span>Slides, one story</span><b>13</b></div>
+    <div class="stat w"><span>Core features pitched</span><b>03</b></div>
+  </div>
+</section>
+
+<!-- 03 STORY -->
+<section class="band dark story">
+  <div class="floor" style="height:55%"></div>
+  <div class="kick">Narrative</div>
+  <h2 style="margin-top:22px">Problem first.<br><em>Then the fix, in cards.</em></h2>
+  <div class="row">
+    <div class="stack">
+      <img class="shot" src="assets/slides/s02.jpg" alt="Problem slide">
+      <div class="capr" style="color:#77729A"><span>01 · Problem</span><span>Three pain points, three icons</span></div>
+    </div>
+    <div class="stack">
+      <img class="shot" src="assets/slides/s03.jpg" alt="Solution slide">
+      <div class="capr" style="color:#77729A"><span>02 · Solution</span><span>Features answer each pain</span></div>
+    </div>
+  </div>
+  <div class="row" style="grid-template-columns:1fr 1fr 1fr;margin-top:var(--g)">
+    <div class="card pain"><div class="tile"><img src="assets/glyph/clock.png" alt=""></div><p>No time to create content consistently</p></div>
+    <div class="card pain"><div class="tile"><img src="assets/glyph/chat.png" alt=""></div><p>Customer inquiries go unanswered</p></div>
+    <div class="card pain"><div class="tile"><img src="assets/glyph/heart.png" alt=""></div><p>Replies lack a personal touch</p></div>
+  </div>
+</section>
+
+<!-- 04 MARK -->
+<section class="band light">
+  <div class="kick">The Mark</div>
+  <h2 style="margin-top:22px">One loop, two halves.<br><em>Posting and replying.</em></h2>
+  <div class="markgrid">
+    <div class="mk big">
+      <div class="floor" style="height:60%"></div>
+      <div class="glow" style="width:520px;height:300px;top:300px"></div>
+      <div class="iso" style="top:330px;left:50%">
+        <img class="rings" src="assets/img/rings.png" alt="" style="width:440px;left:-220px;top:30px">
+        <div class="slab" style="left:-140px;top:-140px;width:280px;height:280px;border-radius:54px"><img src="assets/img/mark-white.svg" alt=""></div>
+      </div>
+      <span class="cap">App icon · isometric tile</span>
+    </div>
+    <div class="mk con">
+      <svg width="250" height="250" viewBox="0 0 250 250" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)">
+        <g fill="none" stroke="rgba(20,240,255,.5)" stroke-width="1" stroke-dasharray="4 5">
+          <circle cx="125" cy="125" r="112"/><circle cx="125" cy="125" r="62"/>
+          <line x1="0" y1="125" x2="250" y2="125"/><line x1="125" y1="0" x2="125" y2="250"/>
+          <line x1="20" y1="20" x2="230" y2="230"/>
+        </g>
+      </svg>
+      <img src="assets/img/mark-violet.svg" alt="" style="width:224px;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)">
+      <span class="cap">Construction · 180° symmetry</span>
+    </div>
+    <div class="mk lock">
+      <div class="lockup"><img src="assets/img/mark-violet.svg" alt="">SocialPosts.ai</div>
+      <span class="cap">Primary lockup</span>
+    </div>
+  </div>
+</section>
+
+<!-- 06 COMPONENTS -->
+<section class="band dark" style="background:#07060D;">
+  <div class="kick">Design Cards</div>
+  <h2 style="margin-top:22px">A kit of glass cards<br><em>that every slide reuses.</em></h2>
+  <div class="bento">
+    <div class="bx card" style="grid-column:span 7">
+      <h4>Business model · pricing cards</h4>
+      <div class="plans" style="margin-top:34px">
+        <div class="plan"><b>Basic</b><p>7 accounts<br>Content Generation<br>Chatbot Assistant<br>50 posts / month</p><strong>$29</strong><small>1 user</small></div>
+        <div class="plan pro"><b>Pro</b><p>15 accounts<br>Content Generation<br>Chatbot Assistant<br>250 posts / month</p><strong>$79</strong><small>3 users</small></div>
+        <div class="plan"><b>Business</b><p>50 accounts<br>Content Generation<br>Chatbot Assistant<br>1,000 posts / month</p><strong>$199</strong><small>10 users</small></div>
+        <div class="plan"><b>Enterprise</b><p>100 accounts<br>Content Generation<br>Chatbot Assistant<br>Unlimited posts</p><strong>$499</strong><small>15 users</small></div>
+      </div>
+    </div>
+    <div class="bx card" style="grid-column:span 5">
+      <h4>Icon tiles · 64px violet squares</h4>
+      <div class="icons">
+        <div class="tile"><img src="assets/glyph/hotel.png" alt=""></div>
+        <div class="tile"><img src="assets/glyph/cart.png" alt=""></div>
+        <div class="tile o"><img src="assets/glyph/shield.png" alt=""></div>
+        <div class="tile"><img src="assets/glyph/bag.png" alt=""></div>
+        <div class="tile o"><img src="assets/glyph/finance.png" alt=""></div>
+        <div class="tile"><img src="assets/glyph/clock.png" alt=""></div>
+        <div class="tile o"><img src="assets/glyph/chat.png" alt=""></div>
+        <div class="tile"><img src="assets/glyph/heart.png" alt=""></div>
+        <div class="tile"><img src="assets/glyph/plus.png" alt=""></div>
+        <div class="tile o"><img src="assets/glyph/gallery.png" alt=""></div>
+        <div class="tile"><img src="assets/glyph/bot.png" alt=""></div>
+        <div class="tile o"><img src="assets/img/mark-white.svg" alt="" style="width:58%;height:58%"></div>
+      </div>
+    </div>
+    <div class="bx card" style="grid-column:span 5">
+      <h4>Market size · stat cards</h4>
+      <div class="mkt">
+        <div class="mcard"><small>TAM</small><i></i><b>$119.8B</b><span>AI market, 2022</span></div>
+        <div class="mcard"><small>SAM</small><i></i><b>$15.7B</b><span>NLP market, 2022</span></div>
+        <div class="mcard"><small>SOM</small><i></i><b>$157M</b><span>1% of NLP</span></div>
+      </div>
+    </div>
+    <div class="bx card" style="grid-column:span 7">
+      <h4>Marketing strategy · line icons with violet ticks</h4>
+      <div class="mrk">
+        <div><img src="assets/glyph/m-content.png" alt=""><i></i><p>Content marketing</p></div>
+        <div><img src="assets/glyph/m-influencer.png" alt=""><i></i><p>Influencer marketing</p></div>
+        <div><img src="assets/glyph/m-email.png" alt=""><i></i><p>Email campaigns</p></div>
+        <div><img src="assets/glyph/m-ads.png" alt=""><i></i><p>Paid social ads</p></div>
+        <div><img src="assets/glyph/m-seo.png" alt=""><i></i><p>Search optimisation</p></div>
+        <div><img src="assets/glyph/m-events.png" alt=""><i></i><p>Industry events</p></div>
+        <div><img src="assets/glyph/m-referral.png" alt=""><i></i><p>Referral programs</p></div>
+        <div><img src="assets/glyph/m-partner.png" alt=""><i></i><p>Partnerships</p></div>
+      </div>
+    </div>
+    <div class="bx card" style="grid-column:span 12;padding:26px 30px">
+      <div class="tlpills"><h4 style="margin:0 14px 0 0">Timeline · pill nodes</h4>
+        <span class="pill">Month 1–2</span><span class="ln"></span><span class="pill">Month 3</span><span class="ln"></span><span class="pill">Month 4–5</span><span class="ln"></span><span class="pill">Month 6</span><span class="ln"></span><span class="pill">Month 7–8</span><span class="ln"></span><span class="pill">Month 9</span><span class="ln"></span><span class="pill">Month 10–11</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 SYSTEM -->
+<section class="band light">
+    <div class="kick">Visual System</div>
+  <h2 style="margin-top:22px">Dark ground,<br><em>violet signal.</em></h2>
+  <div class="pal">
+    <div class="sw" style="background:var(--v)"><span class="chip">#6C48FF</span><b>Signal Violet</b></div>
+    <div class="sw" style="background:linear-gradient(160deg,#14F0FF,#6C4EFF)"><span class="chip">#14F0FF</span><b>Pulse Cyan</b></div>
+    <div class="sw" style="background:#16151F;border:1px solid rgba(255,255,255,.1)"><span class="chip">#16151F</span><b>Glass</b></div>
+    <div class="sw" style="background:#000;border:1px solid rgba(255,255,255,.14)"><span class="chip">#000000</span><b>Void</b></div>
+    <div class="sw lt" style="background:#fff;color:var(--ink)"><span class="chip">#F1EEFF</span><b>Mist</b></div>
+  </div>
+  <div class="typo">
+    <div class="spec" style="background:#0E0D18;border:1px solid rgba(255,255,255,.08)">
+      <div class="beam"></div>
+      <div style="position:relative">
+        <div class="kick" style="color:#8A84A8">Typeface</div>
+        <div class="aa" style="margin-top:30px">Aa</div>
+        <div style="font-size:40px;font-weight:300;letter-spacing:-.02em;margin-top:10px">Mulish</div>
+        <div style="font-size:15px;color:#8A84A8;margin-top:10px;font-weight:500">Light titles, wide air, quiet numbers</div>
+      </div>
+    </div>
+    <div class="weights">
+      <div><span style="font-weight:300">Market Size</span><small>Light 300 · Titles</small></div>
+      <div><span style="font-weight:400">$119.78B</span><small>Regular 400 · Figures</small></div>
+      <div><span style="font-weight:600">Pro Plan</span><small>SemiBold 600 · Labels</small></div>
+      <div><span style="font-weight:800">SocialPosts.ai</span><small>ExtraBold 800 · Wordmark</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 WALL -->
+<section class="band dark wallwrap">
+  <div class="wall">
+    <img src="assets/slides/s02.jpg" alt=""><img src="assets/slides/s03.jpg" alt=""><img src="assets/slides/s04.jpg" alt=""><img src="assets/slides/s06.jpg" alt="">
+    <img src="assets/slides/s07.jpg" alt=""><img class="hl" src="assets/slides/s01.jpg" alt=""><img src="assets/slides/s05.jpg" alt=""><img src="assets/slides/s08.jpg" alt="">
+    <img src="assets/slides/s09.jpg" alt=""><img src="assets/slides/s11.jpg" alt=""><img src="assets/slides/s12.jpg" alt=""><img src="assets/slides/s13.jpg" alt="">
+  </div>
+  <div class="fade"></div>
+  <div class="head">
+    <div class="kick">Full Deck</div>
+    <h2 style="margin-top:22px">Thirteen slides,<br><em>one system.</em></h2>
+  </div>
+</section>
+
+<!-- 07 SHOWCASE -->
+<section class="band light">
+  <div class="kick">Slides</div>
+  <h2 style="margin-top:22px">Numbers that sit<br><em>on the same floor.</em></h2>
+  <div class="screen"><img src="assets/slides/s05.jpg" alt="Business model slide"></div>
+  <div class="capr"><span>Business Model</span><span>The Pro plan lifts out in solid violet</span></div>
+  <div class="two">
+    <div><img class="shot" src="assets/slides/s07.jpg" alt=""><div class="capr"><span>Market Size</span><span>Glowing stat cards</span></div></div>
+    <div><img class="shot" src="assets/slides/s09.jpg" alt=""><div class="capr"><span>Financial Projections</span><span>Violet rail table</span></div></div>
+  </div>
+  <div class="two">
+    <div><img class="shot" src="assets/slides/s11.jpg" alt=""><div class="capr"><span>The Ask</span><span>One figure, five branches</span></div></div>
+    <div><img class="shot" src="assets/slides/s04.jpg" alt=""><div class="capr"><span>Target Market</span><span>Five industries, five tiles</span></div></div>
+  </div>
+</section>
+
+<!-- 09 OUTRO -->
+<section class="band dark outro">
+  <div class="floor" style="height:60%"></div>
+  <img class="m" src="assets/img/mark-white.svg" alt="">
+  <h2>Thank you<em>.</em></h2>
+  <div style="display:flex;gap:10px;margin-top:34px"><span class="pill"><i></i>SocialPosts.ai</span><span class="pill">Pitch Deck Design</span></div>
+</section>
+
+</main>
+</body>
+</html>

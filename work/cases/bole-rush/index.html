@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bolè Rush case study</title>
+<meta name="claude:search" content="A Behance-style brand identity case study for Bolè Rush, a roadside grill from Delta State, Nigeria that sells roasted plantain (bole), grilled fish and roasted yam with flavoured sauces. Orange, yellow, red and cream bands of rounded tiles with food photography, the hand-lettered logo and its lè mark, colour and type, sauce lid system, packaging, billboard, print, social, delivery scooter and crew apparel.">
+<style>
+@font-face{font-family:Fredoka;src:url(assets/fonts/fredoka.woff2) format('woff2');font-weight:300 700;font-display:swap}
+@font-face{font-family:Montserrat;src:url(assets/fonts/montserrat.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--or:#FF4F20;--ye:#FFCC00;--re:#B00000;--cr:#FFF4E2;--cr2:#FBE6C6;--ch:#1C0D07;--ch2:#2A150C;--mut:#B98C74;--r:32px;--g:20px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ch);color:#fff;font:500 17px/1.6 Montserrat,system-ui,sans-serif;letter-spacing:-.01em;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Fredoka,Montserrat,sans-serif;font-weight:600;line-height:1.02;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(34px,4.6vw,64px)}
+h3{font-size:26px}
+h2 span{color:var(--mut)}
+p{margin:0 0 1em;max-width:58ch;color:#EAD7C8;font-weight:500}
+.band{padding:clamp(44px,6.4vw,96px) max(3vw,14px)}
+.dk{background:var(--ch)}
+.lt{background:var(--cr);color:var(--ch)}
+.lt p{color:#6A4A39}.lt h2 span{color:#C99B7A}
+.orb{background:var(--or)}
+.orb h2 span{color:#FFD9B8}
+.in{max-width:1400px;margin:0 auto;display:grid;gap:var(--g)}
+.mod{display:grid;gap:var(--g)}
+.tile{border-radius:var(--r);background:var(--ch2);position:relative;overflow:hidden;padding:clamp(28px,4.2vw,60px)}
+.lt .tile{background:#fff}
+.tile.n{padding:0}
+.tile.n>img{width:100%;height:100%;object-fit:cover}
+.col{display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.T-or{background:var(--or)!important;color:#fff}.T-or p{color:#FFE7D6}.T-or h2 span{color:#FFD0B0}
+.T-ye{background:var(--ye)!important;color:var(--ch)}.T-ye p{color:#5A3A12}.T-ye h2 span{color:#B07A00}
+.T-re{background:var(--re)!important;color:#fff}.T-re p{color:#FFD9D0}
+.T-wh{background:#fff!important;color:var(--ch)}.T-wh p{color:#6A4A39}
+.T-cr{background:var(--cr2)!important;color:var(--ch)}.T-cr p{color:#6A4A39}
+.T-ch{background:var(--ch)!important;color:#fff}
+.pill{display:inline-block;font-size:13px;font-weight:500;padding:7px 15px;border-radius:999px;background:#ffffff14;border:1px solid #ffffff2e;color:#fff;white-space:nowrap;letter-spacing:0}
+.lt .pill,.T-wh .pill,.T-cr .pill,.T-ye .pill{background:#1C0D070a;border-color:#1C0D0722;color:#4A2E20}
+.T-re .pill,.T-or .pill,.T-ch .pill{background:#ffffff1c!important;border-color:#ffffff40!important;color:#fff!important}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.cap{position:absolute;left:22px;bottom:22px;z-index:3}
+.cap .pill{background:#1C0D07b8;border-color:#ffffff30;color:#fff;backdrop-filter:blur(6px)}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;opacity:.75;margin-bottom:18px}
+.slot{border:2px dashed #ffffff40;display:flex;align-items:center;justify-content:center;text-align:center;color:#ffffffa0;font-size:15px;padding:30px}
+.lt .slot{border-color:#1C0D0730;color:#8a6a58}
+.behance .slot{display:none}
+
+/* cover */
+.cover{background:var(--or);padding:0;position:relative;overflow:hidden;min-height:min(920px,100vw)}
+.cover .word{position:absolute;left:-1vw;bottom:-6vw;font:700 31vw/0.8 Fredoka;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:2px #FFFFFF55;white-space:nowrap;pointer-events:none}
+.cover .wrap{position:relative;max-width:1400px;margin:0 auto;padding:clamp(40px,5vw,72px) max(3vw,14px);display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;min-height:inherit}
+.cover .logo3d{width:min(520px,86%);margin-bottom:40px;filter:drop-shadow(0 24px 40px #8a200044)}
+.cover h1{font-size:clamp(40px,5.2vw,78px);color:#fff}
+.cover h1 b{color:var(--ye);font-weight:600}
+.cover .plate{position:relative;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 50px 100px #6b160044;border:14px solid var(--ye)}
+.cover .plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.35)}
+.cover .chip{position:absolute;z-index:3;border-radius:22px;background:#fff;color:var(--ch);padding:14px 18px;font:600 15px/1.25 Montserrat;box-shadow:0 20px 40px #6b160033;display:flex;gap:12px;align-items:center}
+.cover .chip i{width:34px;height:34px;border-radius:50%;flex:none}
+.stamp{width:150px;height:150px;border-radius:50%;background:var(--ye);color:var(--re);font:800 22px/1.05 Montserrat;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-12deg);letter-spacing:.01em}
+
+/* logo */
+.logo-stage{display:flex;align-items:center;justify-content:center;min-height:560px}
+.logo-stage img{width:min(640px,80%)}
+.grid-bg{background-image:linear-gradient(#1C0D070d 1px,transparent 1px),linear-gradient(90deg,#1C0D070d 1px,transparent 1px);background-size:40px 40px}
+.note{position:absolute;font:500 14px/1.3 Montserrat;color:#6A4A39;display:flex;gap:10px;align-items:center}
+.note:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--or);flex:none}
+.tile.var>img{height:auto;object-fit:contain}
+.tile.var{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:12%}
+.var img{width:100%}
+
+/* pattern */
+.pat{background-color:#fff;background-image:url(assets/img/mark-orange.png);background-size:110px auto;background-repeat:space}
+.pat-y{background-color:var(--ye);background-image:url(assets/img/mark-red.png);background-size:90px auto}
+.pat-o{background-color:var(--or);background-image:url(assets/img/mark-yellow.png);background-size:88px auto}
+.pat-r{background-color:var(--re);background-image:url(assets/img/mark-white.png);background-size:70px auto}
+.pat-o,.pat-r,.pat-y{background-repeat:space}
+
+/* colour */
+.sw{border-radius:var(--r);padding:28px;display:flex;flex-direction:column;justify-content:space-between;min-height:320px;font-weight:500}
+.sw b{font:600 28px/1.05 Fredoka;letter-spacing:-.02em;display:block}
+.hex{display:inline-block;font-size:13px;padding:6px 12px;border-radius:999px;background:#ffffff26;border:1px solid #ffffff40;margin-top:10px}
+.sw.lt-sw .hex{background:#1C0D070d;border-color:#1C0D0720}
+
+/* type */
+.spec{font-family:Fredoka;font-weight:600;font-size:clamp(90px,13vw,200px);line-height:.85;letter-spacing:-.03em}
+.glyphs{font:600 clamp(26px,2.6vw,40px)/1.3 Fredoka;letter-spacing:.02em;word-break:break-all;color:#C99B7A}
+
+/* sauces */
+.lid{aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;box-shadow:inset 0 0 0 10px #ffffff30,0 30px 50px #00000030;padding:14%}
+.lid img{width:56%;margin-bottom:10px}
+.lid b{font:600 clamp(18px,1.9vw,26px)/1.05 Fredoka;letter-spacing:-.01em}
+.lid small{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin-top:8px}
+.heat{display:flex;gap:4px;margin-top:10px}.heat i{width:9px;height:9px;border-radius:50%;background:currentColor;opacity:.25}.heat i.on{opacity:1}
+
+/* packaging flats */
+.box-lid{aspect-ratio:1.35;border-radius:18px;position:relative;box-shadow:0 30px 60px #00000035;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.box-lid{background:var(--or)}.box-lid:before{content:"";position:absolute;inset:0;background:url(assets/img/mark-yellow.png) 0 0/64px auto space;opacity:.18}.box-lid .lg{width:56%;position:relative;z-index:2}
+.box-lid:after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,#ffffff30,transparent 40%,#00000018)}
+.cup{width:58%;aspect-ratio:.78;margin:0 auto;clip-path:polygon(0 0,100% 0,86% 100%,14% 100%);display:flex;align-items:center;justify-content:center;position:relative}
+.cup:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#00000022,transparent 30%,#ffffff35 55%,transparent 70%,#00000028)}
+.cup img{width:62%;position:relative;z-index:2}
+.cupl{height:22px;width:66%;margin:0 auto 4px;border-radius:12px 12px 4px 4px;background:#fff;box-shadow:0 6px 0 #00000014}
+.wrap-paper{border-radius:14px;transform:rotate(-6deg);box-shadow:0 30px 60px #00000030;aspect-ratio:1}
+.seal{border-radius:50%;aspect-ratio:1;display:flex;align-items:center;justify-content:center;text-align:center;font:800 13px/1.15 Montserrat;letter-spacing:.08em}
+
+/* lifestyle collage */
+.stack{position:relative;min-height:760px}
+.stack figure{position:absolute;margin:0;border-radius:24px;overflow:hidden;box-shadow:0 40px 80px #00000055;border:8px solid #fff}
+.stack figure img{width:100%;height:100%;object-fit:cover}
+
+/* menu */
+.menu-row{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px dashed #ffffff30;padding:14px 0;font-weight:500}
+.menu-row b{font:600 24px Fredoka;letter-spacing:-.01em}
+.T-ye .menu-row,.lt .menu-row{border-color:#1C0D0730}
+.T-or .menu-row{border-color:#ffffff45!important}
+
+/* outro */
+.outro{text-align:center;padding:clamp(70px,10vw,160px) 20px}
+.outro img{width:min(560px,80%);margin:0 auto 34px}
+.outro h2{color:#fff}
+
+@media (max-width:900px){
+ .cover .wrap{grid-template-columns:1fr}
+ .mod{grid-template-columns:1fr!important}
+ .mod>*{grid-column:auto!important;grid-row:auto!important}
+ .stack{min-height:auto;display:grid;gap:14px}.stack figure{position:relative;inset:auto!important;width:auto!important;height:auto!important;transform:none!important}
+ .note{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- 01 COVER -->
+<section class="cover band" id="s01">
+  <div class="word">Bolè</div>
+  <div class="wrap">
+    <div>
+      <img class="logo3d" src="assets/img/logo-yw.png" alt="Bolè Rush logo">
+      <div class="pills" style="margin-bottom:26px"><span class="pill">Brand identity</span><span class="pill">Packaging</span><span class="pill">Out of home</span><span class="pill">Delta State, Nigeria</span></div>
+      <h1>Roadside bole, <b>dressed up</b> for the whole of Delta.</h1>
+    </div>
+    <div style="position:relative">
+      <div class="plate"><img src="assets/photo/flatlay.jpg" alt="Roasted plantain, roasted yam and grilled fish with four sauces"></div>
+      <div class="chip" style="left:-6%;top:12%"><i style="background:var(--or)"></i>Roasted plantain</div>
+      <div class="chip" style="right:-2%;top:44%"><i style="background:#7A4A2A"></i>Grilled fish</div>
+      <div class="chip" style="left:2%;bottom:10%"><i style="background:var(--ye)"></i>Five house sauces</div>
+      <div class="stamp" style="position:absolute;right:4%;bottom:-2%">HOT OFF<br>THE<br>GRILL</div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 OVERVIEW -->
+<section class="band lt" id="s02">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1.35fr 1fr">
+      <div class="tile col">
+        <div>
+          <div class="eyebrow">Overview</div>
+          <h2>Bole is street food. <span>Bolè Rush makes it a name people ask for.</span></h2>
+        </div>
+        <div>
+          <p>Bolè Rush grills ripe plantain, fish and yam over open charcoal and serves them with a line-up of house sauces. It started as one roadside grill in Delta State and has grown into one of the most talked-about bole spots in the state.</p>
+          <p style="margin:0">The identity had to feel as warm and loud as the grill itself, work on a tent canopy and a sauce lid alike, and still read clearly from a moving okada.</p>
+        </div>
+      </div>
+      <div class="tile n" style="min-height:560px"><img src="assets/photo/grill.jpg" alt="Plantain and fish charring on a charcoal grill"><div class="cap"><span class="pill">Charcoal, smoke and patience</span></div></div>
+    </div>
+    <div class="mod" style="grid-template-columns:repeat(4,1fr)">
+      <div class="tile T-or"><div class="eyebrow">Sector</div><h3>Food &amp; street dining</h3></div>
+      <div class="tile T-ye"><div class="eyebrow">Based in</div><h3>Delta State, Nigeria</h3></div>
+      <div class="tile"><div class="eyebrow" style="color:#B98C74">On the grill</div><h3>Bole, fish, yam &amp; sauces</h3></div>
+      <div class="tile T-ch"><div class="eyebrow">Scope</div><h3>Logo, system, packaging, OOH</h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 FOOD -->
+<section class="band dk" id="s03">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <h2>Plantain, fish, yam. <span>And the sauce that ties it all together.</span></h2>
+      <p style="justify-self:end">Everything starts with the plate. We built the brand around what customers actually queue for: plantain caramelised on the coals, fish blistered and dressed with onion and coconut, and yam roasted soft inside.</p>
+    </div>
+    <div class="mod" style="grid-template-columns:1.6fr 1fr;grid-template-rows:auto auto">
+      <div class="tile n" style="grid-row:span 2;min-height:640px"><img src="assets/photo/flatlay.jpg" alt="Overhead plate of bole, yam and fish with sauces"><div class="cap"><span class="pill">The full plate</span></div></div>
+      <div class="tile T-ye col">
+        <div class="eyebrow">The menu</div>
+        <div>
+          <div class="menu-row"><b>Bole</b><span>Roasted ripe plantain</span></div>
+          <div class="menu-row"><b>Fish</b><span>Catfish &amp; tilapia</span></div>
+          <div class="menu-row"><b>Yam</b><span>Fire-roasted</span></div>
+          <div class="menu-row" style="border:0"><b>Sauce</b><span>Five house flavours</span></div>
+        </div>
+      </div>
+      <div class="tile n" style="min-height:300px"><img src="assets/photo/woman.jpg" alt="Woman biting roasted plantain at a roadside grill" style="object-position:62% 40%"><div class="cap"><span class="pill">First bite</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 LOGO -->
+<section class="band lt" id="s04">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1.1fr;align-items:end">
+      <h2>A wordmark with <span>a little smoke in it.</span></h2>
+      <p>Bolè is drawn as one loose, hand-led line, the way smoke curls up off the grill. The flick on the B and the tail of the è move like a cook's wrist turning plantain. The accent sits on top like a slice of bole, and Rush leans forward in a sturdy rounded sans.</p>
+    </div>
+    <div class="tile grid-bg logo-stage" style="position:relative">
+      <img src="assets/img/logo-orange.png" alt="Bolè Rush primary logo">
+      <div class="note" style="left:7%;top:16%">Swash on the B, like rising smoke</div>
+      <div class="note" style="right:9%;top:11%">Accent as a slice of plantain</div>
+      <div class="note" style="left:9%;bottom:14%">One continuous, hand-led stroke</div>
+      <div class="note" style="right:7%;bottom:12%">Rush tilts forward: speed, takeaway</div>
+    </div>
+    <div class="mod" style="grid-template-columns:repeat(3,1fr)">
+      <div class="tile n T-wh" style="aspect-ratio:4/3"><img src="assets/img/logo-3d.jpg" alt="3D logo" style="width:100%;height:100%;object-fit:cover;transform:scale(1.25)"></div>
+      <div class="tile n var T-or"><img src="assets/img/logo-yw.png" alt=""></div>
+      <div class="tile n var T-ye"><img src="assets/img/logo-redmono.png" alt=""></div>
+      <div class="tile n var T-re"><img src="assets/img/logo-yellowmono.png" alt=""></div>
+      <div class="tile n var T-ch"><img src="assets/img/logo-orange.png" alt=""></div>
+      <div class="tile n var T-cr"><img src="assets/img/logo-dark.png" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 MARK & PATTERN -->
+<section class="band orb" id="s05">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1.5fr">
+      <div class="tile T-ye col" style="min-height:520px">
+        <div>
+          <div class="eyebrow">The mark</div>
+          <h2>Lè. <span>The tail of the logo, on its own.</span></h2>
+        </div>
+        <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:20px">
+          <p style="margin:0">Lifted straight from the wordmark, the lè curl works as an icon, a stamp and a repeat pattern for wraps, bags and liners.</p>
+          <img src="assets/img/mark-red.png" alt="lè mark" style="width:150px;flex:none">
+        </div>
+      </div>
+      <div class="tile n pat" style="min-height:520px;background-size:120px auto"></div>
+    </div>
+    <div class="mod" style="grid-template-columns:1fr 1.3fr 1fr">
+      <div class="tile n pat-r" style="min-height:320px"></div>
+      <div class="tile n pat-y" style="min-height:320px"></div>
+      <div class="tile n pat-o" style="min-height:320px;box-shadow:inset 0 0 0 2px #ffffff30"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 COLOUR -->
+<section class="band dk" id="s06">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <h2>Colours taken <span>straight off the grill.</span></h2>
+      <p style="justify-self:end">Orange for the coals, yellow for ripe plantain, red for pepper sauce, cream for coconut and onion, and a charcoal brown to ground it all. Orange and yellow lead; red and charcoal are accents.</p>
+    </div>
+    <div class="mod" style="grid-template-columns:1.6fr 1.2fr 1fr 1fr 1fr">
+      <div class="sw" style="background:var(--or);min-height:420px"><span class="eyebrow" style="margin:0">Primary</span><div><b>Grill Orange</b><span class="hex">#FF4F20</span></div></div>
+      <div class="sw lt-sw" style="background:var(--ye);color:var(--ch)"><span class="eyebrow" style="margin:0">Primary</span><div><b>Plantain Yellow</b><span class="hex">#FFCC00</span></div></div>
+      <div class="sw" style="background:var(--re)"><span class="eyebrow" style="margin:0">Accent</span><div><b>Pepper Red</b><span class="hex">#B00000</span></div></div>
+      <div class="sw lt-sw" style="background:var(--cr);color:var(--ch)"><span class="eyebrow" style="margin:0">Base</span><div><b>Coconut Cream</b><span class="hex">#FFF4E2</span></div></div>
+      <div class="sw" style="background:#3A1E12"><span class="eyebrow" style="margin:0">Base</span><div><b>Charcoal</b><span class="hex">#1C0D07</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 TYPE -->
+<section class="band lt" id="s07">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1.4fr 1fr">
+      <div class="tile T-ye col" style="min-height:540px">
+        <div class="eyebrow">Display · Fredoka SemiBold</div>
+        <div class="spec">Aa Bb<br><span style="color:var(--or)">Gg Rr</span></div>
+        <div class="glyphs" style="color:#B07A00">ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789 &amp;?!</div>
+      </div>
+      <div class="mod">
+        <div class="tile col">
+          <div class="eyebrow" style="color:#B98C74">Supporting · Montserrat</div>
+          <div style="font:600 42px/1.05 Montserrat;letter-spacing:-.02em">ORDER NOW.<br><span style="font-weight:500;color:#B98C74">Call or WhatsApp.</span></div>
+        </div>
+        <div class="tile T-or col">
+          <p style="margin:0;color:#fff;font-size:15px">Fredoka's soft round ends echo the stroke of the wordmark and the Rush lettering. Montserrat carries prices, menus and the loud, all-caps calls to action you see on the street.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 SAUCES -->
+<section class="band dk" id="s08">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <h2>Five sauces, <span>five lids.</span></h2>
+      <p style="justify-self:end">Every sauce gets its own colour and heat rating on the lid, so a vendor can pack an order in seconds and a customer can tell their pots apart at a glance.</p>
+    </div>
+    <div class="mod" style="grid-template-columns:repeat(5,1fr);padding:10px 0">
+      <div class="lid" style="background:var(--re);color:#fff"><img src="assets/img/mark-white.png" alt=""><b>Ata Dindin</b><small>Fried pepper</small><div class="heat"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div>
+      <div class="lid" style="background:var(--or);color:#fff"><img src="assets/img/mark-yellow.png" alt=""><b>Palm &amp; Onion</b><small>House classic</small><div class="heat"><i class="on"></i><i class="on"></i><i></i><i></i></div></div>
+      <div class="lid" style="background:var(--ye);color:var(--ch)"><img src="assets/img/mark-red.png" alt=""><b>Yellow Fire</b><small>Scotch bonnet</small><div class="heat"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div>
+      <div class="lid" style="background:#3E7A2A;color:#fff"><img src="assets/img/mark-yellow.png" alt=""><b>Green Pepper</b><small>Fresh &amp; zesty</small><div class="heat"><i class="on"></i><i class="on"></i><i></i><i></i></div></div>
+      <div class="lid" style="background:var(--cr);color:var(--ch)"><img src="assets/img/mark-orange.png" alt=""><b>Groundnut</b><small>Mild &amp; nutty</small><div class="heat"><i class="on"></i><i></i><i></i><i></i></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 09 PACKAGING -->
+<section class="band lt" id="s09">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1.1fr;align-items:end">
+      <h2>Packed to travel. <span>Branded to be seen.</span></h2>
+      <p>The takeaway range is built from three moves: a loud colour, the lè pattern and the logo. Boxes, wraps, cups and carrier bags stay instantly recognisable on a desk, in a car or on the back of a bike.</p>
+    </div>
+    <div class="mod" style="grid-template-columns:1.25fr 1fr">
+      <div class="tile n" style="min-height:620px"><img src="assets/img/bag.jpg" alt="Bolè Rush patterned carrier bag on yellow"><div class="cap"><span class="pill">Carrier bag</span></div></div>
+      <div class="tile T-or" style="display:flex;align-items:center;justify-content:center">
+        <div style="width:82%">
+          <div class="box-lid"><img class="lg" src="assets/img/logo-yw.png" alt=""></div>
+          <div style="text-align:center;margin-top:28px"><span class="pill">Takeaway box lid</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="mod" style="grid-template-columns:1fr 1fr 1.2fr">
+      <div class="tile T-ye" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:440px">
+        <div class="cupl"></div>
+        <div class="cup" style="background:#fff"><img src="assets/img/logo-orange.png" alt=""></div>
+        <div style="margin-top:26px"><span class="pill">Drink cup</span></div>
+      </div>
+      <div class="tile T-re" style="display:flex;flex-direction:column;align-items:center;justify-content:center">
+        <div class="wrap-paper pat" style="width:72%;background-size:56px auto"></div>
+        <div style="margin-top:34px"><span class="pill">Greaseproof wrap</span></div>
+      </div>
+      <div class="tile T-cr" style="display:grid;grid-template-columns:1fr 1fr;gap:18px;align-content:center">
+        <div class="seal" style="background:var(--or);color:#fff">HOT FROM<br>DELTA</div>
+        <div class="seal" style="background:var(--ch);color:var(--ye)">SEALED<br>FRESH</div>
+        <div class="seal" style="background:var(--ye);color:var(--re)">EXTRA<br>PEPPER</div>
+        <div class="seal" style="background:#fff;color:var(--or)">THANK<br>YOU!</div>
+        <div style="grid-column:span 2;text-align:center;margin-top:8px"><span class="pill">Seal stickers</span></div>
+      </div>
+    </div>
+    <div class="tile n" style="aspect-ratio:3/2"><img src="assets/photo/pack-set.jpg" alt="Bolè Rush takeaway set: bag, cup, tray, sauce pots and box"><div class="cap"><span class="pill">The takeaway set</span></div></div>
+    <div class="mod" style="grid-template-columns:1.3fr 1fr">
+      <div class="tile n" style="min-height:560px"><img src="assets/photo/pack-red.jpg" alt="Open box of bole and fish beside a branded lid, cup and colour-coded sauce pots"><div class="cap"><span class="pill">Box, lid and sauce pots</span></div></div>
+      <div class="tile n" style="min-height:560px"><img src="assets/photo/wrap.jpg" alt="Bole and fish on lè-patterned greaseproof wrap" style="object-position:30% 50%"><div class="cap"><span class="pill">Greaseproof wrap</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 09b STAND -->
+<section class="band T-ye" id="s09b" style="background:var(--ye);color:var(--ch)">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <h2>Where it all <span style="color:#B07A00">started: the roadside.</span></h2>
+      <p style="justify-self:end;color:#5A3A12">The grill stand is the brand's first and best billboard. An orange canopy you can spot from down the road, a valance that says what's on the grill, and a counter banner that does the selling.</p>
+    </div>
+    <div class="tile n" style="aspect-ratio:3/2"><img src="assets/photo/stand-day.jpg" alt="Bolè Rush roadside grill stand with orange canopy and branded banner"><div class="cap"><span class="pill">Roadside stand, day</span></div></div>
+    <div class="mod" style="grid-template-columns:1.5fr 1fr">
+      <div class="tile n" style="min-height:520px"><img src="assets/photo/stand-night.jpg" alt="Bolè Rush grill stand at night under a single bulb"><div class="cap"><span class="pill">After dark</span></div></div>
+      <div class="tile T-or col">
+        <div class="eyebrow">Stand kit</div>
+        <div>
+          <div class="menu-row"><b>Canopy</b><span>Grill Orange</span></div>
+          <div class="menu-row"><b>Valance</b><span>Logo + menu</span></div>
+          <div class="menu-row"><b>Banner</b><span>Offer + order line</span></div>
+          <div class="menu-row" style="border:0"><b>Crew</b><span>Apron + bucket hat</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 STREET -->
+<section class="band dk" id="s10">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <h2>Loud enough <span>for the expressway.</span></h2>
+      <p style="justify-self:end">Out of home leans on one rule: a big bite, a big logo and a single line. The billboard reads in the two seconds a driver gets on the way into Warri.</p>
+    </div>
+    <div class="tile n" style="aspect-ratio:3/2"><img src="assets/img/billboard.jpg" alt="Bolè Rush billboard over a busy road in Warri"><div class="cap"><span class="pill">48-sheet billboard, Warri</span></div></div>
+    <div class="mod" style="grid-template-columns:1.25fr 1fr">
+      <div class="tile n" style="aspect-ratio:4/3"><img src="assets/img/print-banner.jpg" alt="Print banner with extras and pick-up information"><div class="cap"><span class="pill">Print banner</span></div></div>
+      <div class="tile n"><img src="assets/img/social-post.jpg" alt="Order now social post"><div class="cap"><span class="pill">Social post</span></div></div>
+    </div>
+    <div class="tile n T-or" style="padding:0;aspect-ratio:2400/820"><img src="assets/img/billboard-art.jpg" alt="Billboard artwork flat"></div>
+  </div>
+</section>
+
+<!-- 11 DELIVERY -->
+<section class="band orb" id="s11">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1.5fr 1fr">
+      <div class="tile n" style="min-height:620px"><img src="assets/img/scooter.jpg" alt="Delivery scooter with a branded Bolè Rush box"></div>
+      <div class="tile T-ye col">
+        <div>
+          <div class="eyebrow">Rush delivery</div>
+          <h2>The Rush <span>is the promise.</span></h2>
+        </div>
+        <div>
+          <p>Bole is best eaten hot. The delivery box carries the brand through town, with the logo on every side and the order line on the back.</p>
+          <div class="pills"><span class="pill">Delivery box</span><span class="pill">Rider kit</span><span class="pill">Order on WhatsApp</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="mod" style="grid-template-columns:1fr 1.55fr">
+      <div class="tile n" style="min-height:700px"><img src="assets/photo/rider.jpg" alt="Rider in an orange jacket carrying a Bolè Rush delivery box through Warri traffic"><div class="cap"><span class="pill">On the road</span></div></div>
+      <div class="tile n" style="min-height:700px"><img src="assets/photo/scooter-gate.jpg" alt="Yellow scooter with a Bolè Rush delivery box parked at a gate"><div class="cap"><span class="pill">At your gate</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 CREW -->
+<section class="band lt" id="s12">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1.3fr">
+      <div class="mod">
+        <div class="tile col T-wh">
+          <div class="eyebrow" style="color:#B98C74">Crew</div>
+          <h2>Dressed for <span>the grill.</span></h2>
+          <p style="margin:0">Aprons and bucket hats for the people behind the smoke. Charcoal-friendly black and white grounds with the logo in brand colour.</p>
+        </div>
+        <div class="tile n" style="aspect-ratio:3/2"><img src="assets/img/bucket-hat.jpg" alt="White bucket hat with Bolè Rush logo"></div>
+      </div>
+      <div class="tile n" style="min-height:640px"><img src="assets/img/apron.jpg" alt="Black apron with Bolè Rush logo on yellow"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 LIFESTYLE -->
+<section class="band dk" id="s13">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <h2>Eaten with <span>both hands.</span></h2>
+      <p style="justify-self:end">Bole is shared, dipped, argued over and finished standing up. The photography keeps it honest: real people, real smoke, bright and clean.</p>
+    </div>
+    <div class="stack">
+      <figure style="left:0;top:40px;width:46%;height:560px;transform:rotate(-3deg)"><img src="assets/photo/woman.jpg" alt="Woman eating bole" style="object-position:66% 40%"></figure>
+      <figure style="left:38%;top:0;width:34%;height:380px;transform:rotate(2.5deg);z-index:2"><img src="assets/photo/grill.jpg" alt="Grill"></figure>
+      <figure style="right:0;top:120px;width:32%;height:520px;transform:rotate(4deg)"><img src="assets/photo/flatlay.jpg" alt="Plate" style="object-position:30% 50%"></figure>
+      <figure style="left:40%;top:400px;width:30%;height:340px;transform:rotate(-2deg);z-index:3;border-color:var(--ye)"><img src="assets/img/social-post.jpg" alt="Social"></figure>
+    </div>
+    <div class="tile slot" style="min-height:140px">More lifestyle photography of people eating will drop in here.</div>
+  </div>
+</section>
+
+<!-- 14 OUTRO -->
+<section class="band orb outro" id="s14">
+  <img src="assets/img/logo-yw.png" alt="Bolè Rush">
+  <h2>Hot off the grill. <span>Straight from Delta.</span></h2>
+</section>
+
+<script>
+if(location.search.includes('behance'))document.body.classList.add('behance');
+</script>
+</body>
+</html>

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Okaka case study</title>
+<meta name="claude:search" content="A Behance-style brand identity case study for E-Okaka Nigeria Limited, a general merchandise, construction, import/export and logistics company. Orange and navy bands with the hexagon e mark, animated logo, colour palette, Nunito typography and trade-lane motions, ports, containers and construction photography, stationery, fleet vans, shipping container, storefront signage, banners, hard hats, caps, lanyards, apparel and merch.">
+<style>
+@font-face{font-family:Nunito;src:url(assets/fonts/nunito.woff2) format('woff2');font-weight:200 1000;font-display:swap}
+:root{color-scheme:light;--or:#ED5025;--nv:#013473;--dp:#00214A;--ch:#18191C;--st:#E8ECF2;--sa:#F6F1EC;--mut:#8FA7C9;--r:32px;--g:20px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--dp);color:#fff;font:500 17px/1.6 Nunito,system-ui,sans-serif;letter-spacing:-.01em;overflow-x:clip}
+img,video{max-width:100%;display:block}
+h1,h2,h3{font-weight:900;line-height:1.02;margin:0;letter-spacing:-.025em}
+h2{font-size:clamp(34px,4.4vw,64px)}
+h3{font-size:26px;font-weight:800;letter-spacing:-.02em}
+h2 span{color:var(--mut)}
+p{margin:0 0 1em;max-width:58ch;color:#C6D3E6}
+.band{padding:clamp(44px,6.4vw,96px) max(3vw,14px)}
+.dk{background:var(--dp)}
+.ch{background:var(--ch)}.ch p{color:#B9BCC4}.ch h2 span{color:#7D828C}
+.wh{background:#fff;color:var(--nv)}.wh p{color:#4B5F7E}.wh h2 span{color:#9AA9C0}
+.st{background:var(--st);color:var(--nv)}.st p{color:#4B5F7E}.st h2 span{color:#94A3BC}
+.org{background:var(--or)}.org p{color:#FFE3D9}.org h2 span{color:#FFC3AE}
+.in{max-width:1400px;margin:0 auto;display:grid;gap:var(--g)}
+.mod{display:grid;gap:var(--g)}
+.tile{border-radius:var(--r);background:#0A2C58;position:relative;overflow:hidden;padding:clamp(28px,4.2vw,60px)}
+.ch .tile{background:#25272B}
+.wh .tile{background:var(--st)}.st .tile{background:#fff}
+.org .tile{background:#D9441B}
+.tile.n{padding:0}
+.tile.n>img,.tile.n>video{width:100%;height:100%;object-fit:cover}
+.fx>img{position:absolute;inset:0}
+.col{display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.T-or{background:var(--or)!important;color:#fff}.T-or p{color:#FFE3D9}.T-or h2 span{color:#FFC3AE}
+.T-nv{background:var(--nv)!important;color:#fff}.T-nv p{color:#C6D3E6}
+.T-dp{background:var(--dp)!important;color:#fff}.T-dp p{color:#C6D3E6}
+.T-ch{background:var(--ch)!important;color:#fff}.T-ch p{color:#B9BCC4}
+.T-wh{background:#fff!important;color:var(--nv)}.T-wh p{color:#4B5F7E}
+.T-st{background:var(--st)!important;color:var(--nv)}.T-st p{color:#4B5F7E}
+.pill{display:inline-block;font-size:13px;font-weight:500;padding:7px 15px;border-radius:999px;background:#ffffff14;border:1px solid #ffffff2e;color:#fff;white-space:nowrap;letter-spacing:0}
+.wh .pill,.st .pill,.T-wh .pill,.T-st .pill{background:#0134730a;border-color:#01347326;color:var(--nv)}
+.T-or .pill,.T-nv .pill,.T-dp .pill,.T-ch .pill{background:#ffffff1c!important;border-color:#ffffff40!important;color:#fff!important}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.cap{position:absolute;left:22px;bottom:22px;z-index:3}
+.cap .pill{background:#00214Ac4!important;border-color:#ffffff30!important;color:#fff!important;backdrop-filter:blur(6px)}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.75;margin-bottom:18px}
+.num{font-weight:900;font-size:clamp(44px,5vw,72px);letter-spacing:-.04em;line-height:1}
+.hexbg{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='72.75' viewBox='0 0 84 72.75'%3E%3Cpath d='M0 36.4 L21 0 H63 L84 36.4 L63 72.75 H21 Z' fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.5'/%3E%3C/svg%3E");background-size:84px 72.75px}
+.hexbg-n{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='72.75' viewBox='0 0 84 72.75'%3E%3Cpath d='M0 36.4 L21 0 H63 L84 36.4 L63 72.75 H21 Z' fill='none' stroke='%23013473' stroke-opacity='.08' stroke-width='1.5'/%3E%3C/svg%3E");background-size:84px 72.75px}
+.behance .noB{display:none}
+
+/* cover */
+.cover{background:var(--nv);padding:0;position:relative;overflow:hidden;min-height:min(960px,100vw)}
+.cover .word{position:absolute;left:-1vw;bottom:-4.6vw;font:900 23vw/0.8 Nunito;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:2px #ffffff22;white-space:nowrap;pointer-events:none}
+.cover .wrap{position:relative;max-width:1400px;margin:0 auto;padding:clamp(40px,5vw,72px) max(3vw,14px);display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center;min-height:inherit}
+.cover .lock{width:min(330px,64%);margin-bottom:40px}
+.cover h1{font-size:clamp(40px,5vw,76px)}
+.cover h1 b{color:var(--or);font-weight:900}
+.screen{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 50px 100px #000f2699;border:10px solid #fff;transform:rotate(2deg)}
+.screen video,.screen img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.chip{position:absolute;z-index:3;border-radius:22px;background:#fff;color:var(--nv);padding:14px 18px;font:800 15px/1.25 Nunito;box-shadow:0 20px 40px #000f2655;display:flex;gap:12px;align-items:center;letter-spacing:-.01em}
+.chip i{width:30px;height:30px;flex:none;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
+.stamp{width:156px;height:136px;background:var(--or);color:#fff;font:900 18px/1.08 Nunito;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-10deg);clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
+
+/* logo */
+.logo-stage{display:flex;align-items:center;justify-content:center;min-height:600px}
+.logo-stage img{width:min(640px,74%)}
+.grid-bg{background-image:linear-gradient(#0134730d 1px,transparent 1px),linear-gradient(90deg,#0134730d 1px,transparent 1px);background-size:40px 40px}
+.note{position:absolute;font:600 14px/1.3 Nunito;color:#4B5F7E;display:flex;gap:10px;align-items:center;max-width:230px}
+.note:before{content:"";width:12px;height:12px;background:var(--or);flex:none;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
+.tile.var{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;padding:9%}
+.tile.var>img{width:78%;height:auto;object-fit:contain}
+
+/* colour */
+.sw{border-radius:var(--r);padding:28px;display:flex;flex-direction:column;justify-content:space-between;min-height:320px}
+.sw b{font:900 28px/1.05 Nunito;letter-spacing:-.025em;display:block}
+.hex{display:inline-block;font-size:13px;padding:6px 12px;border-radius:999px;background:#ffffff26;border:1px solid #ffffff40;margin-top:10px;font-weight:600}
+.sw.l .hex{background:#0134730d;border-color:#01347320}
+.bar{display:flex;gap:8px;height:22px}.bar i{border-radius:11px}
+
+/* type */
+.spec{font-weight:900;font-size:clamp(110px,15vw,240px);line-height:.85;letter-spacing:-.05em}
+.glyphs{font:700 clamp(24px,2.5vw,38px)/1.3 Nunito;letter-spacing:.005em;word-break:break-all}
+.wrow{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #01347320;padding:12px 0;font-size:28px;letter-spacing:-.02em}
+.wrow small{font-size:13px;font-weight:700;color:var(--or)}
+
+.row{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px dashed #ffffff35;padding:14px 0;gap:20px}
+.row b{font:900 22px Nunito;letter-spacing:-.02em}
+.wh .row,.st .row,.T-wh .row,.T-st .row{border-color:#01347330}
+
+.svc{display:flex;flex-direction:column;justify-content:flex-end;min-height:420px;padding:28px!important;color:#fff}
+.svc>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.svc:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#00214A00 30%,#00214Ae6);z-index:1}
+.svc>div{position:relative;z-index:2}
+.svc .k{font:900 15px Nunito;color:var(--or);margin-bottom:8px;letter-spacing:.06em}
+
+.outro{text-align:center;padding:clamp(80px,11vw,170px) 20px;position:relative;overflow:hidden}
+.outro img{width:min(400px,64%);margin:0 auto 44px}
+
+@media (max-width:900px){
+ .cover .wrap{grid-template-columns:1fr}
+ .mod{grid-template-columns:1fr!important}
+ .mod>*{grid-column:auto!important;grid-row:auto!important}
+ .note,.chip{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- 01 COVER -->
+<section class="cover band hexbg" id="s01">
+  <div class="word">E-Okaka</div>
+  <div class="wrap">
+    <div>
+      <img class="lock" src="assets/img/lockup-rev.svg" alt="E-Okaka Nigeria Limited logo">
+      <div class="pills" style="margin-bottom:26px"><span class="pill">Brand identity</span><span class="pill">Motion</span><span class="pill">Fleet &amp; signage</span><span class="pill">Stationery</span><span class="pill">Nigeria</span></div>
+      <h1>Goods in, goods out, and <b>cities built</b> in between.</h1>
+    </div>
+    <div style="position:relative">
+      <div class="screen"><video src="assets/vid/kinetic-title.mp4" poster="assets/img/poster-kinetic-title.jpg" autoplay muted loop playsinline></video></div>
+      <div class="chip" style="left:-5%;top:-7%"><i style="background:var(--or)"></i>Importation &amp; exportation</div>
+      <div class="chip" style="right:-3%;top:42%"><i style="background:var(--nv)"></i>Construction</div>
+      <div class="chip" style="left:5%;bottom:-9%"><i style="background:var(--or)"></i>Logistics &amp; general merchandise</div>
+      <div class="stamp" style="position:absolute;right:3%;bottom:-16%">CITY<br>BUILDING</div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 OVERVIEW -->
+<section class="band wh" id="s02">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1.1fr 1fr;align-items:end">
+      <div><div class="eyebrow">Overview</div><h2>One company that moves <span>materials, merchandise and machines.</span></h2></div>
+      <p style="justify-self:end">E-Okaka Nigeria Limited imports and exports goods, materials and resources, runs the logistics that carry them, and puts them to work on construction sites. The identity had to feel as at home on a hard hat as on a shipping container or a letterhead.</p>
+    </div>
+    <div class="mod" style="grid-template-columns:repeat(4,1fr)">
+      <div class="tile n svc"><img src="assets/photo/port-cranes.jpg" alt="Container ship under port cranes"><div><div class="k">01</div><h3>Importation</h3></div></div>
+      <div class="tile n svc"><img src="assets/photo/ship-sea.jpg" alt="Loaded container ship at sea"><div><div class="k">02</div><h3>Exportation</h3></div></div>
+      <div class="tile n svc"><img src="assets/photo/site-team.jpg" alt="Construction team on a building site"><div><div class="k">03</div><h3>Construction</h3></div></div>
+      <div class="tile n svc"><img src="assets/photo/truck-road.jpg" alt="Truck on a highway"><div><div class="k">04</div><h3>Logistics</h3></div></div>
+    </div>
+    <div class="mod" style="grid-template-columns:1fr 1fr 1fr">
+      <div class="tile T-nv col" style="min-height:220px"><span class="eyebrow" style="margin:0">Sector</span><h3>General merchandise, construction &amp; logistics</h3></div>
+      <div class="tile T-or col" style="min-height:220px"><span class="eyebrow" style="margin:0">Scope</span><h3>Logo, palette, type, motion, stationery, fleet, signage, PPE &amp; merch</h3></div>
+      <div class="tile col" style="min-height:220px"><span class="eyebrow" style="margin:0">Market</span><h3>Nigeria, trading with ports worldwide</h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 WORLD -->
+<section class="band ch" id="s03">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <h2>Ports, yards <span>and building sites.</span></h2>
+      <p style="justify-self:end">Steel, concrete, containers and cranes. The brand lives in loud, busy places, so it leans on two strong colours and one shape that reads from across a yard.</p>
+    </div>
+    <div class="mod" style="grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:300px 300px">
+      <div class="tile n" style="grid-row:span 2"><img src="assets/photo/port-aerial.jpg" alt="Aerial view of a container port"></div>
+      <div class="tile n"><img src="assets/photo/container-wall.jpg" alt="Stacked shipping containers"></div>
+      <div class="tile n"><img src="assets/photo/engineer.jpg" alt="Engineer in a hard hat at work"></div>
+      <div class="tile n"><img src="assets/photo/site-steel.jpg" alt="Workers among steel on a site"></div>
+      <div class="tile n"><img src="assets/photo/warehouse.jpg" alt="Warehouse full of goods"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 LOGO -->
+<section class="band st" id="s04">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <div><div class="eyebrow">The mark</div><h2>A hexagon that <span>opens both ways.</span></h2></div>
+      <p style="justify-self:end">A lowercase e cut into a hexagon, the shape of a bolt head, a nut and a container seen end-on. The two gaps on the left read as lanes: one for goods coming in, one for goods going out.</p>
+    </div>
+    <div class="tile T-wh grid-bg logo-stage">
+      <img src="assets/img/lockup.svg" alt="E-Okaka primary logo">
+      <div class="note" style="left:6%;top:12%">Hexagon outline: bolt, nut and container</div>
+      <div class="note" style="right:6%;top:14%">Rounded Nunito wordmark, Black weight</div>
+      <div class="note" style="left:6%;bottom:12%">Two open lanes: import and export</div>
+      <div class="note" style="right:6%;bottom:12%">Descriptor set in Nunito ExtraBold</div>
+    </div>
+    <div class="mod" style="grid-template-columns:repeat(4,1fr)">
+      <div class="tile var T-wh"><img src="assets/img/lockup.svg" alt="Logo on white"></div>
+      <div class="tile var T-nv"><img src="assets/img/lockup-white.svg" alt="Logo reversed on navy"></div>
+      <div class="tile var T-or"><img src="assets/img/lockup-white.svg" alt="Logo reversed on orange"></div>
+      <div class="tile var T-ch"><img src="assets/img/mark.svg" alt="Mark on charcoal" style="width:42%"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 MOTION -->
+<section class="band org hexbg" id="s05">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <div><div class="eyebrow">Logo motion</div><h2>Spin in, lock up, <span>switch lanes.</span></h2></div>
+      <p style="justify-self:end">The mark turns a sixth of a rotation into place, the wordmark slides out of it, and the services cycle underneath before a hexagon wipe flips the scene to navy.</p>
+    </div>
+    <div class="tile n" style="aspect-ratio:16/9"><video src="assets/vid/kinetic-title.mp4" poster="assets/img/poster-kinetic-title.jpg" autoplay muted loop playsinline></video><div class="cap"><span class="pill">Kinetic logo · 9s</span></div></div>
+    <div class="mod" style="grid-template-columns:1fr 1fr 1fr">
+      <div class="tile T-wh var" style="aspect-ratio:1"><img src="assets/img/mark.svg" alt="Orange mark" style="width:52%"></div>
+      <div class="tile T-nv var" style="aspect-ratio:1"><img src="assets/img/mark.svg" alt="Orange mark on navy" style="width:52%"></div>
+      <div class="tile T-dp var" style="aspect-ratio:1"><img src="assets/img/mark-white.svg" alt="White mark on deep navy" style="width:52%"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 COLOUR -->
+<section class="band dk" id="s06">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <div><div class="eyebrow">Colour</div><h2>Safety orange, <span>Atlantic navy.</span></h2></div>
+      <p style="justify-self:end">Orange is the colour of hard hats, hi-vis and cranes. Navy is the colour of the sea lanes. Charcoal, steel mist and white keep everything else calm.</p>
+    </div>
+    <div class="tile n" style="aspect-ratio:16/9"><video src="assets/vid/palette.mp4" poster="assets/img/poster-palette.jpg" autoplay muted loop playsinline></video><div class="cap"><span class="pill">Animated palette · 9s</span></div></div>
+    <div class="mod" style="grid-template-columns:1.4fr 1.2fr 1fr 1fr 1fr">
+      <div class="sw" style="background:var(--or)"><b>Okaka<br>Orange</b><div><div class="hex">#ED5025</div><div class="hex">RGB 237 80 37</div></div></div>
+      <div class="sw" style="background:var(--nv)"><b>Atlantic<br>Navy</b><div><div class="hex">#013473</div><div class="hex">RGB 1 52 115</div></div></div>
+      <div class="sw" style="background:var(--ch);border:1px solid #ffffff1a"><b>Port<br>Charcoal</b><div><div class="hex">#18191C</div></div></div>
+      <div class="sw l" style="background:var(--st);color:var(--nv)"><b>Steel<br>Mist</b><div><div class="hex">#E8ECF2</div></div></div>
+      <div class="sw l" style="background:#fff;color:var(--nv)"><b>Signal<br>White</b><div><div class="hex">#FFFFFF</div></div></div>
+    </div>
+    <div class="bar"><i style="flex:30;background:var(--or)"></i><i style="flex:26;background:var(--nv);outline:1px solid #ffffff30"></i><i style="flex:16;background:var(--ch);outline:1px solid #ffffff30"></i><i style="flex:14;background:var(--st)"></i><i style="flex:14;background:#fff"></i></div>
+  </div>
+</section>
+
+<!-- 07 TYPE -->
+<section class="band wh" id="s07">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <div><div class="eyebrow">Typography</div><h2>Nunito, <span>rounded and sturdy.</span></h2></div>
+      <p style="justify-self:end">The wordmark's soft corners come from Nunito, so the whole system uses it: Black for headlines that need to shout across a site, Regular for letters and invoices.</p>
+    </div>
+    <div class="mod" style="grid-template-columns:1fr 1fr">
+      <div class="tile T-st col" style="min-height:560px"><div class="spec">A<span style="color:var(--or)">a</span></div><div><h3>Nunito</h3><p style="margin:6px 0 0">Rounded geometric sans · Weights 400 to 900</p></div></div>
+      <div class="tile T-nv col"><div class="glyphs">ABCDEFGHIJKLM NOPQRSTUVWXYZ abcdefghijklm nopqrstuvwxyz 0123456789 &amp;@#?!</div>
+        <div style="color:var(--nv);background:#fff;border-radius:20px;padding:6px 22px">
+          <div class="wrow" style="font-weight:900">Black <small>900</small></div><div class="wrow" style="font-weight:800">ExtraBold <small>800</small></div><div class="wrow" style="font-weight:700">Bold <small>700</small></div><div class="wrow" style="font-weight:400;border:0">Regular <small>400</small></div></div></div>
+    </div>
+    <div class="tile n" style="aspect-ratio:16/9"><video src="assets/vid/typography.mp4" poster="assets/img/poster-typography.jpg" autoplay muted loop playsinline></video><div class="cap"><span class="pill">Type in motion · 9s</span></div></div>
+  </div>
+</section>
+
+<!-- 08 TRADE LANES -->
+<section class="band dk hexbg" id="s08">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <div><div class="eyebrow">Brand motion</div><h2>Goods in. <span>Goods out.</span></h2></div>
+      <p style="justify-self:end">An illustrative trade-lane graphic for presentations and social: the mark sits on Lagos, routes draw out to world ports and small orange containers shuttle both ways.</p>
+    </div>
+    <div class="mod" style="grid-template-columns:2fr 1fr">
+      <div class="tile n" style="aspect-ratio:16/9"><video src="assets/vid/trade-lanes.mp4" poster="assets/img/poster-trade-lanes.jpg" autoplay muted loop playsinline></video><div class="cap"><span class="pill">Trade lanes · 10s</span></div></div>
+      <div class="tile T-or col"><img src="assets/img/mark-white.svg" alt="" style="width:90px"><div><div class="row"><b>Import</b><span>Materials &amp; goods</span></div><div class="row"><b>Export</b><span>Resources</span></div><div class="row"><b>Build</b><span>Sites &amp; cities</span></div><div class="row" style="border:0"><b>Deliver</b><span>Fleet &amp; logistics</span></div></div></div>
+    </div>
+    <div class="mod" style="grid-template-columns:1fr 1fr 1fr">
+      <div class="tile n" style="aspect-ratio:4/3"><img src="assets/photo/containers-night.jpg" alt="Container yard from above at night"></div>
+      <div class="tile n" style="aspect-ratio:4/3"><img src="assets/photo/earthworks.jpg" alt="Excavators on an earthworks site"></div>
+      <div class="tile n" style="aspect-ratio:4/3"><img src="assets/photo/warehouse-aisle.jpg" alt="Warehouse aisle"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 09 STATIONERY -->
+<section class="band st" id="s09">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <div><div class="eyebrow">Stationery</div><h2>Paperwork that <span>travels well.</span></h2></div>
+      <p style="justify-self:end">Waybills, quotes and contracts go everywhere this company does. A white base with an orange corner tab and a navy rule keeps every sheet recognisable at a glance.</p>
+    </div>
+    <div class="tile n" style="aspect-ratio:16/9"><img src="assets/img/stationery.jpg" alt="Full stationery set on orange"><div class="cap"><span class="pill">Stationery system</span></div></div>
+    <div class="mod" style="grid-template-columns:1fr 1.3fr;height:clamp(420px,52vw,700px)">
+      <div class="tile n fx"><img src="assets/img/letterhead.jpg" alt="Letterhead"><div class="cap"><span class="pill">Letterhead</span></div></div>
+      <div class="mod" style="grid-template-rows:1fr 1fr;height:100%">
+        <div class="tile n fx"><img src="assets/img/biz-cards.jpg" alt="Orange and navy business cards" style="object-position:center 60%"><div class="cap"><span class="pill">Business cards</span></div></div>
+        <div class="mod" style="grid-template-columns:1fr 1fr;height:100%">
+          <div class="tile n fx"><img src="assets/img/card-pattern.jpg" alt="Card back pattern"></div>
+          <div class="tile n fx"><img src="assets/img/card-holder.jpg" alt="Card holder"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 FLEET -->
+<section class="band org" id="s10">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <div><div class="eyebrow">Fleet</div><h2>Hard to miss <span>on the expressway.</span></h2></div>
+      <p style="justify-self:end">Full orange livery, a big reversed lockup on the flank and the line-art structure graphic wrapping the rear corners. The back doors carry the brand line: city building and smart living.</p>
+    </div>
+    <div class="tile n" style="aspect-ratio:16/9"><img src="assets/img/van-side.jpg" alt="Orange van, side view"><div class="cap"><span class="pill">Delivery van · side</span></div></div>
+    <div class="mod" style="grid-template-columns:1fr 1fr">
+      <div class="tile n" style="aspect-ratio:3/2"><img src="assets/img/van-front.jpg" alt="Orange van, front view"></div>
+      <div class="tile n" style="aspect-ratio:3/2"><img src="assets/img/van-back.jpg" alt="Orange van, rear view"></div>
+    </div>
+    <div class="tile n" style="aspect-ratio:21/9"><img src="assets/img/container.jpg" alt="Orange shipping container with the logo" style="object-position:center 55%"><div class="cap"><span class="pill">20 ft container</span></div></div>
+  </div>
+</section>
+
+<!-- 11 SIGNAGE -->
+<section class="band ch" id="s11">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <div><div class="eyebrow">Signage</div><h2>Front doors <span>and street banners.</span></h2></div>
+      <p style="justify-self:end">Brushed-steel letters on a navy fascia for the office, and paired street banners that split the business in two: Merchs on navy, Build on orange.</p>
+    </div>
+    <div class="tile n" style="aspect-ratio:16/8"><img src="assets/img/storefront.jpg" alt="Office storefront with steel logo letters" style="object-position:center 35%"><div class="cap"><span class="pill">Office fascia</span></div></div>
+    <div class="mod" style="grid-template-columns:1.4fr 1fr">
+      <div class="tile n" style="aspect-ratio:4/3"><img src="assets/img/banners.jpg" alt="Merchs and Build street banners"><div class="cap"><span class="pill">Street banners</span></div></div>
+      <div class="tile n" style="aspect-ratio:auto"><img src="assets/img/a-frame.jpg" alt="A-frame sidewalk sign"><div class="cap"><span class="pill">A-frame</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 ON SITE -->
+<section class="band wh" id="s12">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <div><div class="eyebrow">On site</div><h2>Gear for the crew, <span>badges for the gate.</span></h2></div>
+      <p style="justify-self:end">Hard hats, caps, ID lanyards and tees put the hexagon on every person on site, so visitors know who is who before anyone says a word.</p>
+    </div>
+    <div class="mod" style="grid-template-columns:1.3fr 1fr">
+      <div class="tile n" style="aspect-ratio:4/3"><img src="assets/img/helmet.jpg" alt="Orange hard hat with logo"><div class="cap"><span class="pill">Hard hat</span></div></div>
+      <div class="tile n"><img src="assets/img/tee.jpg" alt="Orange tee with big mark on navy"><div class="cap"><span class="pill">Crew tee</span></div></div>
+    </div>
+    <div class="mod" style="grid-template-columns:1fr 1fr 1fr">
+      <div class="tile n" style="aspect-ratio:1"><img src="assets/img/cap.jpg" alt="Navy and orange cap"><div class="cap"><span class="pill">Cap</span></div></div>
+      <div class="tile n" style="aspect-ratio:1"><img src="assets/img/lanyard.jpg" alt="ID card and lanyard"><div class="cap"><span class="pill">ID &amp; lanyard</span></div></div>
+      <div class="tile n" style="aspect-ratio:1"><img src="assets/img/mask.jpg" alt="Face mask with structure graphic"><div class="cap"><span class="pill">Face mask</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 MERCH -->
+<section class="band dk" id="s13">
+  <div class="in">
+    <div class="mod" style="grid-template-columns:1fr 1fr;align-items:end">
+      <div><div class="eyebrow">Merch</div><h2>Small things <span>that get handed out.</span></h2></div>
+      <p style="justify-self:end">Wristbands, pin badges and stickers for trade fairs, site visits and client gifts, in all three colourways.</p>
+    </div>
+    <div class="mod" style="grid-template-columns:1fr 1fr 1fr">
+      <div class="tile n" style="aspect-ratio:3/4"><img src="assets/img/wristbands.jpg" alt="Wristbands in white, orange and navy"></div>
+      <div class="tile n" style="aspect-ratio:3/4"><img src="assets/img/badge.jpg" alt="Pin badge"></div>
+      <div class="tile n" style="aspect-ratio:3/4"><img src="assets/img/stickers.jpg" alt="Orange and navy stickers on charcoal"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 14 OUTRO -->
+<section class="band org outro hexbg" id="s14">
+  <img src="assets/img/lockup-white.svg" alt="E-Okaka Nigeria Limited">
+  <h2>City building <span>and smart living.</span></h2>
+</section>
+
+<script>
+{
+ if(location.search.includes('behance')){
+  document.body.classList.add('behance');
+  document.querySelectorAll('video').forEach(v=>{const i=document.createElement('img');i.src=v.poster;i.alt='';i.style.cssText='width:100%;height:100%;object-fit:cover';v.replaceWith(i);});
+ }
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('video').forEach(v=>{v.removeAttribute('autoplay');v.pause();});
+}
+</script>
+</body>
+</html>
