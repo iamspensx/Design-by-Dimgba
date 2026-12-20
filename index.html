@@ -154,7 +154,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
 /* footer */
 .foot{width:min(1280px,calc(100% - 32px));margin:121px auto 102px}
 .fbox{position:relative;border-radius:36px;border:1px solid #e6e6e6;overflow:hidden;background:#fff}
-.ftop{position:relative;height:325px;background:#f5f5f5 url(work/fig/footer-bg.webp) center top/cover no-repeat;display:grid;grid-template-columns:532px 396px 1fr;padding-left:66px}
+.ftop{position:relative;isolation:isolate;height:325px;background:#f5f5f5;display:grid;grid-template-columns:532px 396px 1fr;padding-left:66px}
 .fl{padding-top:41.3px}
 .fl .a{margin:0;font:700 32px/38px Montserrat,system-ui,sans-serif}
 .fl .b{margin:-4.7px 0 0;font:800 80px/80px Montserrat,system-ui,sans-serif;letter-spacing:-.04em}
@@ -190,7 +190,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
 .ab .bio p{margin:20px 0 0;max-width:520px;font:500 16px/22px Montserrat,system-ui,sans-serif}
 .ab .btn{margin-top:30px}
 .abp{position:relative;height:540px}
-.abp .ghost{left:auto;right:0;top:150px;font-size:190px;line-height:190px;background-image:linear-gradient(90deg,#e4e4e4,#ececec 70%,#f8f8f8)}
+.abp .ghost{left:50%;translate:-50% 0;top:190px;font-size:132px;line-height:132px;padding-left:.3em;background-image:linear-gradient(90deg,#e4e4e4,#ececec 70%,#f4f4f4)}
 .abp img{position:absolute;left:50%;top:0;translate:-50% 0;width:560px;height:auto;-webkit-mask:linear-gradient(#000 47%,transparent 73%);mask:linear-gradient(#000 47%,transparent 73%)}
 .asec{margin-top:110px}
 .qcard{margin:23.7px auto 0;max-width:720px;min-height:0;padding:40px 56px 34px}
@@ -266,6 +266,62 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
 .lb .bar{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;background:#fff;font-size:14px}
 .lb .bar button{min-width:44px;height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;font-size:16px}
 
+/* header switch */
+.acts{position:relative}
+.mode{position:absolute;right:calc(100% + 10px);top:0;width:42px;height:42px;border-radius:50%;border:1px solid #dcdcdc;background:transparent;color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:0}
+.mode:hover{border-color:var(--ink)}
+.mode svg{width:19px;height:19px;fill:currentColor;stroke:currentColor}
+.mode .sun{display:none}.dark .mode .sun{display:block}.dark .mode .moon{display:none}
+.ftop::before{content:"";position:absolute;inset:0;z-index:-1;background:url(work/fig/footer-bg.webp) center top/cover no-repeat}
+.tl .in{fill:#fff}.tl .ins{stroke:#fff}
+
+/* DARK MODE */
+html.dark{color-scheme:dark;--ink:#f1f1f1;--grey:#a3a3a3;--line:#2a2a2a;--soft:#1b1b1b}
+.dark body{background:#0d0d0d;color:var(--ink)}
+.dark .logo img,.dark .fbase img{filter:invert(1)}
+.dark .nav{background:#1b1b1b}
+.dark .nav [aria-current=page]{background:#333}
+.dark .nav a:hover,.dark .nav button:hover{background:rgb(255 255 255/.08)}
+.dark .btn{color:#111}.dark .btn:hover{background:#fff}
+.dark .btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px #3a3a3a}
+.dark .btn.glass{color:#fff}.dark .btn .go svg{stroke:#111}
+.dark .mode{border-color:#3a3a3a}
+.dark .g1{background-image:linear-gradient(90deg,#1e1e1e 0%,#262626 18%,#272727 70%,#222 100%)}
+.dark .g2{background-image:linear-gradient(90deg,#272727 0%,#252525 55%,#1d1d1d 80%,#141414 100%)}
+.dark .abp .ghost{background-image:linear-gradient(90deg,#262626,#222 70%,#1a1a1a)}
+.dark .tst .gh{color:#1f1f1f}
+.dark .t2{background:#262626;color:#f1f1f1;box-shadow:0 6px 18px rgb(0 0 0/.5)}.dark .t2 svg{fill:#f1f1f1}
+.dark .t3{background:#f1f1f1;color:#111}
+.dark .t4{background:#333;color:#eee}.dark .t4 svg{fill:#666}
+.dark .pl img{filter:grayscale(1) invert(1) contrast(1.2);mix-blend-mode:screen}
+.dark .st{box-shadow:inset 0 0 0 1px rgb(255 255 255/.06)}
+.dark .cc .cv{background:#1b1b1b}
+.dark .cgrid.fade::after{background:linear-gradient(rgb(13 13 13/0) 0%,rgb(13 13 13/.55) 40%,#0d0d0d 92%)}
+.dark .tc{background:linear-gradient(180deg,rgb(38 38 38/.92) 0%,rgb(20 20 20/.94) 48%);border-color:#2c2c2c}
+.dark .tl{background:#151515;border-color:#2c2c2c}
+.dark .tl .in{fill:#111}.dark .tl .ins{stroke:#111}
+.dark .tl.on .in,.dark .tl:hover .in{fill:#2b2b2b}.dark .tl.on .ins,.dark .tl:hover .ins{stroke:#2b2b2b}
+.dark .tiles:hover .tl.on:not(:hover){background:#151515;border-color:#2c2c2c;color:var(--ink)}
+.dark .tl.on,.dark .tl:hover{background:linear-gradient(140deg,#4a4a4a,#1f1f1f);border-color:#3a3a3a}
+.dark .fbox{background:#121212;border-color:#262626}
+.dark .ftop{background:#0a0a0a}
+.dark .ftop::before{filter:invert(1);opacity:.9}
+.dark .fc h3{color:#3a3a3a}
+.dark .fbase{border-color:#2a2a2a}.dark .fbase span{color:#555}
+.dark .filt{background:linear-gradient(#0d0d0d 80%,rgb(13 13 13/0))}
+.dark .filt button{background:transparent}.dark .filt button[aria-pressed=true]{background:#f1f1f1;color:#111}
+.dark .dock{background:#161616;border-color:#2a2a2a}.dark .dock .soft{background:#262626}.dark .dock .solid{background:#f1f1f1;color:#111}
+.dark .veil{background:rgb(0 0 0/.35)}
+.dark .sheet{background:#151515;border-color:#2a2a2a}
+.dark .x,.dark .lb .bar button{background:#1d1d1d;color:var(--ink);border-color:#333}
+.dark .pill{background:#151515}
+.dark .plan .go{background:#f1f1f1;color:#111}.dark .plan.vip .go{background:#fff}
+.dark .lb .sheet{background:#111}.dark .lb .bar{background:#151515}
+.dark .next i{background:#f1f1f1;color:#111}
+.dark .tc hr{background:linear-gradient(90deg,transparent,#f1f1f1,transparent)}
+.dark .cs figure img,.dark .cs figure video{background:#1b1b1b}
+.dark .csec p,.dark .cs .sum{color:#bdbdbd}
+
 /* the Figma frame's content axis sits 5px left of centre */
 @media(min-width:1100px){.page{padding-right:10px}.cgrid{left:-4px}#v-work .cgrid{left:0}}
 
@@ -320,7 +376,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
   .ab .bio p{margin-inline:auto}
   .ab .vd{justify-content:center}
   .abp{height:auto;aspect-ratio:792/750;max-width:560px;width:100%;margin:0 auto;overflow:hidden}
-  .abp .ghost{font-size:min(24vw,150px);line-height:1;top:26%;right:auto;left:50%;translate:-50% 0;padding-left:.128em}
+  .abp .ghost{font-size:min(20vw,120px);line-height:1;top:30%}
   .abp img{width:100%}
   .meta{grid-template-columns:repeat(2,minmax(0,1fr))}
   .csec{grid-template-columns:minmax(0,1fr);gap:16px;margin-top:56px}
@@ -375,6 +431,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tag,.pill,.sheet{animation:none}.track{animation:none}.page{transition:none}}
 </style>
 <script>
+/* dark mode: your last choice, else the device setting */
+(function(){try{var t=localStorage.getItem("dbd-theme");if(t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.classList.add("dark")}catch(e){}})();
 /* fit the 1440 hero stage to laptop screens */
 (function(){var r=document.documentElement;function z(){r.style.setProperty("--z",Math.min(1,r.clientWidth/1440))}z();addEventListener("resize",z)})();
 </script>
@@ -394,7 +452,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
       <a href="about/" data-to="about">About</a>
       <button type="button" data-pricing>Pricing</button>
     </nav>
-    <button type="button" class="btn" id="topCta" data-call>Book a call</button>
+    <div class="acts"><button type="button" class="mode" id="mode" aria-label="Switch to dark mode"><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke-width="2" stroke-linecap="round"/></svg></button><button type="button" class="btn" id="topCta" data-call>Book a call</button></div>
   </header>
 
   <!-- HOME -->
@@ -559,6 +617,8 @@ const URL_ = { home: P || "./", work: P + "projects/", about: P + "about/" };
 const caseUrl = (slug) => P + "case/?s=" + encodeURIComponent(slug);
 document.querySelectorAll("[data-to]").forEach(a => { a.href = URL_[a.dataset.to]; if (a.dataset.to === VIEW && a.closest(".nav")) a.setAttribute("aria-current", "page"); });
 $("homeLink").href = URL_.home;
+const modeBtn = $("mode"), setMode = () => modeBtn.setAttribute("aria-label", R.classList.contains("dark") ? "Switch to light mode" : "Switch to dark mode");
+setMode(); modeBtn.onclick = () => { R.classList.toggle("dark"); try { localStorage.setItem("dbd-theme", R.classList.contains("dark") ? "dark" : "light"); } catch (e) {} setMode(); };
 $("v-" + VIEW).hidden = false;
 
 /* modals */
@@ -636,27 +696,27 @@ const fillers = (n) => { let F = WORKS.filter(w => w.featured && !isVid(w.src));
 
 /* tiles: Why me, numbers, tools. Icons are filled shapes like the Figma file */
 const TI = {
-  chat: '<path class="sv" d="M28 6C15.3 6 5 14.6 5 25.2c0 5.4 2.7 10.3 7 13.8-.3 3.4-1.7 6.6-4.3 9 4.6-.1 8.8-1.9 11.9-4.8 2.6.8 5.4 1.2 8.4 1.2 12.7 0 23-8.6 23-19.2S40.7 6 28 6Z"/><circle cx="18" cy="25.5" r="2.8" fill="#fff"/><circle cx="28" cy="25.5" r="2.8" fill="#fff"/><circle cx="38" cy="25.5" r="2.8" fill="#fff"/>',
-  tag: '<path class="sv" d="M7 9.5C7 8.1 8.1 7 9.5 7h17.3c.9 0 1.8.4 2.5 1l19.4 19.4c1.5 1.5 1.5 3.8 0 5.3L32.5 48.9c-1.5 1.5-3.8 1.5-5.3 0L8 29.5c-.6-.7-1-1.6-1-2.5Z"/><circle cx="17" cy="17" r="3.6" fill="#fff"/>',
+  chat: '<path class="sv" d="M28 6C15.3 6 5 14.6 5 25.2c0 5.4 2.7 10.3 7 13.8-.3 3.4-1.7 6.6-4.3 9 4.6-.1 8.8-1.9 11.9-4.8 2.6.8 5.4 1.2 8.4 1.2 12.7 0 23-8.6 23-19.2S40.7 6 28 6Z"/><circle cx="18" cy="25.5" r="2.8" class="in"/><circle cx="28" cy="25.5" r="2.8" class="in"/><circle cx="38" cy="25.5" r="2.8" class="in"/>',
+  tag: '<path class="sv" d="M7 9.5C7 8.1 8.1 7 9.5 7h17.3c.9 0 1.8.4 2.5 1l19.4 19.4c1.5 1.5 1.5 3.8 0 5.3L32.5 48.9c-1.5 1.5-3.8 1.5-5.3 0L8 29.5c-.6-.7-1-1.6-1-2.5Z"/><circle cx="17" cy="17" r="3.6" class="in"/>',
   bolt: '<path class="sv" d="M31.5 4 11 31.5h14.3L22.5 52 45 23.5H30.6Z"/>',
   star: '<path class="sv" d="M28 4.5c.6 0 1.1.3 1.4.9l6.4 13.2 14.5 2.1c1.3.2 1.8 1.8.9 2.7L40.7 33.6l2.5 14.4c.2 1.3-1.1 2.2-2.3 1.6L28 42.8l-12.9 6.8c-1.2.6-2.5-.3-2.3-1.6l2.5-14.4L4.8 23.4c-.9-.9-.4-2.5.9-2.7l14.5-2.1 6.4-13.2c.3-.6.8-.9 1.4-.9Z"/>',
-  file: '<path class="sv" d="M13 4h19l13 13v32c0 1.7-1.3 3-3 3H13c-1.7 0-3-1.3-3-3V7c0-1.7 1.3-3 3-3Z"/><path d="M32 4v10c0 1.7 1.3 3 3 3h10" fill="#fff" opacity=".35"/><rect x="18" y="31" width="20" height="3.6" rx="1.8" fill="#fff"/><rect x="18" y="39" width="20" height="3.6" rx="1.8" fill="#fff"/>',
-  cube: '<path class="sv" d="m28 4 21 12v24L28 52 7 40V16Z"/><path d="m7 16 21 12 21-12M28 28v24" stroke="#fff" stroke-width="2.4" fill="none"/>',
-  check: '<circle class="sv" cx="28" cy="28" r="23"/><path d="m18 28.5 7 7 13-14" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
-  clock: '<circle class="sv" cx="28" cy="28" r="23"/><path d="M28 15v14l9 5" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>',
+  file: '<path class="sv" d="M13 4h19l13 13v32c0 1.7-1.3 3-3 3H13c-1.7 0-3-1.3-3-3V7c0-1.7 1.3-3 3-3Z"/><path d="M32 4v10c0 1.7 1.3 3 3 3h10" class="in" opacity=".35"/><rect x="18" y="31" width="20" height="3.6" rx="1.8" class="in"/><rect x="18" y="39" width="20" height="3.6" rx="1.8" class="in"/>',
+  cube: '<path class="sv" d="m28 4 21 12v24L28 52 7 40V16Z"/><path d="m7 16 21 12 21-12M28 28v24" class="ins" stroke-width="2.4" fill="none"/>',
+  check: '<circle class="sv" cx="28" cy="28" r="23"/><path d="m18 28.5 7 7 13-14" class="ins" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+  clock: '<circle class="sv" cx="28" cy="28" r="23"/><path d="M28 15v14l9 5" class="ins" stroke-width="4" fill="none" stroke-linecap="round"/>',
   heart: '<path class="sv" d="M28 49S6 36 6 20.5C6 13.6 11.4 8 18 8c4.3 0 8 2.3 10 5.8C30 10.3 33.7 8 38 8c6.6 0 12 5.6 12 12.5C50 36 28 49 28 49Z"/>',
   layers: '<path class="sv" d="m28 6 23 12-23 12L5 18Z"/><path class="sv" d="m9 27 19 10 19-10 4 2-23 12L5 29Z"/><path class="sv" d="m9 38 19 10 19-10 4 2-23 12L5 40Z"/>',
   pause: '<rect class="sv" x="12" y="8" width="11" height="40" rx="3"/><rect class="sv" x="33" y="8" width="11" height="40" rx="3"/>'
 };
-const APP = (t) => `<rect class="sv" x="4" y="4" width="48" height="48" rx="12"/><text x="28" y="35.5" text-anchor="middle" font-family="Montserrat,system-ui,sans-serif" font-weight="700" font-size="20" fill="#fff">${t}</text>`;
+const APP = (t) => `<rect class="sv" x="4" y="4" width="48" height="48" rx="12"/><text x="28" y="35.5" text-anchor="middle" font-family="Montserrat,system-ui,sans-serif" font-weight="700" font-size="20" class="in">${t}</text>`;
 const TOOLI = {
   Photoshop: APP("Ps"), Illustrator: APP("Ai"), CorelDRAW: APP("Cd"), "Premiere Pro": APP("Pr"), "After Effects": APP("Ae"), InDesign: APP("Id"), Lightroom: APP("Lr"),
   Figma: '<path class="sv" d="M20 4h8v16h-8a8 8 0 0 1 0-16Z"/><path class="sv" d="M28 4h8a8 8 0 0 1 0 16h-8Z" opacity=".75"/><path class="sv" d="M20 20h8v16h-8a8 8 0 0 1 0-16Z" opacity=".88"/><circle class="sv" cx="36" cy="28" r="8" opacity=".6"/><path class="sv" d="M20 36h8v8a8 8 0 1 1-8-8Z" opacity=".75"/>',
   Framer: '<path class="sv" d="M12 4h32v16H28Zm0 16h16l16 16H28v16L12 36Z"/>',
   Claude: '<g class="sv">' + Array.from({ length: 12 }, (_, i) => `<rect x="25.6" y="4" width="4.8" height="22" rx="2.4" transform="rotate(${i * 30} 28 28)"/>`).join("") + '</g>',
   Gemini: '<path class="sv" d="M28 4c1.6 12.6 11.4 22.4 24 24-12.6 1.6-22.4 11.4-24 24-1.6-12.6-11.4-22.4-24-24C16.6 26.4 26.4 16.6 28 4Z"/>',
-  ChatGPT: '<g class="sv">' + Array.from({ length: 6 }, (_, i) => `<rect x="21" y="5" width="14" height="26" rx="7" transform="rotate(${i * 60} 28 28)" opacity=".85"/>`).join("") + '</g><circle cx="28" cy="28" r="6" fill="#fff"/>',
-  Blender: '<circle class="sv" cx="32" cy="32" r="17"/><circle cx="32" cy="32" r="6.5" fill="#fff"/><path class="sv" d="M4 20.5a3 3 0 0 1 3-3h16l-6 7H7a3 3 0 0 1-3-4Zm4 10a3 3 0 0 1 3-3h10l-2 6h-8a3 3 0 0 1-3-3ZM14 5l15 12-5 5L11 9.5A3 3 0 0 1 14 5Z"/>'
+  ChatGPT: '<g class="sv">' + Array.from({ length: 6 }, (_, i) => `<rect x="21" y="5" width="14" height="26" rx="7" transform="rotate(${i * 60} 28 28)" opacity=".85"/>`).join("") + '</g><circle cx="28" cy="28" r="6" class="in"/>',
+  Blender: '<circle class="sv" cx="32" cy="32" r="17"/><circle cx="32" cy="32" r="6.5" class="in"/><path class="sv" d="M4 20.5a3 3 0 0 1 3-3h16l-6 7H7a3 3 0 0 1-3-4Zm4 10a3 3 0 0 1 3-3h10l-2 6h-8a3 3 0 0 1-3-3ZM14 5l15 12-5 5L11 9.5A3 3 0 0 1 14 5Z"/>'
 };
 const tile = (ic, label, on, isBolt) => `<div class="tl${on ? " on" : ""}"><span class="ic${isBolt ? " bolt" : ""}" aria-hidden="true"><svg viewBox="0 0 56 56">${ic}</svg>${isBolt ? '<img src="work/fig/bolt.webp" alt="">' : ""}</span><b>${esc(label)}</b></div>`;
 
@@ -697,7 +757,7 @@ if (VIEW === "home") {
   $("dos").style.setProperty("--dur", Math.max(30, DO.length * 5) + "s");
   /* selected works: case studies first, then featured pieces, six in all */
   const CS = CASES.filter(c => c.featured !== false).slice(0, 6);
-  const F = fillers(6 - CS.length);
+  const F = CS.length ? [] : fillers(6);
   $("cgrid").innerHTML = CS.map(caseCard).join("") + F.map(pieceCard).join("");
   pieceClicks($("cgrid"), F);
   if (CS.length + F.length >= 5) $("cgrid").classList.add("fade");
@@ -717,7 +777,7 @@ if (VIEW === "home") {
 if (VIEW === "work") {
   document.title = "Work · Victor Dimgba";
   const CATS = ["Branding", "Logo design", "Pitch decks", "Web design", "UI/UX", "Mobile apps", "Packaging", "Motion", "Print & Social"];
-  const F = WORKS.filter(w => w.featured && !isVid(w.src));
+  const F = CASES.length ? [] : WORKS.filter(w => w.featured && !isVid(w.src));
   const list = [...CASES.map(c => ({ c })), ...F.map(w => ({ w }))];
   const cat = (x) => x.c ? x.c.category : catOf(x.w);
   const draw = (l) => { const pcs = l.filter(x => x.w).map(x => x.w); $("wcases").innerHTML = l.map(x => x.c ? caseCard(x.c) : pieceCard(x.w, pcs.indexOf(x.w))).join(""); items = pcs; };
