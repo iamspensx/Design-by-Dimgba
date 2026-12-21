@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Denzos Journal Vol. 2 — Editorial Design Case Study</title>
+<meta name="claude:search" content="An editorial design case study for an annual group magazine, shown as a long scrolling Behance-style page. It presents magazine mockups, a page-flip video, a five-colour palette animation, typography crops, an annotated spread and key impact figures on dark, cream and yellow bands.">
+<style>
+@font-face{font-family:PF;src:url(assets/fonts/playfair.woff2) format('woff2');font-weight:400 900}
+@font-face{font-family:PF;src:url(assets/fonts/playfair-italic.woff2) format('woff2');font-style:italic;font-weight:400 900}
+@font-face{font-family:MS;src:url(assets/fonts/montserrat.woff2) format('woff2');font-weight:100 900}
+:root{--ink:#0D0E0A;--ink2:#17170f;--y:#FFCC00;--blue:#274BAF;--red:#D23430;--paper:#F4F1EA;--mute:#8c877a;--g:20px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a08;font-family:MS;letter-spacing:-.01em;color:#fff;-webkit-font-smoothing:antialiased}
+img,video{display:block;width:100%}
+.wrap{max-width:1400px;margin:0 auto}
+.band{position:relative;overflow:hidden;padding:100px 80px}
+.dark{background:var(--ink);color:#fff}.light{background:var(--paper);color:var(--ink)}.yel{background:var(--y);color:var(--ink)}.blu{background:var(--blue);color:#fff}
+.flush{padding:0}
+h1,h2,h3{font-family:PF;font-weight:700;letter-spacing:-.025em;line-height:1.02}
+h2{font-size:64px;margin-bottom:28px}
+h2 .m{color:var(--mute);font-weight:600}
+.dark h2 .m{color:#6f6b60}.yel h2 .m{color:rgba(13,14,10,.45)}
+.kick{font:600 13px MS;letter-spacing:.24em;text-transform:uppercase;color:var(--y);margin-bottom:22px;display:flex;align-items:center;gap:14px}
+.kick:before{content:"";width:34px;height:2px;background:currentColor}
+.light .kick,.yel .kick{color:var(--ink)}
+.light .kick:before{background:var(--y);height:4px}
+p.lead{font-size:20px;line-height:1.6;max-width:760px;opacity:.86}
+p{font-size:16px;line-height:1.7}
+.pill{display:inline-block;font:500 13px MS;padding:9px 16px;border-radius:99px;border:1px solid currentColor;margin:0 8px 8px 0;letter-spacing:.01em}
+.grid{display:grid;gap:var(--g)}
+.tile{border-radius:22px;overflow:hidden;position:relative}
+.cap{position:absolute;left:24px;bottom:22px;font:500 13px MS;padding:8px 14px;border-radius:99px;background:rgba(13,14,10,.72);color:#fff;backdrop-filter:blur(6px)}
+.cap.l{background:rgba(255,255,255,.85);color:var(--ink)}
+/* cover */
+#cover{padding:0;height:980px;background:#0a0a08}
+#cover img.bg{position:absolute;left:0;right:0;top:0;height:860px;object-fit:cover;object-position:50% 35%}
+#cover .ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,8,0) 45%,rgba(10,10,8,.88) 78%,rgba(10,10,8,.96) 100%)}
+#cover .ttl{position:absolute;left:80px;bottom:70px;right:80px;display:flex;justify-content:space-between;align-items:flex-end}
+#cover h1{font-size:120px;line-height:.92}
+#cover h1 i{color:var(--y);font-weight:600}
+#cover .side{text-align:right;max-width:380px}
+#cover .side p{font-size:16px;opacity:.8;margin-top:14px}
+#cover .tag{position:absolute;top:56px;left:80px;right:80px;display:flex;justify-content:space-between;font:600 13px MS;letter-spacing:.24em;text-transform:uppercase;opacity:.85}
+#cover .tag b{color:var(--y);font-weight:600}
+/* overview */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--g);margin-top:60px}
+.fact{border-top:2px solid var(--ink);padding-top:18px}
+.fact small{display:block;font:600 12px MS;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.fact span{font:600 18px MS;letter-spacing:-.01em}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--g);margin-top:56px}
+.card{border-radius:22px;padding:40px 36px 44px;min-height:330px;position:relative}
+.card .n{font:700 64px PF;opacity:.18;position:absolute;right:30px;top:20px}
+.card h3{font-size:32px;margin:70px 0 16px}
+.card p{opacity:.85}
+/* type */
+.typerow{display:grid;grid-template-columns:1.45fr 1fr;gap:var(--g)}
+.spec{border-radius:22px;overflow:hidden;background:#fff;position:relative}
+.spec img{width:100%}
+.spec .lab{display:flex;justify-content:space-between;padding:18px 24px;font:500 13px MS;color:var(--ink);border-top:1px solid #e6e1d6}
+.spec .lab b{font-weight:700}
+.spec.dk{background:#121210}.spec.dk .lab{color:#ddd;border-color:#2a2a24}
+/* anatomy */
+.anat{position:relative;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 40px 80px rgba(0,0,0,.18)}
+.pin{position:absolute;width:38px;height:38px;margin:-19px 0 0 -19px;border-radius:50%;background:var(--ink);color:var(--y);font:700 15px MS;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 5px rgba(255,204,0,.55)}
+.legend{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 20px;margin-top:36px}
+.legend div{display:flex;gap:14px;align-items:flex-start;font-size:15px;line-height:1.5}
+.legend b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--y);font:700 13px MS;display:flex;align-items:center;justify-content:center}
+.legend span strong{display:block;font-weight:700}
+/* sections colour */
+.secrow{display:grid;grid-template-columns:repeat(5,1fr);gap:var(--g);margin-top:50px}
+.sec{border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:16px}
+.sec .pp{display:flex;gap:10px}
+.sec .pp img{width:calc(50% - 5px);border-radius:6px;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.sec h4{font:700 26px PF;letter-spacing:-.02em}
+.sec small{font:500 13px MS;opacity:.75;display:block;margin-top:4px}
+.sec code{font:600 13px MS;letter-spacing:.06em}
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--g);margin-top:40px}
+.num{background:var(--ink);color:#fff;border-radius:22px;padding:34px 30px 30px;min-height:240px;display:flex;flex-direction:column;justify-content:space-between}
+.num b{font:700 96px/1 PF;letter-spacing:-.03em;color:var(--y)}
+.num span{font:500 16px MS;line-height:1.45;opacity:.88}
+.mile{display:grid;grid-template-columns:repeat(5,1fr);gap:var(--g);margin-top:var(--g)}
+.mi{background:rgba(13,14,10,.07);border-radius:22px;padding:28px 24px;min-height:190px;display:flex;flex-direction:column;justify-content:space-between}
+.mi b{font:700 54px/1 PF;letter-spacing:-.03em}
+.mi span{font:500 14px MS;line-height:1.45}
+.impact{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--g);margin-top:56px}
+.imp{border-top:2px solid rgba(255,255,255,.25);padding-top:22px}
+.imp h3{font-size:30px;margin-bottom:12px}.imp h3 em{color:var(--y);font-style:normal}
+.imp p{opacity:.8}
+/* wall */
+.wall{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:40px}
+.wall img{border-radius:4px}
+.outro{text-align:center;padding:140px 80px}
+.outro h2{font-size:110px;margin-bottom:20px}
+.foot{display:flex;justify-content:space-between;font:500 13px MS;opacity:.6;margin-top:30px;letter-spacing:.04em}
+.vid{border-radius:22px;overflow:hidden;background:#000}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:56px}
+</style></head><body><div class="wrap">
+
+<section class="band" id="cover">
+ <img class="bg" src="assets/img/hero.jpg" alt="Denzos Journal Vol. 2 front and back covers">
+ <div class="ov"></div>
+ <div class="tag"><span>Editorial Design · <b>2023</b></span><span>Annual Group Magazine</span></div>
+ <div class="ttl"><h1>Denzos<br>Journal <i>Vol.2</i></h1>
+  <div class="side"><span class="pill">Art direction</span><span class="pill">Editorial layout</span><span class="pill">Cover design</span><span class="pill">Ad pages</span><p>A 74-page annual magazine for a group of ten companies, and a shop window for the local businesses around them.</p></div></div>
+</section>
+
+<section class="band light" id="overview">
+ <div class="kick">Overview</div>
+ <h2>An annual report<br><span class="m">people actually keep.</span></h2>
+ <p class="lead">Denzos International Construction and Vavasor Group run ten businesses between them, from construction and furniture to event rentals, lighting, ushering and a charity foundation. Each December they close the year with a journal: leadership letters, milestones, features on the industries they work in, and paid pages for businesses across Abia State. Volume 2 had to carry all of that in one book without reading like a catalogue.</p>
+ <div class="facts">
+  <div class="fact"><small>Edition</small><span>Vol. 2 · December 2023</span></div>
+  <div class="fact"><small>Format</small><span>A4 · 74 pages + cover</span></div>
+  <div class="fact"><small>Scope</small><span>Art direction, layout, cover, ads</span></div>
+  <div class="fact"><small>Sector</small><span>Construction & lifestyle group</span></div>
+ </div>
+</section>
+
+<section class="band dark" id="brief">
+ <div class="kick">The brief</div>
+ <h2>One book. Ten brands.<br><span class="m">A whole year to tell.</span></h2>
+ <div class="cols3">
+  <div class="card" style="background:#1b1b15"><span class="n">01</span><h3>Challenge</h3><p>Ten group brands, eighteen features, seven advertisers and a year of event photos. Each needed its own voice inside a single, consistent book that still felt premium.</p></div>
+  <div class="card" style="background:var(--blue)"><span class="n">02</span><h3>Approach</h3><p>A colour-coded section system on a strict A4 grid. Ink and yellow carry the group identity; blue, red and paper mark people, interiors and long reads. One high-contrast serif ties every opener together.</p></div>
+  <div class="card" style="background:var(--y);color:var(--ink)"><span class="n">03</span><h3>Outcome</h3><p>A journal that speaks for the whole group, a printed record of the year's milestones, and a new advertising avenue for small businesses in Aba.</p></div>
+ </div>
+</section>
+
+<section class="band dark flush" id="flip">
+ <video class="vidfull" src="assets/vid/page-flip.mp4" poster="assets/img/poster-flip.jpg" autoplay muted loop playsinline></video>
+</section>
+
+<section class="band light" id="covers">
+ <div class="split"><div><div class="kick">The cover</div><h2>Night-black towers,<br><span class="m">lit in journal yellow.</span></h2></div>
+ <p>The cover borrows the group's world: steel, glass and grid. A Didone masthead sits over architecture shot from below, with yellow only where it matters, the edition chip, the foundation and the interior story. The back cover mirrors the photo and carries both group marks.</p></div>
+ <div class="grid" style="grid-template-columns:1.25fr 1fr">
+  <div class="tile"><img src="assets/img/covers.jpg" alt="Front and back cover flat lay"><span class="cap">Front & back cover</span></div>
+  <div class="tile"><img src="assets/img/stack.jpg" alt="Stack of journals" style="height:100%;object-fit:cover"><span class="cap">Print run, December 2023</span></div>
+ </div>
+</section>
+
+<section class="band dark" id="palette">
+ <div class="split"><div><div class="kick">Colour</div><h2>Five colours.<br><span class="m">One journal.</span></h2></div>
+ <p>Two colours belong to the group: Ink for covers and milestones, Journal Yellow for the masthead, pull quotes and construction. Three more code the sections so a reader always knows where they are: Royal Blue for people, Signal Red for interiors, Paper for long-form editorial.</p></div>
+ <div class="vid"><video src="assets/vid/palette.mp4" poster="assets/img/poster-palette.jpg" autoplay muted loop playsinline></video></div>
+ <div class="grid" style="grid-template-columns:repeat(5,1fr);margin-top:20px">
+  <div class="tile" style="background:#0D0E0A;border:1px solid #2c2c25;padding:26px;min-height:200px"><h3 style="font-size:30px">Ink</h3><p style="opacity:.7;font-size:14px;margin-top:6px">#0D0E0A · 13 14 10</p><p style="font-size:14px;margin-top:40px">Covers, milestones, contact</p></div>
+  <div class="tile" style="background:#FFCC00;color:#0D0E0A;padding:26px"><h3 style="font-size:30px">Journal Yellow</h3><p style="opacity:.7;font-size:14px;margin-top:6px">#FFCC00 · 255 204 0</p><p style="font-size:14px;margin-top:40px">Masthead, pull quotes, construction</p></div>
+  <div class="tile" style="background:#274BAF;padding:26px"><h3 style="font-size:30px">Royal Blue</h3><p style="opacity:.7;font-size:14px;margin-top:6px">#274BAF · 39 75 175</p><p style="font-size:14px;margin-top:40px">People & the workplace</p></div>
+  <div class="tile" style="background:#D23430;padding:26px"><h3 style="font-size:30px">Signal Red</h3><p style="opacity:.7;font-size:14px;margin-top:6px">#D23430 · 210 52 48</p><p style="font-size:14px;margin-top:40px">Interiors & lifestyle</p></div>
+  <div class="tile" style="background:#fff;color:#0D0E0A;padding:26px"><h3 style="font-size:30px">Paper</h3><p style="opacity:.7;font-size:14px;margin-top:6px">#FFFFFF · 255 255 255</p><p style="font-size:14px;margin-top:40px">Long-form editorial</p></div>
+ </div>
+</section>
+
+<section class="band light" id="sections">
+ <div class="kick">Section system</div>
+ <h2>Colour tells you<br><span class="m">where you are.</span></h2>
+ <div class="secrow">
+  <div class="sec" style="background:#0D0E0A;color:#fff"><div class="pp"><img src="assets/pages/R-01.jpg" alt=""><img src="assets/pages/L-04.jpg" alt=""></div><div><h4>The Group</h4><small>Cover, statements, milestones</small></div><code>INK</code></div>
+  <div class="sec" style="background:#FFCC00;color:#0D0E0A"><div class="pp"><img src="assets/pages/R-08.jpg" alt=""><img src="assets/pages/R-16.jpg" alt=""></div><div><h4>Voices</h4><small>Pull quotes, construction, summary</small></div><code>YELLOW</code></div>
+  <div class="sec" style="background:#274BAF;color:#fff"><div class="pp"><img src="assets/pages/L-06.jpg" alt=""><img src="assets/pages/R-07.jpg" alt=""></div><div><h4>People</h4><small>Management, staff, culture</small></div><code>BLUE</code></div>
+  <div class="sec" style="background:#D23430;color:#fff"><div class="pp"><img src="assets/pages/L-10.jpg" alt=""><img src="assets/pages/L-13.jpg" alt=""></div><div><h4>Interiors</h4><small>Decor, furniture, lifestyle</small></div><code>RED</code></div>
+  <div class="sec" style="background:#fff;color:#0D0E0A"><div class="pp"><img src="assets/pages/L-03.jpg" alt=""><img src="assets/pages/R-03.jpg" alt=""></div><div><h4>Long reads</h4><small>Editor's note, chairman, features</small></div><code>PAPER</code></div>
+ </div>
+</section>
+
+<section class="band dark" id="type">
+ <div class="split"><div><div class="kick">Typography</div><h2>A Didone voice,<br><span class="m">a newsroom body.</span></h2></div>
+ <p>A high-contrast display serif gives the masthead and every feature opener the weight of a business title. Times carries the long reads, set tight and justified. Condensed Agency FB and the wide Athena add pace to cover lines.</p></div>
+ <div class="spec dk"><img src="assets/img/type-masthead.jpg" alt="DENZOS masthead"><div class="lab"><span><b>Masthead</b> · Bagife</span><span>High-contrast display</span></div></div>
+ <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:20px">
+   <div class="spec dk"><img src="assets/img/type-agency.jpg" alt="Agency FB cover line" style="height:300px;object-fit:contain;background:#121210"><div class="lab"><span><b>Cover line</b> · condensed</span><span>Agency FB</span></div></div>
+   <div class="spec dk"><img src="assets/img/type-athena.jpg" alt="Athena cover line" style="height:300px;object-fit:contain;background:#121210"><div class="lab"><span><b>Cover line</b> · wide</span><span>Athena</span></div></div>
+ </div>
+ <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:20px">
+  <div class="spec"><img src="assets/img/type-display.jpg" alt="Feature headline"><div class="lab"><span><b>Feature opener</b> · display serif + italic quote</span><span>Aa</span></div></div>
+  <div class="spec"><img src="assets/img/type-body.jpg" alt="Body copy"><div class="lab"><span><b>Body</b> · Times New Roman, drop cap</span><span>Aa</span></div></div>
+ </div>
+</section>
+
+<section class="band light" id="anatomy">
+ <div class="kick">Anatomy of a spread</div>
+ <h2>Every page,<br><span class="m">the same eight parts.</span></h2>
+ <div class="anat"><img src="assets/img/anatomy-03.jpg" alt="Editor's note and chairman's statement spread">
+  <span class="pin" style="left:31.6%;top:5.8%">1</span><span class="pin" style="left:4.2%;top:24.4%">2</span><span class="pin" style="left:4.2%;top:34%">3</span><span class="pin" style="left:46.3%;top:26.5%">4</span><span class="pin" style="left:3.6%;top:43%">5</span><span class="pin" style="left:49.6%;top:62%">6</span><span class="pin" style="left:96%;top:44%">7</span><span class="pin" style="left:12.5%;top:94%">8</span>
+ </div>
+ <div class="legend">
+  <div><b>1</b><span><strong>Running head</strong>Issue date on every page, yellow on right-hand pages</span></div>
+  <div><b>2</b><span><strong>Section kicker</strong>Caps label on a yellow rule</span></div>
+  <div><b>3</b><span><strong>Display headline</strong>Heavy serif, two lines max</span></div>
+  <div><b>4</b><span><strong>Pull quote</strong>Bold italic, sets the tone</span></div>
+  <div><b>5</b><span><strong>Drop cap</strong>Opens every long read</span></div>
+  <div><b>6</b><span><strong>Arched portrait</strong>Echoes the group's arch motif</span></div>
+  <div><b>7</b><span><strong>Yellow highlight</strong>Thanks and key lines in italic yellow</span></div>
+  <div><b>8</b><span><strong>Folio</strong>Large italic page numbers</span></div>
+ </div>
+</section>
+
+<section class="band dark" id="spreads-1">
+ <div class="grid" style="grid-template-columns:1fr 1fr">
+  <div class="tile"><img src="assets/img/chairman.jpg" alt="Chairman's statement spread"><span class="cap l">Editor's note & chairman's statement</span></div>
+  <div class="tile"><img src="assets/img/blue.jpg" alt="Management and staff spread"><span class="cap l">People · Management & staff</span></div>
+  <div class="tile" style="grid-column:span 2"><img src="assets/img/interior.jpg" alt="Art of interior decoration spread"><span class="cap">Interiors · The art of interior decoration</span></div>
+ </div>
+</section>
+
+<section class="band blu" id="spreads-2">
+ <div class="split" style="margin-bottom:40px"><div><div class="kick" style="color:#fff">Features</div><h2>Eighteen stories,<br><span class="m" style="color:rgba(255,255,255,.55)">from site to kitchen.</span></h2></div>
+ <p>Construction strategy, data privacy law, kidney health, a wedding story from the office, a Christmas recipe and a crossword. The mix is what makes people keep the book on the table.</p></div>
+ <div class="grid" style="grid-template-columns:1.2fr 1fr">
+  <div class="tile"><img src="assets/img/quote.jpg" alt="Pull quote spread" style="height:100%;object-fit:cover"><span class="cap">Voices · pull-quote page</span></div>
+  <div class="grid"><div class="tile"><img src="assets/img/love.jpg" alt="Finding love spread"><span class="cap">Lifestyle · Finding love while working</span></div>
+  <div class="tile"><img src="assets/img/construct.jpg" alt="Dominating construction spread"><span class="cap">Construction · Strategies for success</span></div></div>
+ </div>
+</section>
+
+<section class="band dark" id="ads">
+ <div class="split"><div><div class="kick">Advertising</div><h2>Ad space for<br><span class="m">the businesses next door.</span></h2></div>
+ <p>The journal sells pages to small businesses in Aba: food vendors, caterers, a fashion label, a market seller, event planners and a beauty studio. Ad pages share the journal's running heads and folios, so partners sit inside the book rather than against it.</p></div>
+ <div class="grid" style="grid-template-columns:1fr 1fr">
+  <div class="tile"><img src="assets/img/ads.jpg" alt="Advertiser spreads"><span class="cap">Dexy Stores · KeKe Foods · JN Signatures · Ada Market Seller</span></div>
+  <div class="tile"><img src="assets/img/adsB.jpg" alt="Abia business collaboration spreads"><span class="cap l">Abia Business Collaboration · Jspot Catering</span></div>
+ </div>
+</section>
+
+<section class="band yel" id="impact">
+ <div class="kick">Key impact</div>
+ <h2>What one book<br><span class="m">carried for a whole group.</span></h2>
+ <div class="nums">
+  <div class="num"><b>74</b><span>pages designed, from cover to photo diary</span></div>
+  <div class="num"><b>10</b><span>group brands under one editorial system</span></div>
+  <div class="num"><b>18</b><span>features across business, culture and life</span></div>
+  <div class="num"><b>7</b><span>local businesses given a page to advertise</span></div>
+ </div>
+ <p style="font:600 13px MS;letter-spacing:.2em;text-transform:uppercase;margin:56px 0 0">The year in print · milestones the journal reported</p>
+ <div class="mile">
+  <div class="mi"><b>50+</b><span>private properties built across Nigeria</span></div>
+  <div class="mi"><b>1,000+</b><span>furniture pieces made, from doors to sofas</span></div>
+  <div class="mi"><b>300+</b><span>widows given palliative care in Aba</span></div>
+  <div class="mi"><b>500+</b><span>children fed on Children's Day</span></div>
+  <div class="mi"><b>1,000+</b><span>pad packs shared with teenage girls</span></div>
+ </div>
+</section>
+
+<section class="band dark" id="outcome">
+ <div class="kick">The result</div>
+ <h2>More than a brochure,<br><span class="m">a yearbook for a group.</span></h2>
+ <div class="impact">
+  <div class="imp"><h3>One voice for <em>ten brands</em></h3><p>Construction, furniture, events and a foundation now read as one family, with each business still easy to find.</p></div>
+  <div class="imp"><h3>A record of <em>the year</em></h3><p>Statements, milestones and a photo diary turn a hard economic year into a story clients and staff can hold.</p></div>
+  <div class="imp"><h3>A new <em>ad avenue</em></h3><p>Local businesses got a page in a book the group hands to its clients and staff, and the group became a platform for its community.</p></div>
+ </div>
+ <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:60px">
+  <div class="tile"><img src="assets/img/oasis.jpg" alt="Oasis Foundation report spread"><span class="cap">Oasis Foundation 2023 annual report</span></div>
+  <div class="tile"><img src="assets/img/whatnext.jpg" alt="2024 what's next spread"><span class="cap l">2024, what's next</span></div>
+ </div>
+</section>
+
+<section class="band light" id="fan">
+ <div class="tile"><img src="assets/img/fan.jpg" alt="Pages fanned out"><span class="cap">Ten openers, one system</span></div>
+</section>
+
+<section class="band dark" id="wall">
+ <div class="kick">Every spread</div>
+ <h2>Cover to crossword,<br><span class="m">spread by spread.</span></h2>
+ <div class="wall">
+  <img src="assets/pages/s01.jpg" alt=""><img src="assets/pages/s02.jpg" alt=""><img src="assets/pages/s03.jpg" alt=""><img src="assets/pages/s04.jpg" alt=""><img src="assets/pages/s05.jpg" alt=""><img src="assets/pages/s06.jpg" alt=""><img src="assets/pages/s07.jpg" alt=""><img src="assets/pages/s08.jpg" alt=""><img src="assets/pages/s09.jpg" alt=""><img src="assets/pages/s10.jpg" alt=""><img src="assets/pages/s11.jpg" alt=""><img src="assets/pages/s12.jpg" alt=""><img src="assets/pages/s13.jpg" alt=""><img src="assets/pages/s14.jpg" alt=""><img src="assets/pages/s15.jpg" alt=""><img src="assets/pages/s16.jpg" alt=""><img src="assets/pages/s17.jpg" alt=""><img src="assets/pages/s18.jpg" alt=""><img src="assets/pages/s19.jpg" alt=""><img src="assets/pages/s20.jpg" alt=""><img src="assets/pages/s21.jpg" alt=""><img src="assets/pages/s22.jpg" alt=""><img src="assets/pages/s23.jpg" alt=""><img src="assets/pages/s24.jpg" alt=""><img src="assets/pages/s25.jpg" alt=""><img src="assets/pages/s26.jpg" alt=""><img src="assets/pages/s27.jpg" alt=""><img src="assets/pages/s28.jpg" alt=""><img src="assets/pages/s29.jpg" alt=""><img src="assets/pages/s30.jpg" alt=""><img src="assets/pages/s31.jpg" alt=""><img src="assets/pages/s32.jpg" alt=""><img src="assets/pages/s33.jpg" alt=""><img src="assets/pages/s34.jpg" alt=""><img src="assets/pages/s35.jpg" alt=""><img src="assets/pages/s36.jpg" alt="">
+ </div>
+</section>
+
+<section class="band yel outro" id="outro">
+ <h2>Thank you.</h2>
+ <p style="font-size:18px;opacity:.8">Denzos Journal · Vol. 2 · December 2023</p>
+</section>
+
+</div></body></html>

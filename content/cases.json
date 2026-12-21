@@ -127,5 +127,72 @@
     "page": "work/cases/socialposts/index.html",
     "cover": "work/cases/socialposts/cover.webp",
     "thumb": "work/cases/socialposts/cover.webp"
+  },
+  {
+    "slug": "agroalive",
+    "title": "AgroAlive",
+    "subtitle": "Poultry agro-inputs brand identity",
+    "category": "Branding",
+    "featured": true,
+    "client": "AgroAlive Ventures",
+    "services": [
+      "Brand identity",
+      "Packaging",
+      "Signage",
+      "Motion"
+    ],
+    "page": "work/cases/agroalive/index.html",
+    "cover": "work/cases/agroalive/cover.webp",
+    "thumb": "work/cases/agroalive/cover.webp"
+  },
+  {
+    "slug": "shockproof",
+    "title": "Shockproof",
+    "subtitle": "Fashion brand and e-commerce",
+    "category": "Branding",
+    "featured": true,
+    "client": "Shockproof by QOJ",
+    "services": [
+      "Brand identity",
+      "E-commerce",
+      "Motion"
+    ],
+    "page": "work/cases/shockproof/index.html",
+    "cover": "work/cases/shockproof/cover.webp",
+    "thumb": "work/cases/shockproof/cover.webp"
+  },
+  {
+    "slug": "abia-ride",
+    "title": "Abia Ride",
+    "subtitle": "Ride and transport brand identity",
+    "category": "Branding",
+    "featured": true,
+    "client": "Abia Ride",
+    "services": [
+      "Brand identity",
+      "Fleet livery",
+      "Signage",
+      "Motion"
+    ],
+    "page": "work/cases/abia-ride/index.html",
+    "cover": "work/cases/abia-ride/cover.webp",
+    "thumb": "work/cases/abia-ride/cover.webp"
+  },
+  {
+    "slug": "denzos-journal",
+    "title": "Denzos Journal",
+    "subtitle": "Annual magazine editorial design",
+    "category": "Editorial",
+    "featured": true,
+    "client": "Denzos",
+    "services": [
+      "Art direction",
+      "Editorial layout",
+      "Cover design",
+      "Ad pages"
+    ],
+    "page": "work/cases/denzos-journal/index.html",
+    "cover": "work/cases/denzos-journal/cover.webp",
+    "thumb": "work/cases/denzos-journal/cover.webp"
   }
 ]
